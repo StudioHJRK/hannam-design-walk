@@ -10,7 +10,8 @@ A one-kilometre, six-stop design walk in Hannam-dong, Seoul — built as a singl
 
 | File | What it is |
 |---|---|
-| `index.html` | The whole site. No external CSS, JS, fonts or map tiles — it renders offline and on any host. 4 languages (한국어 · English · 日本語 · 繁體中文) with a top-right toggle. `Article` + `ItemList` + `LocalBusiness` + `WebPage` JSON-LD in `<head>`. |
+| `index.html` | The whole site. No external CSS, JS or map tiles. Typography follows studiohjrk.com — Karla (Latin sans) + Jeju Myeongjo (Korean serif) and Cormorant Garamond standing in for Ogg Roman on display headings — loaded from Google Fonts, with the Korean serif self-hosted as a ~57 KB subset. All four languages have system-font fallbacks and render cleanly offline. 4 languages (한국어 · English · 日本語 · 繁體中文) with a top-right toggle. `Article` + `ItemList` + `LocalBusiness` + `WebPage` JSON-LD in `<head>` with absolute `@id`s. |
+| `fonts/jeju-myeongjo-subset.woff2` | Subset of Jeju Myeongjo (제주명조, free licence) containing every glyph the page uses. `build_map.py` regenerates it from `fonts/JejuMyeongjo.woff` (full font, kept locally, not committed) whenever the copy changes. |
 | `hannam-design-walk.geojson` | The same course as open map data: 1 start point, 6 stop points, 1 schematic connector line. Drop it into geojson.io, QGIS, Mapbox or a Leaflet page. |
 | `build_map.py` | The generator. All copy, hours and coordinates live in one Python file; edit and re-run to regenerate both files. |
 
@@ -40,26 +41,28 @@ python3 build_map.py
 | 05 | Forget Me Not Sweets · 포겟미낫 스위츠 (dessert café) | 한남대로40길 22, B1 | Daily 10:00–22:00 (LO 21:30) |
 | 06 | **Collection Voyageuse** · 콜렉시옹 보야주스 (living showroom) | 한남대로42길 31 | Mon–Fri 10:00–18:00 · weekends by appointment |
 
+The "whole course" button uses Google Maps waypoints by name (`Archivist Hannam|Nothing Written|RECTO|SCHO|Forget Me Not Sweets`). Google sometimes resolves a name to the wrong branch — if the drawn route looks off, replace the waypoints with the street addresses from the table above.
+
 Walking distance measured on the OSM foot network (OSRM, 2026-12-16): **917 m, about 12 minutes**; allow 20–45 minutes with the shops. Kakao Map measures the same sequence at about 1.1 km / 20 minutes, because it routes the crossings differently. Tuesday to Saturday is the best day: SCHO closes Sunday, Nothing Written closes Monday, and SCHO only opens at 14:00.
 
 ## 3. Before you publish
 
-1. **Set the URLs.** At the top of `index.html` there is a commented block for `<link rel="canonical">` and `og:url`. Uncomment and replace with the live address. In the JSON-LD, replace the relative `"@id": "#walk"` values with the same absolute URL (3 places: `Article.@id`, `Article.mainEntityOfPage.@id`, `WebPage.about.@id` — or keep them relative if you prefer; Google resolves them against the page).
+1. **URLs — already set.** The site is live at `https://studiohjrk.github.io/hannam-design-walk/`. `<link rel="canonical">`, `og:url` and the JSON-LD `@id`s (`#walk`, `#walk-course`, `#walk-page`) all point at that absolute URL. If a custom domain is added later, change `SITE_URL` at the top of `build_map.py` and rebuild.
 2. **Check the share image.** `og:image` points at the Collection Voyageuse share image already used on the shop site (`/web/upload/share-image-1-…jpg`, verified HTTP 200 on 2026-12-16). If you would rather use the 1200×628 crop in `cv-marketing/og-cover-cv-1200x628.jpg`, upload it and change the one line.
 3. **Refresh the hours.** Hours change with the season. Every string is in `build_map.py` under `STOPS` — edit, run `python3 build_map.py`, commit.
 
 ### Deploying on GitHub Pages
 
 ```bash
-# from the folder above
-git init hannam-design-walk && cd hannam-design-walk
-cp -r ../cv-marketing/hannam-design-walk/* .
+cd cv-marketing/hannam-design-walk   # this folder becomes the repository
+git init
 git add . && git commit -m "Hannam-dong design walk map"
+git branch -M main
 git remote add origin git@github.com:<account>/hannam-design-walk.git
 git push -u origin main
 ```
 
-Then in the repository: **Settings → Pages → Source: Deploy from a branch → main / (root)**. The page appears at `https://<account>.github.io/hannam-design-walk/`. A custom domain (for example `walk.collection-voyageuse.com`) can be added in the same screen, with a `CNAME` file in the repository root.
+Then in the repository: **Settings → Pages → Source: Deploy from a branch → main / (root)**. This is already done — the page is live at `https://studiohjrk.github.io/hannam-design-walk/`. A custom domain (for example `walk.collection-voyageuse.com`) can be added in the same screen, with a `CNAME` file in the repository root.
 
 If you would rather not maintain two copies, keep this folder as the source of truth and publish from it with a small GitHub Action, or simply upload `index.html` to the Café24 FTP under a `/walk/` directory — it has no build step.
 
@@ -107,13 +110,13 @@ Posting this is your call: it is public, it carries your account name, and the s
 
 ## 7. 한국어 — 이 폴더를 쓰는 방법
 
-**무엇인가** — 한남동 42길·40길을 걷는 약 1km, 여섯 곳의 코스입니다. `index.html` 한 파일로 사이트가 완성되고, `hannam-design-walk.geojson`은 같은 코스를 지도 데이터로 담았습니다. 외부 스크립트·폰트·지도 타일을 쓰지 않아 인터넷이 느린 현장에서도 그대로 열립니다.
+**무엇인가** — 한남동 42길·40길을 걷는 약 1km, 여섯 곳의 코스입니다. `index.html` 한 파일(+ `fonts/jeju-myeongjo-subset.woff2`)로 사이트가 완성되고, `hannam-design-walk.geojson`은 같은 코스를 지도 데이터로 담았습니다. 외부 스크립트·지도 타일은 쓰지 않습니다. 타이포그래피는 studiohjrk.com과 같은 계열 — Karla(라틴 본문) · Jeju Myeongjo(한글 명조, 자체 호스팅 서브셋) · 제목은 Cormorant Garamond(Ogg Roman 대체) — 이고, 구글 폰트가 막히는 환경에서도 시스템 폰트로 그대로 읽힙니다.
 
 **언어** — 오른쪽 위 `한국어 / English / 日本語 / 繁體中文`. 방문자의 브라우저 언어로 처음 열리고, 직접 고른 언어는 그 브라우저에 기억됩니다. 인쇄할 때는 언어 버튼과 큰 버튼이 자동으로 빠집니다.
 
 **고칠 때** — 영업시간·문구·좌표는 전부 `build_map.py` 안의 `STOPS`에 있습니다. 고친 뒤 `python3 build_map.py`를 실행하면 `index.html`과 `.geojson`이 함께 새로 만들어집니다. 손으로 `index.html`을 고치면 다음 생성 때 덮어써지니, 반드시 생성기 쪽을 고치세요.
 
-**올릴 때** — 이 폴더를 그대로 저장소로 만들어 GitHub Pages(`Settings → Pages → main / root`)에 올리면 끝입니다. 주소가 정해지면 `index.html`의 `<head>`에 주석으로 넣어 둔 `canonical`·`og:url` 두 줄의 주석을 풀고 실제 주소로 바꿔 주세요. 카페24 FTP의 `/walk/` 폴더에 `index.html`만 올려도 동작합니다(빌드 과정 없음).
+**올릴 때** — GitHub Pages(`StudioHJRK/hannam-design-walk`, `main / root`)에 이미 게시돼 있습니다: https://studiohjrk.github.io/hannam-design-walk/ . `canonical`·`og:url`·JSON-LD `@id`는 모두 이 주소의 절대 URL로 박혀 있습니다(`build_map.py`의 `SITE_URL`). 카페24 FTP의 `/walk/` 폴더에 `index.html`과 `fonts/jeju-myeongjo-subset.woff2`를 같은 구조로 올려도 동작합니다(빌드 과정 없음).
 
 **현장에서** — 인쇄해서 A5로 줄이면 컨시어지 데스크용 카드가 됩니다. QR 하나로 네 개 언어가 열리므로, 호텔·게스트하우스에는 PDF 대신 링크 한 줄을 보내면 됩니다.
 

@@ -22,17 +22,18 @@
 <meta name="twitter:title" content="한남동 디자인 산책 · Collection Voyageuse 오픈 맵">
 <meta name="twitter:description" content="A one-kilometre design walk from Hangangjin Station, exit 2: Archivist, Nothing Written, RECTO, SCHO, Forget Me Not Sweets and the Collection Voyageuse showroom.">
 <meta name="twitter:image" content="https://collection-voyageuse.com/web/upload/share-image-1-d57ac3e7544ea1e6d7c4267c233eddc2.jpg">
-<!-- PUBLISH: 배포 주소가 정해지면 아래 두 줄의 주석을 풀고 https://... 를 실제 주소로 바꾸세요.
-<link rel="canonical" href="https://example.com/hannam-design-walk/">
-<meta property="og:url" content="https://example.com/hannam-design-walk/">
--->
+<link rel="canonical" href="https://studiohjrk.github.io/hannam-design-walk/">
+<meta property="og:url" content="https://studiohjrk.github.io/hannam-design-walk/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Karla:wght@300;400;500;700&display=swap">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@graph": [
     {
       "@type": "Article",
-      "@id": "#walk",
+      "@id": "https://studiohjrk.github.io/hannam-design-walk/#walk",
       "headline": "한남동 디자인 산책 — 42길에서 40길까지, 여섯 개의 문",
       "alternativeHeadline": [
         "Hannam-dong Design Walk: Six Doors between 42-gil and 40-gil",
@@ -115,13 +116,13 @@
       "keywords": "한남동, Hannam-dong, 디자인 산책, design walk, Seoul guide, Collection Voyageuse, Nothing Written, RECTO, SCHO",
       "mainEntityOfPage": {
         "@type": "WebPage",
-        "@id": "#walk"
+        "@id": "https://studiohjrk.github.io/hannam-design-walk/#walk"
       },
       "articleSection": "Travel guide"
     },
     {
       "@type": "ItemList",
-      "@id": "#walk-course",
+      "@id": "https://studiohjrk.github.io/hannam-design-walk/#walk-course",
       "name": "Hannam-dong Design Walk",
       "description": "Six-stop design walk in Hannam-dong, Seoul: Archivist, Nothing Written, RECTO, SCHO, Forget Me Not Sweets, Collection Voyageuse.",
       "numberOfItems": 6,
@@ -348,7 +349,7 @@
     },
     {
       "@type": "WebPage",
-      "@id": "#walk-page",
+      "@id": "https://studiohjrk.github.io/hannam-design-walk/#walk-page",
       "name": "한남동 디자인 산책 · Collection Voyageuse 오픈 맵",
       "inLanguage": [
         "ko",
@@ -360,7 +361,7 @@
         "@id": "https://collection-voyageuse.com/#website"
       },
       "about": {
-        "@id": "#walk"
+        "@id": "https://studiohjrk.github.io/hannam-design-walk/#walk"
       },
       "primaryImageOfPage": {
         "@type": "ImageObject",
@@ -371,16 +372,36 @@
 }
 </script>
 <style>
+  @font-face{font-family:"Jeju Myeongjo";font-style:normal;font-weight:400;font-display:swap;
+    src:url("fonts/jeju-myeongjo-subset.woff2") format("woff2")}
   :root{
-    --paper:#f6f2ea; --paper2:#efe9dd; --ink:#24211d; --soft:#4a443c; --muted:#7c7365;
-    --rule:#dcd3c4; --accent:#8a5a3b;
-    --serif:"AppleMyungjo","Nanum Myeongjo","Noto Serif KR","Hiragino Mincho ProN","Yu Mincho","Songti TC",Georgia,"Times New Roman",serif;
-    --sans:"Pretendard",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Hiragino Sans","Segoe UI",Roboto,sans-serif;
+    --paper:#f6f2ea; --paper2:#ebe5db; --ink:#1d1d1b; --soft:#443e36; --muted:#786f62;
+    --rule:#dcd3c4; --accent:#8a5a3b; --gold:#bb9a54;
+    /* studiohjrk.com 타이포그래피 — 본문 Karla(라틴)·Jeju Myeongjo(한글 명조), 제목은 Ogg Roman 대체 Cormorant Garamond */
+    --ui:"Karla","Pretendard",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Hiragino Sans","Noto Sans TC",sans-serif;
+    --body:var(--ui);
+    --serif:"Cormorant Garamond","Jeju Myeongjo","Nanum Myeongjo","AppleMyungjo",Georgia,"Times New Roman",serif;
+  }
+  html[data-active-lang="ko"]{
+    --body:"Karla","Jeju Myeongjo","Nanum Myeongjo","Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+    --serif:"Cormorant Garamond","Jeju Myeongjo","Nanum Myeongjo","AppleMyungjo",Georgia,serif;
+  }
+  html[data-active-lang="en"]{
+    --body:"Karla","Jeju Myeongjo",-apple-system,"Segoe UI",Roboto,sans-serif;
+    --serif:"Cormorant Garamond","Jeju Myeongjo","Nanum Myeongjo",Georgia,"Times New Roman",serif;
+  }
+  html[data-active-lang="ja"]{
+    --body:"Karla","Hiragino Mincho ProN","Yu Mincho","Noto Serif JP","Noto Serif CJK JP","MS PMincho",serif;
+    --serif:"Cormorant Garamond","Hiragino Mincho ProN","Yu Mincho","Noto Serif JP","Noto Serif CJK JP","MS PMincho",serif;
+  }
+  html[data-active-lang="zh"]{
+    --body:"Karla","Songti TC","PingFang TC","Noto Serif TC","Noto Serif CJK TC","PMingLiU","Microsoft JhengHei",serif;
+    --serif:"Cormorant Garamond","Songti TC","PingFang TC","Noto Serif TC","Noto Serif CJK TC","PMingLiU",serif;
   }
   *{box-sizing:border-box}
   html{-webkit-text-size-adjust:100%}
-  body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);
-    font-weight:300;line-height:1.7;letter-spacing:.01em}
+  body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);
+    font-weight:300;line-height:1.7;letter-spacing:.005em;font-kerning:normal}
   .wrap{max-width:760px;margin:0 auto;padding:28px 22px 72px}
   a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--rule)}
   a:hover{border-bottom-color:var(--accent);color:var(--accent)}
@@ -393,58 +414,58 @@
 
   .top{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;
     border-bottom:1px solid var(--rule);padding-bottom:14px;margin-bottom:34px}
-  .kicker{font-family:var(--sans);font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted)}
+  .kicker{font-family:var(--ui);font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
   .langs{display:flex;gap:4px;flex-wrap:wrap}
-  .langs button{font:inherit;font-size:12px;letter-spacing:.04em;color:var(--muted);
+  .langs button{font-family:var(--ui);font-size:12px;letter-spacing:.02em;color:var(--muted);
     background:transparent;border:1px solid var(--rule);border-radius:999px;padding:5px 11px;cursor:pointer}
   .langs button[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--paper)}
   .langs button:hover{border-color:var(--accent);color:var(--accent)}
   .langs button[aria-pressed="true"]:hover{color:var(--paper)}
 
-  header.hero h1{font-family:var(--serif);font-weight:300;font-size:clamp(30px,8vw,50px);
-    line-height:1.18;letter-spacing:-.01em;margin:.18em 0 .12em}
-  header.hero .sub{font-family:var(--serif);font-style:italic;font-size:clamp(15px,3.6vw,19px);
+  header.hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(32px,8vw,52px);
+    line-height:1.15;letter-spacing:0;margin:.16em 0 .1em}
+  header.hero .sub{font-family:var(--serif);font-style:italic;font-weight:300;font-size:clamp(16px,3.6vw,20px);
     color:var(--soft);margin:0 0 22px}
   header.hero .lead{font-size:15.5px;color:var(--soft);max-width:38em}
 
   ul.facts.row{list-style:none;display:grid;grid-template-columns:repeat(2,1fr);gap:1px;
     background:var(--rule);border:1px solid var(--rule);margin:28px 0 0;padding:0}
   ul.facts.row li{display:block;background:var(--paper);padding:12px 14px}
-  ul.facts.row .k{display:block;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
-  ul.facts.row .v{font-family:var(--serif);font-size:17px}
+  ul.facts.row .k{display:block;font-family:var(--ui);font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+  ul.facts.row .v{font-family:var(--serif);font-size:18px;font-weight:400}
 
-  h2{font-family:var(--serif);font-weight:300;font-size:clamp(21px,4.6vw,27px);
-    margin:56px 0 6px;letter-spacing:-.005em}
+  h2{font-family:var(--serif);font-weight:400;font-size:clamp(22px,4.6vw,28px);
+    margin:56px 0 6px;letter-spacing:0}
   h2 + .note{font-size:13px;color:var(--muted);margin:0 0 8px}
 
   ol.stops{list-style:none;margin:18px 0 0;padding:0;counter-reset:none}
   li.stop{display:grid;grid-template-columns:44px 1fr;gap:14px;
     padding:26px 0;border-top:1px solid var(--rule)}
   li.stop:last-child{border-bottom:1px solid var(--rule)}
-  .idx{font-family:var(--serif);font-size:15px;color:var(--accent);letter-spacing:.04em;padding-top:4px}
-  li.stop h3{font-family:var(--serif);font-weight:400;font-size:20px;line-height:1.35;margin:0}
-  .cat{margin:4px 0 10px;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+  .idx{font-family:var(--serif);font-size:16px;color:var(--accent);letter-spacing:.04em;padding-top:4px}
+  li.stop h3{font-family:var(--serif);font-weight:500;font-size:21px;line-height:1.3;margin:0}
+  .cat{margin:4px 0 10px;font-family:var(--ui);font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
   .desc{margin:0 0 14px;font-size:15px;color:var(--soft)}
   ul.facts{list-style:none;margin:0;padding:0;font-size:13.5px}
   ul.facts li{display:grid;grid-template-columns:76px 1fr;gap:10px;padding:2px 0}
-  ul.facts .k{color:var(--muted);font-size:11px;letter-spacing:.1em;text-transform:uppercase;padding-top:3px}
+  ul.facts .k{font-family:var(--ui);color:var(--muted);font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;padding-top:3px}
   .out{margin:14px 0 0;display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px}
   .out a{border-bottom:1px solid var(--rule)}
 
-  .cta{display:inline-block;margin:20px 0 0;font-size:14px;padding:11px 18px;
+  .cta{display:inline-block;margin:20px 0 0;font-family:var(--ui);font-size:13.5px;padding:11px 18px;
     border:1px solid var(--ink);border-radius:2px;background:var(--ink);color:var(--paper);
-    letter-spacing:.02em}
+    letter-spacing:.03em}
   .cta:hover{background:var(--accent);border-color:var(--accent);color:#fff}
 
   section.finale{margin-top:56px;padding:26px 22px;background:var(--paper2);border:1px solid var(--rule)}
   section.finale h2{margin-top:0}
   section.finale .lead{font-size:14.5px;color:var(--soft);margin:6px 0 18px}
   dl.cv{margin:0;display:grid;grid-template-columns:92px 1fr;gap:8px 14px;font-size:13.5px}
-  dl.cv dt{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);padding-top:3px}
+  dl.cv dt{font-family:var(--ui);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);padding-top:3px}
   dl.cv dd{margin:0}
   ul.press{list-style:none;margin:18px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:6px 18px;font-size:13px}
   .cvlinks{margin:20px 0 0;display:flex;flex-wrap:wrap;gap:8px}
-  .cvlinks a{font-size:12.5px;padding:8px 13px;border:1px solid var(--rule);border-radius:2px;background:var(--paper)}
+  .cvlinks a{font-family:var(--ui);font-size:12.5px;padding:8px 13px;border:1px solid var(--rule);border-radius:2px;background:var(--paper)}
   .cvlinks a:hover{border-color:var(--accent)}
 
   figure.mapfig{margin:34px 0 0}
@@ -454,10 +475,10 @@
   .dot{fill:var(--paper);stroke:var(--accent);stroke-width:1.4}
   .dot.last{fill:var(--accent)}
   .stn{fill:var(--ink)}
-  circle + text.num{font-family:var(--sans);font-size:9px;fill:var(--accent);text-anchor:middle}
+  circle + text.num{font-family:var(--ui);font-size:9px;fill:var(--accent);text-anchor:middle}
   .dot.last + text.num{fill:var(--paper)}
-  .lbl{font-family:var(--sans);font-size:8px;letter-spacing:.14em;fill:var(--muted)}
-  .lane{font-family:var(--sans);font-size:8px;letter-spacing:.1em;fill:var(--muted)}
+  .lbl{font-family:var(--ui);font-size:8px;letter-spacing:.14em;fill:var(--muted)}
+  .lane{font-family:var(--ui);font-size:8px;letter-spacing:.1em;fill:var(--muted)}
   figcaption{font-size:12px;color:var(--muted);margin-top:8px}
 
   ul.practical{list-style:none;margin:18px 0 0;padding:0}
@@ -467,7 +488,7 @@
 
   footer{margin-top:60px;padding-top:18px;border-top:1px solid var(--rule);
     font-size:11.5px;line-height:1.75;color:var(--muted)}
-  footer .upd{display:block;margin-top:8px;letter-spacing:.08em;text-transform:uppercase;font-size:10.5px}
+  footer .upd{display:block;margin-top:8px;font-family:var(--ui);letter-spacing:.14em;text-transform:uppercase;font-size:10px}
 
   @media (min-width:640px){
     ul.facts.row{grid-template-columns:repeat(4,1fr)}
@@ -616,7 +637,7 @@
   </section>
 
   <h2><span data-lang="ko">걷기 전에</span><span data-lang="en">Before you walk</span><span data-lang="ja">歩く前に</span><span data-lang="zh">出發前</span></h2>
-  <ul class="practical"><li><span class="k">01</span><span class="v"><span data-lang="ko"><b>요일</b> — 화–토가 가장 좋습니다. 일요일은 scho가, 월요일은 낫띵리튼이 문을 닫습니다.</span><span data-lang="en"><b>Days</b> — Tuesday to Saturday works best. SCHO closes on Sunday, Nothing Written on Monday.</span><span data-lang="ja"><b>曜日</b> — 火〜土がいちばん歩きやすいです。日曜はSCHO、月曜はナッシング・リトゥンが休みです。</span><span data-lang="zh"><b>日子</b> — 週二到週六最好走。週日 SCHO 休息，週一 Nothing Written 休息。</span></span></li><li><span class="k">02</span><span class="v"><span data-lang="ko"><b>시간</b> — 11시 무렵 출발하면 아키비스트에서 커피를 마시고 scho의 2시 개점에 맞물립니다.</span><span data-lang="en"><b>Timing</b> — Start around 11:00 and you reach SCHO as it opens at two.</span><span data-lang="ja"><b>時間</b> — 11時ごろ出発すると、アーキビストでコーヒーを飲んでからSCHOの14時開店に合います。</span><span data-lang="zh"><b>時間</b> — 十一點左右出發，會在 SCHO 兩點開門時抵達。</span></span></li><li><span class="k">03</span><span class="v"><span data-lang="ko"><b>예약</b> — 콜렉시옹 보야주스는 인스타그램 DM(@collection_voyageuse) 또는 070-7755-1775로 예약합니다.</span><span data-lang="en"><b>Booking</b> — Collection Voyageuse: Instagram DM (@collection_voyageuse) or +82 70 7755 1775.</span><span data-lang="ja"><b>予約</b> — Collection VoyageuseはInstagram DM（@collection_voyageuse）または +82 70 7755 1775。</span><span data-lang="zh"><b>預約</b> — Collection Voyageuse：Instagram DM（@collection_voyageuse）或 +82 70 7755 1775。</span></span></li><li><span class="k">04</span><span class="v"><span data-lang="ko"><b>이동</b> — 골목 안쪽이라 전용 주차 공간이 없습니다. 택시 기사에게 &quot;한남대로42길 31&quot;이라고 말하면 됩니다.</span><span data-lang="en"><b>Getting there</b> — The lane is residential and has no dedicated parking. Ask a taxi for &quot;31 Hannam-daero 42-gil&quot;.</span><span data-lang="ja"><b>アクセス</b> — 路地の奥で専用駐車場はありません。タクシーには「한남대로42길 31（ハンナムデロ42ギル31）」と伝えてください。</span><span data-lang="zh"><b>交通</b> — 巷弄內沒有專用停車位。搭計程車請說「한남대로42길 31」。</span></span></li><li><span class="k">05</span><span class="v"><span data-lang="ko"><b>확인</b> — 영업시간은 2026년 12월 확인 기준입니다. 출발 전에 각 매장의 인스타그램 공지를 한 번만 확인해 주세요.</span><span data-lang="en"><b>Check first</b> — Hours were verified in December 2026. One look at each shop&#x27;s Instagram before you set out is worth it.</span><span data-lang="ja"><b>確認</b> — 営業時間は2026年12月時点の確認です。出発前に各店のInstagramのお知らせをご確認ください。</span><span data-lang="zh"><b>確認</b> — 營業時間為2026年12月的確認結果。出發前請先看一下各店的 Instagram 公告。</span></span></li></ul>
+  <ul class="practical"><li><span class="k">01</span><span class="v"><span data-lang="ko"><b>요일</b> — 화–토가 가장 좋습니다. 일요일은 scho가, 월요일은 낫띵리튼이 문을 닫습니다.</span><span data-lang="en"><b>Days</b> — Tuesday to Saturday works best. SCHO closes on Sunday, Nothing Written on Monday.</span><span data-lang="ja"><b>曜日</b> — 火〜土がいちばん歩きやすいです。日曜はSCHO、月曜はナッシング・リトゥンが休みです。</span><span data-lang="zh"><b>日子</b> — 週二到週六最好走。週日 SCHO 休息，週一 Nothing Written 休息。</span></span></li><li><span class="k">02</span><span class="v"><span data-lang="ko"><b>시간</b> — 11시 무렵 출발하면 아키비스트에서 커피를 마시고 scho의 2시 개점에 맞물립니다.</span><span data-lang="en"><b>Timing</b> — Start around 11:00 and you reach SCHO as it opens at two.</span><span data-lang="ja"><b>時間</b> — 11時ごろ出発すると、アーキビストでコーヒーを飲んでからSCHOの14時開店に合います。</span><span data-lang="zh"><b>時間</b> — 十一點左右出發，會在 SCHO 兩點開門時抵達。</span></span></li><li><span class="k">03</span><span class="v"><span data-lang="ko"><b>예약</b> — 콜렉시옹 보야주스는 인스타그램 DM(@collection_voyageuse) 또는 070-7755-1775로 예약합니다.</span><span data-lang="en"><b>Booking</b> — Collection Voyageuse: Instagram DM (@collection_voyageuse) or +82 70 7755 1775.</span><span data-lang="ja"><b>予約</b> — Collection VoyageuseはInstagram DM（@collection_voyageuse）または +82 70 7755 1775。</span><span data-lang="zh"><b>預約</b> — Collection Voyageuse：Instagram DM（@collection_voyageuse）或 +82 70 7755 1775。</span></span></li><li><span class="k">04</span><span class="v"><span data-lang="ko"><b>이동</b> — 골목 안쪽이라 전용 주차 공간이 없습니다. 택시 기사에게 &quot;한남대로42길 31&quot;이라고 말하면 됩니다.</span><span data-lang="en"><b>Getting there</b> — The lane is residential and has no dedicated parking. Ask a taxi for &quot;31 Hannam-daero 42-gil&quot;.</span><span data-lang="ja"><b>アクセス</b> — 路地の奥で専用駐車場はありません。タクシーには「한남대로42길 31（ハンナムデロ42ギル31）」と伝えてください。</span><span data-lang="zh"><b>交通</b> — 巷弄內沒有專用停車位。搭計程車請說「한남대로42길 31」。</span></span></li><li><span class="k">05</span><span class="v"><span data-lang="ko"><b>확인</b> — 영업시간은 2026년 12월 확인 기준입니다. 출발 전에 각 매장의 인스타그램 공지를 확인해 주세요.</span><span data-lang="en"><b>Check first</b> — Hours were verified in December 2026. One look at each shop&#x27;s Instagram before you set out is worth it.</span><span data-lang="ja"><b>確認</b> — 営業時間は2026年12月時点の確認です。出発前に各店のInstagramのお知らせをご確認ください。</span><span data-lang="zh"><b>確認</b> — 營業時間為2026年12月的確認結果。出發前請先看一下各店的 Instagram 公告。</span></span></li></ul>
 
   <h2><span data-lang="ko">코스 도식</span><span data-lang="en">Route sketch</span><span data-lang="ja">コース略図</span><span data-lang="zh">路線示意</span></h2>
   <figure class="mapfig">
