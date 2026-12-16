@@ -1,0 +1,8 @@
+# Hannam-dong Design Walk — Collection Voyageuse (Studio HJRK)
+# GitHub Pages project site: https://studiohjrk.github.io/hannam-design-walk/
+# (The origin-level file, if any, is https://studiohjrk.github.io/robots.txt)
+
+User-agent: *
+Allow: /
+
+Sitemap: https://studiohjrk.github.io/hannam-design-walk/sitemap.xml

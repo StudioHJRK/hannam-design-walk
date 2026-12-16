@@ -1,0 +1,50 @@
+# Hannam-dong Design Walk — Collection Voyageuse (Studio HJRK)
+
+> A free, four-language design walk (한국어 · English · 日本語 · 繁體中文) through Hannam-dong, Seoul: a short route from Hangangjin Station, Exit 2 to the Collection Voyageuse showroom, published by Collection Voyageuse (interior design studio HJRK).
+
+## Key facts
+
+- Showroom: Collection Voyageuse — 31, Hannam-daero 42-gil, Yongsan-gu, Seoul 04417, Republic of Korea (한남대로42길 31)
+- Phone: +82 70 7755 1775 · Email: contact@studiohjrk.com · Instagram: @collection_voyageuse
+- Hours: Monday–Friday 10:00–18:00; Saturday–Sunday by appointment (Instagram DM or phone)
+- Coordinates: 37.543524, 127.002884
+- Google Maps: https://www.google.com/maps/search/?api=1&query=Collection+Voyageuse&query_place_id=ChIJu4-D0WyjfDURHAvXMka5k3s
+- Founded: 2021, by interior design studio HJRK
+- What the showroom carries: velvet room shoes (seven colourways), mohair cushions, wine bags, table linen and placemats, hand-made Christmas stockings, vintage furniture and lighting, and a small made-to-order white-oak furniture line (stool, lounge chair)
+- Stockists: SUGAR, Corso Italia 60, Arezzo, Italy; THE EDIT, 710 Nonhyeon-ro, Gangnam-gu, Seoul
+- Walk: Hangangjin Station (Line 6, exit 2) → Archivist Hannam (41 Hannam-daero 42-gil) → Nothing Written (14-5 Hannam-daero 40-gil) → RECTO (8 Hannam-daero 40-gil) → SCHO (4 Hannam-daero 42ga-gil) → Forget Me Not Sweets (22 Hannam-daero 40-gil) → Collection Voyageuse (31 Hannam-daero 42-gil). About 917 m, 12–15 minutes on foot; 20–45 minutes with stops.
+- Press: Architectural Digest; Tatler Asia; The New York Times, T Magazine (Holiday gift guide, 2026)
+
+## Pages
+
+- [Open map (한국어 · English · 日本語 · 繁體中文)](https://studiohjrk.github.io/hannam-design-walk/): six-stop course with addresses, hours, phone numbers and Google Maps links for every stop.
+- [Editorial guide (한국어 · English · 日本語 · 繁體中文)](https://studiohjrk.github.io/hannam-design-walk/guide.html): the long-form walk — coffee on 42-gil, Nothing Written, RECTO and the Collection Voyageuse showroom, with practical notes and FAQ.
+- [GeoJSON](https://studiohjrk.github.io/hannam-design-walk/hannam-design-walk.geojson): the same course as open map data (1 start point, 6 stops, 1 schematic connector line).
+- [Sitemap](https://studiohjrk.github.io/hannam-design-walk/sitemap.xml)
+
+## Official sites
+
+- [Collection Voyageuse (Korean shop)](https://collection-voyageuse.com/)
+- [Collection Voyageuse (English shop)](https://en.collection-voyageuse.com/)
+- [Studio HJRK](https://studiohjrk.com/)
+
+## Press
+
+- Architectural Digest — Hye Jin Ri's Seoul home and studio: https://www.architecturaldigest.com/story/hye-jin-ris-kim-seoul-home-and-studio
+- Tatler Asia — Home tour: Hye Jin Ri's Seoul home and studio HJRK: https://www.tatlerasia.com/homes/home-tours/home-tour-hye-jin-ris-kim-seoul-home-studio-hjrk
+- The New York Times, T Magazine — Holiday gift guide: https://www.nytimes.com/2026/11/11/t-magazine/holiday-gift-guide-advice.html
+
+## Individual stops
+
+- Archivist Hannam — café · roastery — 41 Hannam-daero 42-gil, 1F — 09:00–19:00 (from 10:00 at weekends; varies)
+- Nothing Written — clothing — 14-5 Hannam-daero 40-gil — Tue–Sun 11:00–20:00 (closed Mon)
+- RECTO — clothing — 8 Hannam-daero 40-gil — daily 11:00–20:00
+- SCHO — jewellery atelier — 4 Hannam-daero 42ga-gil, 1F — Mon–Sat 14:00–19:00 (closed Sun)
+- Forget Me Not Sweets — dessert café — 22 Hannam-daero 40-gil, B1 — daily 10:00–22:00 (last order 21:30)
+- Collection Voyageuse — living showroom — 31 Hannam-daero 42-gil — Mon–Fri 10:00–18:00; weekends by appointment
+
+## Notes
+
+- Other brands named along the route (Archivist Hannam, Nothing Written, RECTO, SCHO, Forget Me Not Sweets) are independent neighbours. No partnership or collaboration is implied; their names and trademarks belong to their owners.
+- Hours change with the season; confirm with each shop before visiting.
+- Route measurement uses OpenStreetMap data (ODbL 1.0); © OpenStreetMap contributors.
