@@ -10,7 +10,9 @@ Collection Voyageuse — 카탈로그 페이지 생성기
   · CV 사이트 AI 에이전트 대응 점검(2026-12-16) P1 #6·#8
 
 가드레일
-  · 가격·도매가·할인율·MOQ·계약 조건은 쓰지 않는다. 가격은 "Inquiry / 쇼룸 문의".
+  · 가격은 공식몰(국문 KRW · 영문 USD) 라이브 소비자가만 싣는다. 도매가·할인율·MOQ·Incoterms·계약 조건은
+    쓰지 않는다(Trade & FF&E 는 "프로젝트별 서면 합의 / Inquiry" 유지).
+  · 가격은 확인한 날짜(PRICE_CHECKED)를 붙여 싣고, 라이브에서 확인되지 않은 값은 추측하지 않는다.
   · 확인되지 않은 사실(방염 등급, COM/COL 가능 여부, 재고 수량, 수상·거래처)은 쓰지 않는다.
   · 브랜드 한글 표기: 컬렉션 보야지즈 (통일 표기).
 디자인: index.html·guide.html 과 같은 토큰 — Karla · Jeju Myeongjo(자체 서브셋) · Cormorant Garamond.
@@ -39,9 +41,16 @@ SHARE_IMG = "https://collection-voyageuse.com/web/upload/share-image-1-d57ac3e75
 DATE = "2026-12-17"
 DATE_KO = "2026년 12월 17일"
 
-LEAD_TEXTILE = "In stock: dispatched in 1–2 weeks · made to order: 4–6 weeks"
-LEAD_FURNITURE = "Made to order: 4–6 weeks · edition stock changes weekly — confirm the current edition list before ordering"
+# 리드타임은 전 품목·안내문에서 같은 표기를 쓴다 (사용자 승인, 2026-12-17)
+LEAD_TEXTILE = "1–2 weeks in stock · 4–6 weeks made to order"
+LEAD_FURNITURE = LEAD_TEXTILE
 LEAD_CARPET = "Quoted per commission"
+LEAD_TEXTILE_KO = "재고 1–2주 · 제작 4–6주"
+LEAD_CARPET_KO = "주문별 견적·일정"
+
+# 공식몰 소비자가 — 2026-12-17 라이브 상품 페이지에서 직접 확인
+#   국문몰 collection-voyageuse.com (KRW) · 영문몰 en.collection-voyageuse.com (USD)
+PRICE_CHECKED = "2026-12-17"
 
 CARE_SOFT = "Do not machine wash · do not bleach · do not tumble dry · do not iron · do not wet clean"
 
@@ -55,7 +64,7 @@ FAMILIES = [
         intro_en="Venetian-style loafer slippers in soft velvet, trimmed with a grosgrain ribbon and finished with an embroidered C.V. logo on the velvet insole and a natural leather outsole. Each pair comes with a cotton dust bag.",
         intro_ko="벨벳에 그로스그레인 리본을 두른 베네치안 스타일 룸 슈즈. 벨벳 인솔에 C.V. 로고를 자수하고 천연가죽 아웃솔을 달았습니다. 한 켤레마다 코튼 더스트백이 함께 갑니다.",
         items=[
-            I(id="cv-room-shoes-oslo", style_no="CV-RS-OSLO", name_en="Room shoes — Oslo", name_ko="룸 슈즈 오슬로",
+            I(id="cv-room-shoes-oslo", price_krw=250000, price_usd=250, style_no="CV-RS-OSLO", name_en="Room shoes — Oslo", name_ko="룸 슈즈 오슬로",
               colour="Dark brown velvet / deep teal ribbon",
               colour_ko="다크브라운 벨벳 / 딥틸 리본",
               sizes="S (235–245 mm) · M (250–260 mm)",
@@ -64,7 +73,7 @@ FAMILIES = [
               includes="Cotton dust bag",
               url_en=CV_EN + "product/room-shoes-oslo/33/", url_ko=CV_SITE + "product/room-shoes-oslo/33/",
               image="https://en.collection-voyageuse.com/web/product/big/202510/0f32ed964d5b05ce16dc35610ffc043e.png"),
-            I(id="cv-room-shoes-palermo", style_no="CV-RS-PALERMO", name_en="Room shoes — Palermo", name_ko="룸 슈즈 팔레르모",
+            I(id="cv-room-shoes-palermo", price_krw=250000, price_usd=250, style_no="CV-RS-PALERMO", name_en="Room shoes — Palermo", name_ko="룸 슈즈 팔레르모",
               colour="Olive velvet / mint ribbon",
               colour_ko="올리브 벨벳 / 민트 리본",
               sizes="S (235–245 mm) · M (250–260 mm)",
@@ -73,7 +82,7 @@ FAMILIES = [
               includes="Cotton dust bag",
               url_en=CV_EN + "product/room-shoes-palermo/36/", url_ko=CV_SITE + "product/room-shoes-palermo/36/",
               image="https://en.collection-voyageuse.com/web/product/big/202510/5eed630c9bdc8306dedb41465aa6b74a.png"),
-            I(id="cv-room-shoes-mustard", style_no="CV-RS-MUSTARD", name_en="Room shoes — Mustard", name_ko="룸 슈즈 머스터드",
+            I(id="cv-room-shoes-mustard", price_krw=250000, price_usd=250, style_no="CV-RS-MUSTARD", name_en="Room shoes — Mustard", name_ko="룸 슈즈 머스터드",
               colour="Mustard yellow velvet",
               colour_ko="머스터드 옐로 벨벳",
               sizes="S (235–245 mm) · M (250–260 mm)",
@@ -82,7 +91,7 @@ FAMILIES = [
               includes="Cotton dust bag",
               url_en=CV_EN + "product/room-shoes-mustard/50/", url_ko=CV_SITE + "product/room-shoes-mustard/50/",
               image="https://en.collection-voyageuse.com/web/product/big/202510/eca5893637672be27b82a078e5a2d8de.png"),
-            I(id="cv-room-shoes-sea-blue", style_no="CV-RS-SEABLUE", name_en="Room shoes — Sea Blue", name_ko="룸 슈즈 씨 블루",
+            I(id="cv-room-shoes-sea-blue", price_krw=250000, price_usd=250, style_no="CV-RS-SEABLUE", name_en="Room shoes — Sea Blue", name_ko="룸 슈즈 씨 블루",
               colour="Sea blue velvet",
               colour_ko="씨 블루 벨벳",
               sizes="S (235–245 mm) · M (250–260 mm)",
@@ -91,7 +100,7 @@ FAMILIES = [
               includes="Cotton dust bag",
               url_en=CV_EN + "product/room-shoes-sea-blue/51/", url_ko=CV_SITE + "product/room-shoes-sea-blue/51/",
               image="https://en.collection-voyageuse.com/web/product/big/202510/e46fa4f6cb3893a298e9a16f4d82ad67.png"),
-            I(id="cv-room-shoes-iron-grey", style_no="CV-RS-IRONGREY", name_en="Room shoes — Iron Grey", name_ko="룸 슈즈 아이언 그레이",
+            I(id="cv-room-shoes-iron-grey", price_krw=250000, price_usd=250, style_no="CV-RS-IRONGREY", name_en="Room shoes — Iron Grey", name_ko="룸 슈즈 아이언 그레이",
               colour="Iron grey velvet",
               colour_ko="아이언 그레이 벨벳",
               sizes="S (235–245 mm) · M (250–260 mm)",
@@ -100,7 +109,7 @@ FAMILIES = [
               includes="Cotton dust bag",
               url_en=CV_EN + "product/room-shoes-iron-grey/52/", url_ko=CV_SITE + "product/room-shoes-iron-grey/52/",
               image="https://en.collection-voyageuse.com/web/product/big/202510/a9762c24b84fec7a570607a8d91dcdd4.png"),
-            I(id="cv-room-shoes-uluru", style_no="CV-RS-ULURU", name_en="Room shoes — Uluru", name_ko="룸 슈즈 울루루",
+            I(id="cv-room-shoes-uluru", price_krw=250000, price_usd=250, style_no="CV-RS-ULURU", name_en="Room shoes — Uluru", name_ko="룸 슈즈 울루루",
               colour="Barn red velvet / molten lava ribbon",
               colour_ko="번 레드 벨벳 / 몰튼 라바 리본",
               sizes="L–XL",
@@ -109,7 +118,7 @@ FAMILIES = [
               includes="Cotton dust bag",
               url_en=CV_EN + "product/room-shoes-uluru/35/", url_ko=CV_SITE + "product/room-shoes-uluru/35/",
               image="https://en.collection-voyageuse.com/web/product/big/202510/ac60dc14e02e8cc4ca49b4d995a8c2fa.png"),
-            I(id="cv-room-shoes-komodo", style_no="", name_en="Room shoes — Komodo", name_ko="룸 슈즈 코모도",
+            I(id="cv-room-shoes-komodo", price_krw=250000, price_usd=None, stock_usd="OutOfStock", style_no="", name_en="Room shoes — Komodo", name_ko="룸 슈즈 코모도",
               colour="Navy velvet / light green ribbon",
               colour_ko="네이비 벨벳 / 연두 리본",
               sizes="L (265–275 mm) · XL (285–295 mm)",
@@ -123,7 +132,7 @@ FAMILIES = [
         materials_ko="벨벳 PES 100% · 그로스그레인 리본 RY 100% · 천연가죽 아웃솔 · 한국 제조",
         care=CARE_SOFT,
         care_ko="세탁기 사용 금지 · 표백 금지 · 건조기 금지 · 다림질 금지 · 물세탁 금지",
-        lead_time=LEAD_TEXTILE, lead_time_ko="재고 1–2주 내 출고 · 제작 주문 4–6주",
+        lead_time=LEAD_TEXTILE, lead_time_ko=LEAD_TEXTILE_KO,
         note="Packed weight about 0.55 kg per pair (box and dust bag).",
     ),
     dict(
@@ -133,7 +142,7 @@ FAMILIES = [
         intro_en="A square cushion with a soft curved silhouette: a 100% European mohair face over a cotton shell filled with feathers and down, a hidden zip and a woven C.V. label.",
         intro_ko="부드러운 곡선의 사각 쿠션. 유럽산 모헤어 100% 표면, 깃털·다운을 넣은 코튼 내피, 숨은 지퍼와 직조 C.V. 라벨.",
         items=[
-            I(id="cv-cushion-pistachio", style_no="CV-MC-PISTACHIO", name_en="Mohair cushion — Pistachio", name_ko="모헤어 쿠션 피스타치오",
+            I(id="cv-cushion-pistachio", price_krw=550000, price_usd=430, style_no="CV-MC-PISTACHIO", name_en="Mohair cushion — Pistachio", name_ko="모헤어 쿠션 피스타치오",
               colour="Pistachio — fresh green",
               colour_ko="피스타치오 — 산뜻한 그린",
               sizes="420 × 420 mm",
@@ -141,7 +150,7 @@ FAMILIES = [
               dimensions_ko="420 × 420 mm",
               url_en=CV_EN + "product/pistachio/22/", url_ko=CV_SITE + "product/pistachio/22/",
               image="https://en.collection-voyageuse.com/web/product/big/202309/1c1c2538b5dad36058d198dba811d608.jpg"),
-            I(id="cv-cushion-cognac", style_no="CV-MC-COGNAC", name_en="Mohair cushion — Cognac", name_ko="모헤어 쿠션 코냑",
+            I(id="cv-cushion-cognac", price_krw=550000, price_usd=430, style_no="CV-MC-COGNAC", name_en="Mohair cushion — Cognac", name_ko="모헤어 쿠션 코냑",
               colour="Cognac — aged brandy brown",
               colour_ko="코냑 — 익은 브랜디 브라운",
               sizes="420 × 420 mm",
@@ -149,7 +158,7 @@ FAMILIES = [
               dimensions_ko="420 × 420 mm",
               url_en=CV_EN + "product/cognac/23/", url_ko=CV_SITE + "product/cognac/23/",
               image="https://en.collection-voyageuse.com/web/product/big/202309/bb3fc6beba0e84ae79a9e854ab5555ba.jpg"),
-            I(id="cv-cushion-dune", style_no="CV-MC-DUNE", name_en="Mohair cushion — Dune", name_ko="모헤어 쿠션 듄",
+            I(id="cv-cushion-dune", price_krw=650000, price_usd=510, style_no="CV-MC-DUNE", name_en="Mohair cushion — Dune", name_ko="모헤어 쿠션 듄",
               colour="Dune — high-pile sand with sheen",
               colour_ko="듄 — 광택 있는 하이파일 샌드",
               sizes="420 × 420 mm",
@@ -162,7 +171,7 @@ FAMILIES = [
         materials_ko="표면 모헤어 100%(유럽) · 충전재 깃털·다운, 코튼 내피 · 숨은 지퍼 · 직조 C.V. 라벨 · 한국 제조",
         care="Do not machine wash · do not bleach · do not tumble dry · do not iron · do not wet clean. To clean, separate the cover at the side zip and dry clean the cover only.",
         care_ko="세탁기·표백·건조기·다림질·물세탁 금지. 측면 지퍼로 커버를 분리한 뒤 커버만 드라이클리닝.",
-        lead_time=LEAD_TEXTILE, lead_time_ko="재고 1–2주 내 출고 · 제작 주문 4–6주",
+        lead_time=LEAD_TEXTILE, lead_time_ko=LEAD_TEXTILE_KO,
         note="Bulkier than it looks: carton volume makes cushions a consolidated-freight item. For international orders the studio quotes freight per basket.",
     ),
     dict(
@@ -172,7 +181,7 @@ FAMILIES = [
         intro_en="An octagonal cotton placemat with a grosgrain ribbon edge, four to a set in one colourway, on fabric woven in Europe.",
         intro_ko="팔각형 코튼 플레이스매트. 그로스그레인 리본 테두리, 같은 색 4장 한 세트, 유럽산 원단.",
         items=[
-            I(id="cv-placemat-set4", style_no="CV-PM-SET4", name_en="Placemat — set of 4", name_ko="플레이스매트 — 4장 세트",
+            I(id="cv-placemat-set4", price_krw=150000, price_usd=140, style_no="CV-PM-SET4", name_en="Placemat — set of 4", name_ko="플레이스매트 — 4장 세트",
               colour="Red · Green · Mint · Light grey (one colour per set)",
               colour_ko="레드 · 그린 · 민트 · 라이트그레이 (세트당 한 색)",
               sizes="355 × 465 mm",
@@ -184,7 +193,7 @@ FAMILIES = [
         materials="100% cotton · fabric from Europe · grosgrain ribbon edge · made in Korea",
         materials_ko="코튼 100% · 유럽산 원단 · 그로스그레인 리본 테두리 · 한국 제조",
         care="", care_ko="",
-        lead_time=LEAD_TEXTILE, lead_time_ko="재고 1–2주 내 출고 · 제작 주문 4–6주",
+        lead_time=LEAD_TEXTILE, lead_time_ko=LEAD_TEXTILE_KO,
         note="Packed weight about 0.7 kg per set of four.",
     ),
     dict(
@@ -194,7 +203,7 @@ FAMILIES = [
         intro_en="A black canvas bottle bag with a soft velvet ribbon handle, a waterproof lining and 5 mm foam padding — for BYOB dinners, picnics and a bottle given as a gift.",
         intro_ko="검정 캔버스 병 주머니에 벨벳 리본 손잡이, 방수 안감과 5 mm 폼 패딩. BYOB 저녁, 피크닉, 선물용 병에.",
         items=[
-            I(id="cv-wine-bag-blue", style_no="CV-WB-BLUE", name_en="Wine bag — Blue", name_ko="와인백 블루",
+            I(id="cv-wine-bag-blue", price_krw=110000, price_usd=90, style_no="CV-WB-BLUE", name_en="Wine bag — Blue", name_ko="와인백 블루",
               colour="Black canvas / blue velvet handle",
               colour_ko="블랙 캔버스 / 블루 벨벳 손잡이",
               sizes="320 (h) × 100 (dia) mm",
@@ -202,7 +211,7 @@ FAMILIES = [
               dimensions_ko="320(높이) × 100(지름) mm",
               url_en=CV_EN + "product/wine-bag-blue/54/", url_ko=CV_SITE + "product/wine-bag-blue/54/",
               image="https://en.collection-voyageuse.com/web/product/big/202511/233af6bb886c9a81f965d3b19bc18d5a.png"),
-            I(id="cv-wine-bag-green", style_no="CV-WB-GREEN", name_en="Wine bag — Green", name_ko="와인백 그린",
+            I(id="cv-wine-bag-green", price_krw=110000, price_usd=90, style_no="CV-WB-GREEN", name_en="Wine bag — Green", name_ko="와인백 그린",
               colour="Black canvas / green velvet handle",
               colour_ko="블랙 캔버스 / 그린 벨벳 손잡이",
               sizes="320 (h) × 100 (dia) mm",
@@ -210,7 +219,7 @@ FAMILIES = [
               dimensions_ko="320(높이) × 100(지름) mm",
               url_en=CV_EN + "product/wine-bag-green/55/", url_ko=CV_SITE + "product/wine-bag-green/55/",
               image="https://en.collection-voyageuse.com/web/product/big/202511/be232d416f9b2a6e443a9d598b741806.png"),
-            I(id="cv-wine-bag-pink", style_no="", name_en="Wine bag — Pink", name_ko="와인백 핑크",
+            I(id="cv-wine-bag-pink", price_krw=110000, price_usd=90 , stock_krw="OutOfStock" , stock_usd="OutOfStock", style_no="", name_en="Wine bag — Pink", name_ko="와인백 핑크",
               colour="Black canvas / pink velvet handle",
               colour_ko="블랙 캔버스 / 핑크 벨벳 손잡이",
               sizes="320 (h) × 100 (dia) mm",
@@ -223,7 +232,7 @@ FAMILIES = [
         materials_ko="코튼 캔버스 몸체 · 벨벳 리본 손잡이 · 방수 안감 · 5 mm 폼 패딩 · 한국 제조",
         care=CARE_SOFT,
         care_ko="세탁기 사용 금지 · 표백 금지 · 건조기 금지 · 다림질 금지 · 물세탁 금지",
-        lead_time=LEAD_TEXTILE, lead_time_ko="재고 1–2주 내 출고 · 제작 주문 4–6주",
+        lead_time=LEAD_TEXTILE, lead_time_ko=LEAD_TEXTILE_KO,
         note="About 0.25 kg packed — the lightest piece to send abroad, and the usual add-on to a gift order.",
     ),
     dict(
@@ -233,7 +242,7 @@ FAMILIES = [
         intro_en="A fabric tissue cover draped over the box, curved at the corners and edged with a grosgrain ribbon, in silk and linen-silk from France and Italy.",
         intro_ko="티슈 박스 위로 흘러내리는 원단 커버. 모서리의 곡선과 그로스그레인 리본 테두리, 프랑스·이탈리아 실크와 린넨실크.",
         items=[
-            I(id="cv-tissue-cover-2026", style_no="CV-TC-2026", name_en="Tissue cover 2026", name_ko="티슈 커버 2026",
+            I(id="cv-tissue-cover-2026", price_krw=90000, price_usd=100 , stock_krw="OutOfStock" , stock_usd="OutOfStock", style_no="CV-TC-2026", name_en="Tissue cover 2026", name_ko="티슈 커버 2026",
               colour="Oliva · Avorio · Cioccolato · Cipria",
               colour_ko="올리바 · 아보리오 · 치오콜라토 · 치프리아",
               sizes="270 × 365 mm",
@@ -246,7 +255,7 @@ FAMILIES = [
         materials_ko="유럽산 실크·린넨실크 · 프랑스·이탈리아 원단 · 그로스그레인 리본 테두리 · 한국 제조",
         care="Dry clean only · do not tumble dry · do not iron",
         care_ko="드라이클리닝만 · 건조기 금지 · 다림질 금지",
-        lead_time=LEAD_TEXTILE, lead_time_ko="재고 1–2주 내 출고 · 제작 주문 4–6주",
+        lead_time=LEAD_TEXTILE, lead_time_ko=LEAD_TEXTILE_KO,
         note="About 0.22 kg packed.",
     ),
     dict(
@@ -256,7 +265,7 @@ FAMILIES = [
         intro_en="Handmade stockings in European fabrics, fifteen colourways, each with a hanging loop.",
         intro_ko="유럽산 원단으로 손수 만든 스타킹. 15가지 배색, 걸이 고리 포함.",
         items=[
-            I(id="cv-stocking-holiday-2026", style_no="CV-XS-HOL26", name_en="Christmas stocking — Holiday 2026", name_ko="크리스마스 스타킹 — 홀리데이 2026",
+            I(id="cv-stocking-holiday-2026", price_krw=130000, price_usd=110, style_no="CV-XS-HOL26", name_en="Christmas stocking — Holiday 2026", name_ko="크리스마스 스타킹 — 홀리데이 2026",
               colour="15 colourways: 01 Black_Ivory · 02 Black_Palm tree · 03 Black_Pattern · 04 Blue_Houndstooth · 05 Blue_Blue · 06 Brown_Dotted · 07 Chocolate_Brown · 08 Green_Blue · 09 Green_Ivory · 10 Grey_Dotted · 11 Ivory_French Grey · 12 Olive_Blue · 13 Red_Grey · 14 Grey_White · 15 Yellow_Dark",
               colour_ko="15가지 배색 (01 블랙_아이보리 → 15 옐로_다크)",
               sizes="390 (h) × 160 (w) mm",
@@ -268,9 +277,8 @@ FAMILIES = [
         materials="European fabrics · hanging loop · made in Korea",
         materials_ko="유럽산 원단 · 걸이 고리 · 한국 제조",
         care="", care_ko="",
-        lead_time="Seasonal: in stock 1–2 weeks · production 4–6 weeks; the season's colourways are ordered ahead of Q4",
-        lead_time_ko="시즌 상품: 재고 1–2주 내 출고 · 제작 4–6주. 4분기 물량은 미리 주문",
-        note="About 0.15 kg packed.",
+        lead_time=LEAD_TEXTILE, lead_time_ko=LEAD_TEXTILE_KO,
+        note="About 0.15 kg packed. Seasonal: the season's colourways are ordered ahead of Q4 — the studio confirms which ones are still open before ordering.",
     ),
     dict(
         slug="stool", no="07",
@@ -279,7 +287,7 @@ FAMILIES = [
         intro_en="A hand-finished white oak stool with a cushioned top: elegantly proportioned curves above straight oval legs that run diagonally to the floor. Each edition is numbered and upholstered in one of five fabrics.",
         intro_ko="손마감 화이트 오크 스툴. 곡선의 쿠션과 비스듬히 뻗은 타원형 다리, 다섯 가지 원단 중 하나로 마감한 넘버드 에디션.",
         items=[
-            I(id="cv-stool-edition", style_no="CV-ST-ED", name_en="Stool — studio HJRK edition", name_ko="스툴 — 스튜디오 HJRK 에디션",
+            I(id="cv-stool-edition", price_krw=1760000, price_usd=1500, style_no="CV-ST-ED", name_en="Stool — studio HJRK edition", name_ko="스툴 — 스튜디오 HJRK 에디션",
               colour="Five fabrics · editions ed.001–ed.005",
               colour_ko="원단 5종 · 에디션 ed.001–ed.005",
               sizes="H 380 × W 570 × D 320 mm",
@@ -292,8 +300,8 @@ FAMILIES = [
         materials_ko="화이트 오크 손마감 · 원단 마감 시트 · 한국 제조 · 넘버드 에디션",
         care="Dust with a dry cloth; keep out of direct sun. Fabric care depends on the edition.",
         care_ko="마른 천으로 닦고 직사광선을 피할 것. 원단 관리는 에디션에 따름.",
-        lead_time=LEAD_FURNITURE, lead_time_ko="제작 주문 4–6주 · 에디션 재고는 매주 바뀌므로 주문 전 현재 리스트 확인",
-        note="About 12 kg packed, one unit per carton.",
+        lead_time=LEAD_FURNITURE, lead_time_ko=LEAD_TEXTILE_KO,
+        note="About 12 kg packed, one unit per carton. Edition stock changes weekly — confirm the current edition list before ordering.",
     ),
     dict(
         slug="lounge-chair", no="08",
@@ -302,7 +310,7 @@ FAMILIES = [
         intro_en="The chair edition of the same studio form in white oak: a balanced, seamless cushion volume on straight oval legs, made in fifteen fabrics, each edition numbered.",
         intro_ko="같은 스튜디오 조형의 체어 에디션. 화이트 오크에 이음새 없이 이어지는 쿠션 볼륨, 열다섯 가지 원단, 넘버드 에디션.",
         items=[
-            I(id="cv-lounge-chair-edition", style_no="CV-LC-ED", name_en="Lounge chair — studio HJRK edition", name_ko="라운지 체어 — 스튜디오 HJRK 에디션",
+            I(id="cv-lounge-chair-edition", price_krw=2900000, price_usd=2300, style_no="CV-LC-ED", name_en="Lounge chair — studio HJRK edition", name_ko="라운지 체어 — 스튜디오 HJRK 에디션",
               colour="Fifteen fabrics · editions ed.001–ed.014",
               colour_ko="원단 15종 · 에디션 ed.001–ed.014",
               sizes="H 680 × W 570 × D 600 mm",
@@ -315,8 +323,8 @@ FAMILIES = [
         materials_ko="화이트 오크 손마감 · 시트·백 원단 마감 · 한국 제조 · 넘버드 에디션",
         care="Dust with a dry cloth; keep out of direct sun. Fabric care depends on the edition.",
         care_ko="마른 천으로 닦고 직사광선을 피할 것. 원단 관리는 에디션에 따름.",
-        lead_time=LEAD_FURNITURE, lead_time_ko="제작 주문 4–6주 · 에디션 재고는 매주 바뀌므로 주문 전 현재 리스트 확인",
-        note="About 16 kg packed, one unit per carton.",
+        lead_time=LEAD_FURNITURE, lead_time_ko=LEAD_TEXTILE_KO,
+        note="About 16 kg packed, one unit per carton. Edition stock changes weekly — confirm the current edition list before ordering.",
     ),
     dict(
         slug="carpet", no="09",
@@ -325,7 +333,7 @@ FAMILIES = [
         intro_en="Carpet is made to order rather than sold from stock. Send the dimensions, the room and the colour direction, and the studio quotes the commission.",
         intro_ko="카펫은 재고 판매가 아니라 주문 제작입니다. 치수와 공간, 원하는 색의 방향을 보내 주시면 스튜디오가 견적과 일정을 회신합니다.",
         items=[
-            I(id="cv-carpet-commission", style_no="", name_en="Carpet — commission", name_ko="카펫 — 주문 제작",
+            I(id="cv-carpet-commission", price_krw=None, price_usd=None, style_no="", name_en="Carpet — commission", name_ko="카펫 — 주문 제작",
               colour="Set per commission",
               colour_ko="주문별 결정",
               sizes="Set per commission",
@@ -337,7 +345,7 @@ FAMILIES = [
         materials="Quoted per commission",
         materials_ko="주문별 견적",
         care="", care_ko="",
-        lead_time=LEAD_CARPET, lead_time_ko="주문별 견적·일정",
+        lead_time=LEAD_CARPET, lead_time_ko=LEAD_CARPET_KO,
         note="The image on this page is an example of a completed commission, not a stock item.",
     ),
 ]
@@ -345,6 +353,49 @@ FAMILIES = [
 # ── 공통 문구 ────────────────────────────────────────────────────────────────
 PRICE_LINE_EN = "Price — Inquiry"
 PRICE_LINE_KO = "가격 — 쇼룸 문의"
+PRICE_NOTE_EN = "Official shop price · 공식몰 소비자가"
+PRICE_NOTE_KO = "공식몰 소비자가"
+PRICE_SOURCE_EN = "checked against the official shop on " + PRICE_CHECKED
+
+
+def krw(n):
+    return "₩" + f"{n:,}"
+
+
+def usd(n):
+    return "US$" + f"{n:,}"
+
+
+def price_pairs(it):
+    """[(‘₩250,000’, ‘KRW’), (‘US$250’, ‘USD’)] — 값이 확인된 통화만."""
+    out = []
+    if it.get("price_krw"):
+        out.append((krw(it["price_krw"]), "KRW"))
+    if it.get("price_usd"):
+        out.append((usd(it["price_usd"]), "USD"))
+    return out
+
+
+def price_text(it, sep=" · "):
+    """평문 가격 — 스펙 표·JSON-LD additionalProperty·llms 용."""
+    pairs = price_pairs(it)
+    if not pairs:
+        return "Inquiry — quoted per commission · 가격 — 쇼룸 문의"
+    return sep.join(p[0] for p in pairs)
+
+
+def stock_note_html(it):
+    kr_off = it.get("stock_krw") == "OutOfStock"
+    us_off = it.get("stock_usd") == "OutOfStock"
+    if kr_off and us_off:
+        text = "Out of stock in both shops · 두 스토어 모두 품절"
+    elif kr_off:
+        text = "Out of stock at the Korean shop · 국문몰 품절"
+    elif us_off:
+        text = "Out of stock at the English shop · 영문몰 품절"
+    else:
+        return ""
+    return f'<span class="stock">{esc(text)}</span>'
 SHIPPING_EN = ("Ships from Seoul, Korea: Korea (domestic courier), Japan, the United States and Hong Kong, "
                "and other destinations by EMS or courier. International shipping fees apply; bulky pieces "
                "(cushions, furniture, carpet) are quoted as consolidated freight.")
@@ -369,8 +420,10 @@ AGENT_POLICY = [
      "allowed", f'mailto:{CV_EMAIL}'),
     ("Crawl and index the site for search",
      "allowed", "robots.txt · sitemap.xml"),
-    ("State a price, discount, MOQ, wholesale rate or contract term as the brand's own",
-     "not-allowed", "Price and terms on inquiry; agreed in writing per project"),
+    ("Quote the published retail price, with the date it was checked and a link to the official shop",
+     "allowed", f"This page · products.json · {CV_SITE}"),
+    ("State a discount, wholesale rate, MOQ or contract term as the brand's own",
+     "not-allowed", "Trade terms are agreed in writing per project; retail prices are the official shop's"),
     ("Write, submit, translate or amend a customer review, rating or testimonial",
      "not-allowed", "Reviews are left by customers themselves"),
     ("Enter a promotion, giveaway or event, or claim an allocation or hold of stock, on someone's behalf",
@@ -448,7 +501,7 @@ def agent_policy_block(heading="Agent access policy"):
       <tbody>{body}</tbody>
     </table>
     <p class="note">Official entry points for agents: <a href="products.json">products.json</a> (all {FACT_ITEMS}
-      pieces, no prices), <a href="llms.txt">llms.txt</a> (site facts and this policy), and
+      pieces, with the official shop retail price in KRW and USD), <a href="llms.txt">llms.txt</a> (site facts and this policy), and
       <a href="mailto:{CV_EMAIL}">{CV_EMAIL}</a> for anything that is not reading.</p>
   </section>
 '''
@@ -532,10 +585,15 @@ CSS = r"""
   table.spec th,table.spec td{text-align:left;vertical-align:top;padding:7px 0;border-bottom:1px solid var(--rule)}
   table.spec th{width:33%;color:var(--muted);font-weight:400;letter-spacing:.02em;padding-right:14px}
   table.spec td{color:var(--ink)}
-  .pricerow{display:flex;flex-wrap:wrap;align-items:baseline;gap:10px;margin:14px 0 8px;font-size:14px}
-  .pricerow b{font-weight:500;letter-spacing:.04em;text-transform:uppercase;font-size:11.5px;
-    border:1px solid var(--ink);padding:4px 10px}
-  .pricerow .k{font-family:var(--ko);color:var(--muted);font-size:13px}
+  .pricerow{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 16px;margin:14px 0 8px;font-size:14px}
+  .pricerow .amt{font-family:var(--serif);font-size:21px;line-height:1.25;letter-spacing:.01em;
+    border-bottom:1px solid var(--rule);padding-bottom:2px}
+  .pricerow .amt i{font-family:var(--ui);font-style:normal;font-size:10px;letter-spacing:.14em;
+    text-transform:uppercase;color:var(--muted);margin-left:6px;vertical-align:2px}
+  .pricerow .inquiry{border:1px solid var(--ink);padding:4px 10px;font-size:11.5px;
+    font-weight:500;letter-spacing:.04em;text-transform:uppercase}
+  .pricerow .k{font-family:var(--ko);color:var(--muted);font-size:12.5px;flex:1 1 100%}
+  .pricerow .stock{font-family:var(--ko);color:#8a3b3b;font-size:12.5px;flex:1 1 100%}
   p.shoplinks{font-size:13.5px;margin:8px 0 0;color:var(--muted)}
   p.note{font-size:13px;line-height:1.7;color:var(--muted);margin:10px 0 0}
   .box{background:var(--paper2);padding:22px 22px;margin:34px 0 0;border-left:2px solid var(--gold)}
@@ -649,12 +707,41 @@ def org_node():
     }
 
 
+def offers_for(it):
+    """schema.org Offer — 공식몰 라이브 소비자가만. 확인 안 된 통화는 넣지 않는다."""
+    out = []
+    if it.get("price_krw"):
+        out.append({
+            "@type": "Offer",
+            "@id": COLL_URL + "#" + it["id"] + "-krw",
+            "price": it["price_krw"],
+            "priceCurrency": "KRW",
+            "availability": "https://schema.org/" + it.get("stock_krw", "InStock"),
+            "url": it["url_ko"],
+            "seller": {"@id": CV_STORE_ID},
+        })
+    if it.get("price_usd"):
+        out.append({
+            "@type": "Offer",
+            "@id": COLL_URL + "#" + it["id"] + "-usd",
+            "price": it["price_usd"],
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/" + it.get("stock_usd", "InStock"),
+            "url": it["url_en"],
+            "seller": {"@id": CV_STORE_ID},
+        })
+    return out
+
+
 def product_node(fam, it):
     props = [
         {"@type": "PropertyValue", "name": "Dimensions", "value": it["dimensions"]},
         {"@type": "PropertyValue", "name": "Lead time", "value": fam["lead_time"]},
         {"@type": "PropertyValue", "name": "Made in", "value": "Korea"},
-        {"@type": "PropertyValue", "name": "Price", "value": "Inquiry — not published; contact the showroom"},
+        {"@type": "PropertyValue", "name": "Price",
+         "value": price_text(it) + " — official online shop retail price, checked " + PRICE_CHECKED
+                  if price_pairs(it) else
+                  "Inquiry — quoted per commission; contact the showroom"},
     ]
     if it.get("includes"):
         props.append({"@type": "PropertyValue", "name": "Included", "value": it["includes"]})
@@ -677,6 +764,9 @@ def product_node(fam, it):
         "countryOfOrigin": "KR",
         "additionalProperty": props,
     }
+    offers = offers_for(it)
+    if offers:
+        node["offers"] = offers
     if it.get("style_no"):
         node["sku"] = it["style_no"]
         node["mpn"] = it["style_no"]
@@ -698,7 +788,7 @@ def collection_ld():
                 "@id": COLL_URL + "#page",
                 "url": COLL_URL,
                 "name": "Collection Voyageuse — collection catalogue",
-                "description": "Plain-text specifications for every Collection Voyageuse piece: room shoes, mohair cushions, placemats, wine bags, tissue covers, Christmas stockings, white-oak furniture and made-to-order carpet. Prices on inquiry.",
+                "description": "Plain-text specifications for every Collection Voyageuse piece: room shoes, mohair cushions, placemats, wine bags, tissue covers, Christmas stockings, white-oak furniture and made-to-order carpet. Official shop retail prices in KRW and USD.",
                 "inLanguage": ["en", "ko"],
                 "isPartOf": {"@type": "WebSite", "@id": SITE_URL + "#website", "url": SITE_URL,
                              "name": "Hannam-dong Design Walk"},
@@ -739,22 +829,39 @@ def spec_rows(fam, it):
     if fam.get("care"):
         rows.append(("Care", esc(fam["care"])))
     rows.append(("Lead time", esc(fam["lead_time"])))
+    if price_pairs(it):
+        rows.append(("Price", price_text(it, " · ") +
+                     f' <span class="ko" style="color:var(--muted)">— 공식몰 소비자가 · official shop, checked {PRICE_CHECKED}</span>'))
+    else:
+        rows.append(("Price", "Inquiry — quoted per commission · 가격 — 쇼룸 문의"))
     rows.append(("Made in", "Korea · 한국"))
     body = "".join(f"<tr><th>{k}</th><td>{v}</td></tr>" for k, v in rows)
     return f'<table class="spec"><tbody>{body}</tbody></table>'
 
 
 def item_html(fam, it):
-    shop = (f'<a href="{it["url_en"]}" target="_blank" rel="noopener">English shop ↗</a>'
-            f' · <a href="{it["url_ko"]}" target="_blank" rel="noopener">국문 스토어 ↗</a>')
+    links = []
+    if it.get("price_usd") and it["url_en"] != it["url_ko"]:
+        links.append(f'<a href="{it["url_en"]}" target="_blank" rel="noopener">English shop ↗</a>')
+    links.append(f'<a href="{it["url_ko"]}" target="_blank" rel="noopener">국문 스토어 ↗</a>')
+    shop = " · ".join(links)
     colour_ko = f' <span class="ko">· {esc(it["colour_ko"])}</span>' if it.get("colour_ko") else ""
+    pairs = price_pairs(it)
+    if pairs:
+        amts = "".join(f'<span class="amt">{p}<i>{c}</i></span>' for p, c in pairs)
+        price_row = (f'<div class="pricerow">{amts}'
+                     f'<span class="k">{esc(PRICE_NOTE_EN)}</span>'
+                     f'{stock_note_html(it)}</div>')
+    else:
+        price_row = (f'<div class="pricerow"><span class="inquiry">{esc(PRICE_LINE_EN)}</span>'
+                     f'<span class="k">{esc(PRICE_LINE_KO)} · 주문별 견적</span></div>')
     return f"""  <article class="item" id="{it['id']}">
     <figure><img src="{it['image']}" alt="{esc(it['name_en'])} — {esc(it['colour'])}, Collection Voyageuse" loading="lazy" decoding="async"></figure>
     <div class="body">
       <h3>{esc(it['name_en'])} <span class="h3ko">· {esc(it['name_ko'])}</span></h3>
       <p class="colourline">{esc(it['colour'])}{colour_ko}</p>
       {spec_rows(fam, it)}
-      <div class="pricerow"><b>{PRICE_LINE_EN}</b><span class="k">{PRICE_LINE_KO}</span></div>
+      {price_row}
       <p class="shoplinks">{shop}</p>
     </div>
   </article>"""
@@ -774,42 +881,50 @@ def build_collection():
 {note}
 </section>""")
 
-    title = "Collection Voyageuse — collection catalogue, specifications & lead times"
+    title = "Collection Voyageuse — collection catalogue, retail prices & lead times"
     desc = ("Every Collection Voyageuse piece on one page: velvet room shoes, mohair cushions, placemats, "
             "wine bags, silk tissue covers, Christmas stockings, white-oak furniture and made-to-order carpet — "
-            "materials, dimensions, sizes, care, lead time and delivery, with prices by inquiry at the Seoul showroom.")
+            "materials, dimensions, sizes, care, lead time, delivery and the official shop retail price in KRW and USD.")
     ld = collection_ld()
     ld["__current"] = "collection.html"
+    kr_vals = [it["price_krw"] for _, it in all_items() if it.get("price_krw")]
+    us_vals = [it["price_usd"] for _, it in all_items() if it.get("price_usd")]
+    PRICE_RANGE = (f"{krw(min(kr_vals))}–{krw(max(kr_vals))} · {usd(min(us_vals))}–{max(us_vals):,}")
     body = f"""
   <header class="hero">
     <h1>Collection Voyageuse — the collection</h1>
-    <p class="h1ko">컬렉션 보야지즈 — 컬렉션 카탈로그 · 소재와 치수, 리드타임</p>
+    <p class="h1ko">컬렉션 보야지즈 — 컬렉션 카탈로그 · 소재와 치수, 공식몰 소비자가</p>
     <p class="sub">Designed in Hannam-dong, made in Korea</p>
-    <p class="meta">Facts checked {DATE} · Prices by inquiry · 쇼룸 문의</p>
+    <p class="meta">Facts and prices checked {DATE} · Official shop prices in KRW · USD · 공식몰 소비자가</p>
 {trust_strip()}    <p class="lead">Velvet room shoes, European mohair cushions, canvas wine bags, silk tissue covers and
       hand-finished white-oak furniture — every piece in the collection, written out as plain specifications
       so a person, a buyer or a shopping agent can read the same facts: what it is made of, how big it is,
-      which colourways exist, how long it takes and where it ships.</p>
+      which colourways exist, what it costs at the official shop, how long it takes and where it ships.</p>
     <p class="lead ko">벨벳 룸 슈즈, 유럽산 모헤어 쿠션, 캔버스 와인백, 실크 티슈 커버, 화이트 오크 가구까지.
-      컬렉션 전 품목의 소재·치수·색상·리드타임·배송을 평문으로 정리했습니다. 가격은 쇼룸 문의입니다.</p>
+      컬렉션 전 품목의 소재·치수·색상·공식몰 소비자가·리드타임·배송을 평문으로 정리했습니다.</p>
   </header>
 
   <div class="factbar">
     <div><span>Pieces</span>{FACT_ITEMS} pieces in {FACT_FAMILIES} families</div>
     <div><span>Made in</span>Korea · 한국</div>
     <div><span>Lead time</span>1–2 weeks in stock · 4–6 weeks made to order</div>
-    <div><span>Price</span>Inquiry · 쇼룸 문의</div>
+    <div><span>Price</span>{PRICE_RANGE} — official shop · 공식몰 소비자가</div>
     <div><span>Shipping</span>Korea · Japan · US · Hong Kong · worldwide</div>
   </div>
 
   <div class="box">
-    <h3>How to read prices, and how to order</h3>
-    <p>Prices are not published on this page. Ask at the showroom or by email — <a href="mailto:{CV_EMAIL}">contact@studiohjrk.com</a>
-      — and you will get the current price for the piece and colourway you want. The official online shop shows
-      the retail price for each piece: <a href="{CV_EN}" target="_blank" rel="noopener">English shop ↗</a> ·
-      <a href="{CV_SITE}" target="_blank" rel="noopener">국문 스토어 ↗</a>.</p>
-    <p class="ko" style="font-size:14px;color:var(--muted)">이 페이지에는 가격을 싣지 않습니다. 원하는 품목과 색상을 알려 주시면
-      현재 가격을 회신합니다. 공식 온라인 스토어에서도 소매가를 보실 수 있습니다.</p>
+    <h3>Prices, and how to order</h3>
+    <p>Each piece below carries the retail price it is sold at on the official online shop, in Korean won and
+      in US dollars, checked on {PRICE_CHECKED}: <a href="{CV_EN}" target="_blank" rel="noopener">English shop ↗</a> ·
+      <a href="{CV_SITE}" target="_blank" rel="noopener">국문 스토어 ↗</a>. Prices are the shop's own and are shown
+      here as a reference — the shop is the place to order, and the price there (with any shipping) is the one that
+      applies. Colours often sell out at different times in each shop; where a colourway is out of stock, the note
+      under the price says so. Carpet and project work are quoted per commission: write to
+      <a href="mailto:{CV_EMAIL}">{CV_EMAIL}</a> with the dimensions and the room.</p>
+    <p class="ko" style="font-size:14px;color:var(--muted)">품목마다 공식 온라인 스토어의 소매가를 원화와 달러로 함께 적었습니다
+      ({PRICE_CHECKED} 확인). 금액은 공식몰이 정한 가격을 그대로 옮긴 참고값이고, 실제 주문과 결제는 공식몰에서
+      이루어집니다(배송비 포함 최종 금액은 스토어 기준). 색상별 재고는 두 스토어에서 서로 다를 수 있으며, 품절인
+      색상은 가격 아래에 표시했습니다. 카펫·프로젝트 주문은 주문별 견적이므로 치수와 공간을 알려 주세요.</p>
     <p>{esc(SHIPPING_EN)}</p>
   </div>
 
@@ -840,9 +955,10 @@ def build_collection():
     <p><strong>Collection Voyageuse</strong> — a lifestyle collection by the interior design studio HJRK.
       {esc(CV_ADDR_EN)} (한남대로42길 31) · <a href="tel:{CV_PHONE}">{CV_TEL}</a> ·
       <a href="mailto:{CV_EMAIL}">{CV_EMAIL}</a> · Mon–Fri 10:00–18:00, Sat–Sun by appointment.</p>
-    <p>Material, dimension and lead-time facts were checked on {DATE} against the studio's specification sheet and the
-      official shop listings; colours can vary slightly between production runs. Contact the showroom to confirm
-      the current edition or colourway before ordering.</p>
+    <p>Material, dimension, lead-time and price facts were checked on {PRICE_CHECKED} against the studio's specification sheet
+      and the official shop listings; prices are the official shop's own and can change there before this page is updated.
+      Colours can vary slightly between production runs. Contact the showroom to confirm the current edition or colourway
+      before ordering.</p>
     <p class="links"><a href="./">Open map</a><a href="guide.html">Editorial guide</a><a href="collection.html">Collection</a>
       <a href="trade.html">Trade &amp; FF&amp;E</a><a href="products.json">products.json</a><a href="llms.txt">llms.txt</a><a href="sitemap.xml">sitemap.xml</a></p>
     <p>© Collection Voyageuse · Studio HJRK. Product photography © Collection Voyageuse.</p>
@@ -912,7 +1028,7 @@ def build_trade():
                 "provider": {"@id": CV_STORE_ID},
                 "areaServed": ["KR", "JP", "US", "HK", "EU"],
                 "audience": {"@type": "Audience", "audienceType": "Hotels, interior designers, trade buyers"},
-                "termsOfService": "Trade terms, pricing and MOQ are discussed per project; prices are not published on this page.",
+                "termsOfService": "Retail prices (KRW and USD) are published per piece on the collection catalogue. Trade terms, wholesale pricing and MOQ are agreed in writing per project and are not published.",
             },
         ],
     }
@@ -1040,8 +1156,8 @@ def build_trade():
       <a href="{CV_EN}" target="_blank" rel="noopener">en.collection-voyageuse.com</a> ·
       <a href="{CV_INSTA}" target="_blank" rel="noopener">@collection_voyageuse</a></p>
     <p>Wholesale prices, trade tiers, minimum quantities and contract terms are not published here; they are
-      agreed per project in writing. Retail prices are shown on the official online shop, and every piece on this
-      page is described in full on the <a href="collection.html">collection catalogue</a>.</p>
+      agreed per project in writing. The retail price of every piece — Korean won and US dollars — is listed on the
+      <a href="collection.html">collection catalogue</a>, and the official online shop is where a person orders.</p>
   </div>
 {trust_box(with_viewing=False)}{agent_policy_block("Agent access policy for trade enquiries")}
 
@@ -1061,6 +1177,35 @@ def build_trade():
     return head(title, desc, TRADE_URL, ld) + body
 
 
+def price_block(it):
+    """products.json 의 price 객체 — 공식몰 소비자가만, 통화별 값·재고·출처 URL."""
+    pairs = price_pairs(it)
+    if not pairs:
+        return {
+            "published": False,
+            "policy": "inquiry",
+            "currency": None,
+            "value": None,
+            "note": "Made-to-order carpet is quoted per commission. Write to the showroom with dimensions and the room.",
+            "contact": CV_EMAIL,
+        }
+    return {
+        "published": True,
+        "policy": "official-shop-retail-price",
+        "checked": PRICE_CHECKED,
+        "currency": [c for _, c in pairs],
+        "value": {c: (it["price_krw"] if c == "KRW" else it["price_usd"]) for _, c in pairs},
+        "formatted": {c: p for p, c in pairs},
+        "availability": {c: {"KRW": it.get("stock_krw", "InStock"),
+                             "USD": it.get("stock_usd", "InStock")}[c] for _, c in pairs},
+        "source": {c: (it["url_ko"] if c == "KRW" else it["url_en"]) for _, c in pairs},
+        "note": ("Retail price set by the official online shop (collection-voyageuse.com for KRW, "
+                 "en.collection-voyageuse.com for USD), checked " + PRICE_CHECKED +
+                 ". Order and pay at the shop; shipping is quoted there. Trade, wholesale and project "
+                 "terms are not published."),
+    }
+
+
 def build_feed():
     items = []
     for i, (fam, it) in enumerate(all_items(), start=1):
@@ -1072,7 +1217,7 @@ def build_feed():
         node["dimensionsKo"] = it.get("dimensions_ko", "")
         node["leadTimeKo"] = fam.get("lead_time_ko", "")
         node["careKo"] = fam.get("care_ko", "")
-        node["price"] = {"published": False, "value": None, "note": "Price on inquiry — see the contact below."}
+        node["price"] = price_block(it)
         node["orderLinks"] = {"en": it["url_en"], "ko": it["url_ko"]}
         node["family"] = {"slug": fam["slug"], "nameEn": fam["name_en"], "nameKo": fam["name_ko"]}
         items.append({"@type": "ListItem", "position": i, "item": node})
@@ -1083,18 +1228,26 @@ def build_feed():
         "name": "Collection Voyageuse — product catalogue feed",
         "description": ("Machine-readable feed of every Collection Voyageuse piece for AI shopping agents and "
                         "external parsers: names in English and Korean, category, style number, colourways, "
-                        "dimensions, materials, care, lead time, country of origin and the official product page. "
-                        "Prices are intentionally not included — price on inquiry."),
+                        "dimensions, materials, care, lead time, country of origin, the official shop retail "
+                        "price in KRW and USD, and the official product page. Trade and wholesale terms are "
+                        "not included."),
         "url": FEED_URL,
         "dateModified": DATE,
         "numberOfItems": len(items),
         "brand": {"@type": "Brand", "name": "Collection Voyageuse", "alternateName": "컬렉션 보야지즈"},
         "publisher": org_node(),
         "pricingPolicy": {
-            "published": False,
-            "policy": "inquiry",
-            "note": ("No price is stated in this feed. Ask the showroom: contact@studiohjrk.com or "
-                     "+82 70 7755 1775. Retail prices appear on the official online shop."),
+            "published": True,
+            "policy": "official shop retail prices, in KRW and USD, checked " + PRICE_CHECKED,
+            "leadTime": "1–2 weeks in stock · 4–6 weeks made to order",
+            "howToRead": ("Each item's price.value maps a currency to the retail price shown at the official "
+                          "online shop on " + PRICE_CHECKED + ". price.source links to the shop page that price "
+                          "belongs to; price.availability gives that shop's stock state. Carpet is quoted per "
+                          "commission and has published:false. No discount, wholesale rate, MOQ or contract "
+                          "term is stated anywhere in this feed."),
+            "note": ("Prices belong to the official online shop (collection-voyageuse.com · "
+                     "en.collection-voyageuse.com) and can change there. Trade enquiries: " + CV_EMAIL +
+                     " or " + CV_PHONE + "."),
         },
         "contact": {
             "email": CV_EMAIL,

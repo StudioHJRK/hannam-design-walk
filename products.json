@@ -3,7 +3,7 @@
  "@type": "ItemList",
  "@id": "https://studiohjrk.github.io/hannam-design-walk/products.json",
  "name": "Collection Voyageuse — product catalogue feed",
- "description": "Machine-readable feed of every Collection Voyageuse piece for AI shopping agents and external parsers: names in English and Korean, category, style number, colourways, dimensions, materials, care, lead time, country of origin and the official product page. Prices are intentionally not included — price on inquiry.",
+ "description": "Machine-readable feed of every Collection Voyageuse piece for AI shopping agents and external parsers: names in English and Korean, category, style number, colourways, dimensions, materials, care, lead time, country of origin, the official shop retail price in KRW and USD, and the official product page. Trade and wholesale terms are not included.",
  "url": "https://studiohjrk.github.io/hannam-design-walk/products.json",
  "dateModified": "2026-12-17",
  "numberOfItems": 19,
@@ -72,9 +72,11 @@
   }
  },
  "pricingPolicy": {
-  "published": false,
-  "policy": "inquiry",
-  "note": "No price is stated in this feed. Ask the showroom: contact@studiohjrk.com or +82 70 7755 1775. Retail prices appear on the official online shop."
+  "published": true,
+  "policy": "official shop retail prices, in KRW and USD, checked 2026-12-17",
+  "leadTime": "1–2 weeks in stock · 4–6 weeks made to order",
+  "howToRead": "Each item's price.value maps a currency to the retail price shown at the official online shop on 2026-12-17. price.source links to the shop page that price belongs to; price.availability gives that shop's stock state. Carpet is quoted per commission and has published:false. No discount, wholesale rate, MOQ or contract term is stated anywhere in this feed.",
+  "note": "Prices belong to the official online shop (collection-voyageuse.com · en.collection-voyageuse.com) and can change there. Trade enquiries: contact@studiohjrk.com or +82-70-7755-1775."
  },
  "contact": {
   "email": "contact@studiohjrk.com",
@@ -132,7 +134,7 @@
      {
       "@type": "PropertyValue",
       "name": "Lead time",
-      "value": "In stock: dispatched in 1–2 weeks · made to order: 4–6 weeks"
+      "value": "1–2 weeks in stock · 4–6 weeks made to order"
      },
      {
       "@type": "PropertyValue",
@@ -142,7 +144,7 @@
      {
       "@type": "PropertyValue",
       "name": "Price",
-      "value": "Inquiry — not published; contact the showroom"
+      "value": "₩250,000 · US$250 — official online shop retail price, checked 2026-12-17"
      },
      {
       "@type": "PropertyValue",
@@ -155,18 +157,63 @@
       "value": "Do not machine wash · do not bleach · do not tumble dry · do not iron · do not wet clean"
      }
     ],
+    "offers": [
+     {
+      "@type": "Offer",
+      "@id": "https://studiohjrk.github.io/hannam-design-walk/collection.html#cv-room-shoes-oslo-krw",
+      "price": 250000,
+      "priceCurrency": "KRW",
+      "availability": "https://schema.org/InStock",
+      "url": "https://collection-voyageuse.com/product/room-shoes-oslo/33/",
+      "seller": {
+       "@id": "https://collection-voyageuse.com/#store"
+      }
+     },
+     {
+      "@type": "Offer",
+      "@id": "https://studiohjrk.github.io/hannam-design-walk/collection.html#cv-room-shoes-oslo-usd",
+      "price": 250,
+      "priceCurrency": "USD",
+      "availability": "https://schema.org/InStock",
+      "url": "https://en.collection-voyageuse.com/product/room-shoes-oslo/33/",
+      "seller": {
+       "@id": "https://collection-voyageuse.com/#store"
+      }
+     }
+    ],
     "sku": "CV-RS-OSLO",
     "mpn": "CV-RS-OSLO",
     "sourcePage": "https://studiohjrk.github.io/hannam-design-walk/collection.html#cv-room-shoes-oslo",
     "nameKo": "룸 슈즈 오슬로",
     "colourKo": "다크브라운 벨벳 / 딥틸 리본",
     "dimensionsKo": "아웃솔 길이 M: 260 mm (US 여성 7)",
-    "leadTimeKo": "재고 1–2주 내 출고 · 제작 주문 4–6주",
+    "leadTimeKo": "재고 1–2주 · 제작 4–6주",
     "careKo": "세탁기 사용 금지 · 표백 금지 · 건조기 금지 · 다림질 금지 · 물세탁 금지",
     "price": {
-     "published": false,
-     "value": null,
-     "note": "Price on inquiry — see the contact below."
+     "published": true,
+     "policy": "official-shop-retail-price",
+     "checked": "2026-12-17",
+     "currency": [
+      "KRW",
+      "USD"
+     ],
+     "value": {
+      "KRW": 250000,
+      "USD": 250
+     },
+     "formatted": {
+      "KRW": "₩250,000",
+      "USD": "US$250"
+     },
+     "availability": {
+      "KRW": "InStock",
+      "USD": "InStock"
+     },
+     "source": {
+      "KRW": "https://collection-voyageuse.com/product/room-shoes-oslo/33/",
+      "USD": "https://en.collection-voyageuse.com/product/room-shoes-oslo/33/"
+     },
+     "note": "Retail price set by the official online shop (collection-voyageuse.com for KRW, en.collection-voyageuse.com for USD), checked 2026-12-17. Order and pay at the shop; shipping is quoted there. Trade, wholesale and project terms are not published."
     },
     "orderLinks": {
      "en": "https://en.collection-voyageuse.com/product/room-shoes-oslo/33/",
@@ -211,7 +258,7 @@
      {
       "@type": "PropertyValue",
       "name": "Lead time",
-      "value": "In stock: dispatched in 1–2 weeks · made to order: 4–6 weeks"
+      "value": "1–2 weeks in stock · 4–6 weeks made to order"
      },
      {
       "@type": "PropertyValue",
@@ -221,7 +268,7 @@
      {
       "@type": "PropertyValue",
       "name": "Price",
-      "value": "Inquiry — not published; contact the showroom"
+      "value": "₩250,000 · US$250 — official online shop retail price, checked 2026-12-17"
      },
      {
       "@type": "PropertyValue",
@@ -234,18 +281,63 @@
       "value": "Do not machine wash · do not bleach · do not tumble dry · do not iron · do not wet clean"
      }
     ],
+    "offers": [
+     {
+      "@type": "Offer",
+      "@id": "https://studiohjrk.github.io/hannam-design-walk/collection.html#cv-room-shoes-palermo-krw",
+      "price": 250000,
+      "priceCurrency": "KRW",
+      "availability": "https://schema.org/InStock",
+      "url": "https://collection-voyageuse.com/product/room-shoes-palermo/36/",
+      "seller": {
+       "@id": "https://collection-voyageuse.com/#store"
+      }
+     },
+     {
+      "@type": "Offer",
+      "@id": "https://studiohjrk.github.io/hannam-design-walk/collection.html#cv-room-shoes-palermo-usd",
+      "price": 250,
+      "priceCurrency": "USD",
+      "availability": "https://schema.org/InStock",
+      "url": "https://en.collection-voyageuse.com/product/room-shoes-palermo/36/",
+      "seller": {
+       "@id": "https://collection-voyageuse.com/#store"
+      }
+     }
+    ],
     "sku": "CV-RS-PALERMO",
     "mpn": "CV-RS-PALERMO",
     "sourcePage": "https://studiohjrk.github.io/hannam-design-walk/collection.html#cv-room-shoes-palermo",
     "nameKo": "룸 슈즈 팔레르모",
     "colourKo": "올리브 벨벳 / 민트 리본",
     "dimensionsKo": "아웃솔 길이 M: 260 mm (US 여성 7)",
-    "leadTimeKo": "재고 1–2주 내 출고 · 제작 주문 4–6주",
+    "leadTimeKo": "재고 1–2주 · 제작 4–6주",
     "careKo": "세탁기 사용 금지 · 표백 금지 · 건조기 금지 · 다림질 금지 · 물세탁 금지",
     "price": {
-     "published": false,
-     "value": null,
-     "note": "Price on inquiry — see the contact below."
+     "published": true,
+     "policy": "official-shop-retail-price",
+     "checked": "2026-12-17",
+     "currency": [
+      "KRW",
+      "USD"
+     ],
+     "value": {
+      "KRW": 250000,
+      "USD": 250
+     },
+     "formatted": {
+      "KRW": "₩250,000",
+      "USD": "US$250"
+     },
+     "availability": {
+      "KRW": "InStock",
+      "USD": "InStock"
+     },
+     "source": {
+      "KRW": "https://collection-voyageuse.com/product/room-shoes-palermo/36/",
+      "USD": "https://en.collection-voyageuse.com/product/room-shoes-palermo/36/"
+     },
+     "note": "Retail price set by the official online shop (collection-voyageuse.com for KRW, en.collection-voyageuse.com for USD), checked 2026-12-17. Order and pay at the shop; shipping is quoted there. Trade, wholesale and project terms are not published."
     },
     "orderLinks": {
      "en": "https://en.collection-voyageuse.com/product/room-shoes-palermo/36/",
@@ -290,7 +382,7 @@
      {
       "@type": "PropertyValue",
       "name": "Lead time",
-      "value": "In stock: dispatched in 1–2 weeks · made to order: 4–6 weeks"
+      "value": "1–2 weeks in stock · 4–6 weeks made to order"
      },
      {
       "@type": "PropertyValue",
@@ -300,7 +392,7 @@
      {
       "@type": "PropertyValue",
       "name": "Price",
-      "value": "Inquiry — not published; contact the showroom"
+      "value": "₩250,000 · US$250 — official online shop retail price, checked 2026-12-17"
      },
      {
       "@type": "PropertyValue",
@@ -313,18 +405,63 @@
       "value": "Do not machine wash · do not bleach · do not tumble dry · do not iron · do not wet clean"
      }
     ],
+    "offers": [
+     {
+      "@type": "Offer",
+      "@id": "https://studiohjrk.github.io/hannam-design-walk/collection.html#cv-room-shoes-mustard-krw",
+      "price": 250000,
+      "priceCurrency": "KRW",
+      "availability": "https://schema.org/InStock",
+      "url": "https://collection-voyageuse.com/product/room-shoes-mustard/50/",
+      "seller": {
+       "@id": "https://collection-voyageuse.com/#store"
+      }
+     },
+     {
+      "@type": "Offer",
+      "@id": "https://studiohjrk.github.io/hannam-design-walk/collection.html#cv-room-shoes-mustard-usd",
+      "price": 250,
+      "priceCurrency": "USD",
+      "availability": "https://schema.org/InStock",
+      "url": "https://en.collection-voyageuse.com/product/room-shoes-mustard/50/",
+      "seller": {
+       "@id": "https://collection-voyageuse.com/#store"
+      }
+     }
+    ],
     "sku": "CV-RS-MUSTARD",
     "mpn": "CV-RS-MUSTARD",
     "sourcePage": "https://studiohjrk.github.io/hannam-design-walk/collection.html#cv-room-shoes-mustard",
     "nameKo": "룸 슈즈 머스터드",
     "colourKo": "머스터드 옐로 벨벳",
     "dimensionsKo": "아웃솔 길이 M: 260 mm (US 여성 7)",
-    "leadTimeKo": "재고 1–2주 내 출고 · 제작 주문 4–6주",
+    "leadTimeKo": "재고 1–2주 · 제작 4–6주",
     "careKo": "세탁기 사용 금지 · 표백 금지 · 건조기 금지 · 다림질 금지 · 물세탁 금지",
     "price": {
-     "published": false,
-     "value": null,
-     "note": "Price on inquiry — see the contact below."
+     "published": true,
+     "policy": "official-shop-retail-price",
+     "checked": "2026-12-17",
+     "currency": [
+      "KRW",
+      "USD"
+     ],
+     "value": {
+      "KRW": 250000,
+      "USD": 250
+     },
+     "formatted": {
+      "KRW": "₩250,000",
+      "USD": "US$250"
+     },
+     "availability": {
+      "KRW": "InStock",
+      "USD": "InStock"
+     },
+     "source": {
+      "KRW": "https://collection-voyageuse.com/product/room-shoes-mustard/50/",
+      "USD": "https://en.collection-voyageuse.com/product/room-shoes-mustard/50/"
+     },
+     "note": "Retail price set by the official online shop (collection-voyageuse.com for KRW, en.collection-voyageuse.com for USD), checked 2026-12-17. Order and pay at the shop; shipping is quoted there. Trade, wholesale and project terms are not published."
     },
     "orderLinks": {
      "en": "https://en.collection-voyageuse.com/product/room-shoes-mustard/50/",
@@ -369,7 +506,7 @@
      {
       "@type": "PropertyValue",
       "name": "Lead time",
-      "value": "In stock: dispatched in 1–2 weeks · made to order: 4–6 weeks"
+      "value": "1–2 weeks in stock · 4–6 weeks made to order"
      },
      {
       "@type": "PropertyValue",
@@ -379,7 +516,7 @@
      {
       "@type": "PropertyValue",
       "name": "Price",
-      "value": "Inquiry — not published; contact the showroom"
+      "value": "₩250,000 · US$250 — official online shop retail price, checked 2026-12-17"
      },
      {
       "@type": "PropertyValue",
@@ -392,18 +529,63 @@
       "value": "Do not machine wash · do not bleach · do not tumble dry · do not iron · do not wet clean"
      }
     ],
+    "offers": [
+     {
+      "@type": "Offer",
+      "@id": "https://studiohjrk.github.io/hannam-design-walk/collection.html#cv-room-shoes-sea-blue-krw",
+      "price": 250000,
+      "priceCurrency": "KRW",
+      "availability": "https://schema.org/InStock",
+      "url": "https://collection-voyageuse.com/product/room-shoes-sea-blue/51/",
+      "seller": {
+       "@id": "https://collection-voyageuse.com/#store"
+      }
+     },
+     {
+      "@type": "Offer",
+      "@id": "https://studiohjrk.github.io/hannam-design-walk/collection.html#cv-room-shoes-sea-blue-usd",
+      "price": 250,
+      "priceCurrency": "USD",
+      "availability": "https://schema.org/InStock",
+      "url": "https://en.collection-voyageuse.com/product/room-shoes-sea-blue/51/",
+      "seller": {
+       "@id": "https://collection-voyageuse.com/#store"
+      }
+     }
+    ],
     "sku": "CV-RS-SEABLUE",
     "mpn": "CV-RS-SEABLUE",
     "sourcePage": "https://studiohjrk.github.io/hannam-design-walk/collection.html#cv-room-shoes-sea-blue",
     "nameKo": "룸 슈즈 씨 블루",
     "colourKo": "씨 블루 벨벳",
     "dimensionsKo": "아웃솔 길이 M: 260 mm (US 여성 7)",
-    "leadTimeKo": "재고 1–2주 내 출고 · 제작 주문 4–6주",
+    "leadTimeKo": "재고 1–2주 · 제작 4–6주",
     "careKo": "세탁기 사용 금지 · 표백 금지 · 건조기 금지 · 다림질 금지 · 물세탁 금지",
     "price": {
-     "published": false,
-     "value": null,
-     "note": "Price on inquiry — see the contact below."
+     "published": true,
+     "policy": "official-shop-retail-price",
+     "checked": "2026-12-17",
+     "currency": [
+      "KRW",
+      "USD"
+     ],
+     "value": {
+      "KRW": 250000,
+      "USD": 250
+     },
+     "formatted": {
+      "KRW": "₩250,000",
+      "USD": "US$250"
+     },
+     "availability": {
+      "KRW": "InStock",
+      "USD": "InStock"
+     },
+     "source": {
+      "KRW": "https://collection-voyageuse.com/product/room-shoes-sea-blue/51/",
+      "USD": "https://en.collection-voyageuse.com/product/room-shoes-sea-blue/51/"
+     },
+     "note": "Retail price set by the official online shop (collection-voyageuse.com for KRW, en.collection-voyageuse.com for USD), checked 2026-12-17. Order and pay at the shop; shipping is quoted there. Trade, wholesale and project terms are not published."
     },
     "orderLinks": {
      "en": "https://en.collection-voyageuse.com/product/room-shoes-sea-blue/51/",
@@ -448,7 +630,7 @@
      {
       "@type": "PropertyValue",
       "name": "Lead time",
-      "value": "In stock: dispatched in 1–2 weeks · made to order: 4–6 weeks"
+      "value": "1–2 weeks in stock · 4–6 weeks made to order"
      },
      {
       "@type": "PropertyValue",
@@ -458,7 +640,7 @@
      {
       "@type": "PropertyValue",
       "name": "Price",
-      "value": "Inquiry — not published; contact the showroom"
+      "value": "₩250,000 · US$250 — official online shop retail price, checked 2026-12-17"
      },
      {
       "@type": "PropertyValue",
@@ -471,18 +653,63 @@
       "value": "Do not machine wash · do not bleach · do not tumble dry · do not iron · do not wet clean"
      }
     ],
+    "offers": [
+     {
+      "@type": "Offer",
+      "@id": "https://studiohjrk.github.io/hannam-design-walk/collection.html#cv-room-shoes-iron-grey-krw",
+      "price": 250000,
+      "priceCurrency": "KRW",
+      "availability": "https://schema.org/InStock",
+      "url": "https://collection-voyageuse.com/product/room-shoes-iron-grey/52/",
+      "seller": {
+       "@id": "https://collection-voyageuse.com/#store"
+      }
+     },
+     {
+      "@type": "Offer",
+      "@id": "https://studiohjrk.github.io/hannam-design-walk/collection.html#cv-room-shoes-iron-grey-usd",
+      "price": 250,
+      "priceCurrency": "USD",
+      "availability": "https://schema.org/InStock",
+      "url": "https://en.collection-voyageuse.com/product/room-shoes-iron-grey/52/",
+      "seller": {
+       "@id": "https://collection-voyageuse.com/#store"
+      }
+     }
+    ],
     "sku": "CV-RS-IRONGREY",
     "mpn": "CV-RS-IRONGREY",
     "sourcePage": "https://studiohjrk.github.io/hannam-design-walk/collection.html#cv-room-shoes-iron-grey",
     "nameKo": "룸 슈즈 아이언 그레이",
     "colourKo": "아이언 그레이 벨벳",
     "dimensionsKo": "아웃솔 길이 M: 260 mm (US 여성 7)",
-    "leadTimeKo": "재고 1–2주 내 출고 · 제작 주문 4–6주",
+    "leadTimeKo": "재고 1–2주 · 제작 4–6주",
     "careKo": "세탁기 사용 금지 · 표백 금지 · 건조기 금지 · 다림질 금지 · 물세탁 금지",
     "price": {
-     "published": false,
-     "value": null,
-     "note": "Price on inquiry — see the contact below."
+     "published": true,
+     "policy": "official-shop-retail-price",
+     "checked": "2026-12-17",
+     "currency": [
+      "KRW",
+      "USD"
+     ],
+     "value": {
+      "KRW": 250000,
+      "USD": 250
+     },
+     "formatted": {
+      "KRW": "₩250,000",
+      "USD": "US$250"
+     },
+     "availability": {
+      "KRW": "InStock",
+      "USD": "InStock"
+     },
+     "source": {
+      "KRW": "https://collection-voyageuse.com/product/room-shoes-iron-grey/52/",
+      "USD": "https://en.collection-voyageuse.com/product/room-shoes-iron-grey/52/"
+     },
+     "note": "Retail price set by the official online shop (collection-voyageuse.com for KRW, en.collection-voyageuse.com for USD), checked 2026-12-17. Order and pay at the shop; shipping is quoted there. Trade, wholesale and project terms are not published."
     },
     "orderLinks": {
      "en": "https://en.collection-voyageuse.com/product/room-shoes-iron-grey/52/",
@@ -527,7 +754,7 @@
      {
       "@type": "PropertyValue",
       "name": "Lead time",
-      "value": "In stock: dispatched in 1–2 weeks · made to order: 4–6 weeks"
+      "value": "1–2 weeks in stock · 4–6 weeks made to order"
      },
      {
       "@type": "PropertyValue",
@@ -537,7 +764,7 @@
      {
       "@type": "PropertyValue",
       "name": "Price",
-      "value": "Inquiry — not published; contact the showroom"
+      "value": "₩250,000 · US$250 — official online shop retail price, checked 2026-12-17"
      },
      {
       "@type": "PropertyValue",
@@ -550,18 +777,63 @@
       "value": "Do not machine wash · do not bleach · do not tumble dry · do not iron · do not wet clean"
      }
     ],
+    "offers": [
+     {
+      "@type": "Offer",
+      "@id": "https://studiohjrk.github.io/hannam-design-walk/collection.html#cv-room-shoes-uluru-krw",
+      "price": 250000,
+      "priceCurrency": "KRW",
+      "availability": "https://schema.org/InStock",
+      "url": "https://collection-voyageuse.com/product/room-shoes-uluru/35/",
+      "seller": {
+       "@id": "https://collection-voyageuse.com/#store"
+      }
+     },
+     {
+      "@type": "Offer",
+      "@id": "https://studiohjrk.github.io/hannam-design-walk/collection.html#cv-room-shoes-uluru-usd",
+      "price": 250,
+      "priceCurrency": "USD",
+      "availability": "https://schema.org/InStock",
+      "url": "https://en.collection-voyageuse.com/product/room-shoes-uluru/35/",
+      "seller": {
+       "@id": "https://collection-voyageuse.com/#store"
+      }
+     }
+    ],
     "sku": "CV-RS-ULURU",
     "mpn": "CV-RS-ULURU",
     "sourcePage": "https://studiohjrk.github.io/hannam-design-walk/collection.html#cv-room-shoes-uluru",
     "nameKo": "룸 슈즈 울루루",
     "colourKo": "번 레드 벨벳 / 몰튼 라바 리본",
     "dimensionsKo": "아웃솔 길이 290 mm (US 남성 9)",
-    "leadTimeKo": "재고 1–2주 내 출고 · 제작 주문 4–6주",
+    "leadTimeKo": "재고 1–2주 · 제작 4–6주",
     "careKo": "세탁기 사용 금지 · 표백 금지 · 건조기 금지 · 다림질 금지 · 물세탁 금지",
     "price": {
-     "published": false,
-     "value": null,
-     "note": "Price on inquiry — see the contact below."
+     "published": true,
+     "policy": "official-shop-retail-price",
+     "checked": "2026-12-17",
+     "currency": [
+      "KRW",
+      "USD"
+     ],
+     "value": {
+      "KRW": 250000,
+      "USD": 250
+     },
+     "formatted": {
+      "KRW": "₩250,000",
+      "USD": "US$250"
+     },
+     "availability": {
+      "KRW": "InStock",
+      "USD": "InStock"
+     },
+     "source": {
+      "KRW": "https://collection-voyageuse.com/product/room-shoes-uluru/35/",
+      "USD": "https://en.collection-voyageuse.com/product/room-shoes-uluru/35/"
+     },
+     "note": "Retail price set by the official online shop (collection-voyageuse.com for KRW, en.collection-voyageuse.com for USD), checked 2026-12-17. Order and pay at the shop; shipping is quoted there. Trade, wholesale and project terms are not published."
     },
     "orderLinks": {
      "en": "https://en.collection-voyageuse.com/product/room-shoes-uluru/35/",
@@ -606,7 +878,7 @@
      {
       "@type": "PropertyValue",
       "name": "Lead time",
-      "value": "In stock: dispatched in 1–2 weeks · made to order: 4–6 weeks"
+      "value": "1–2 weeks in stock · 4–6 weeks made to order"
      },
      {
       "@type": "PropertyValue",
@@ -616,7 +888,7 @@
      {
       "@type": "PropertyValue",
       "name": "Price",
-      "value": "Inquiry — not published; contact the showroom"
+      "value": "₩250,000 — official online shop retail price, checked 2026-12-17"
      },
      {
       "@type": "PropertyValue",
@@ -629,17 +901,46 @@
       "value": "Do not machine wash · do not bleach · do not tumble dry · do not iron · do not wet clean"
      }
     ],
+    "offers": [
+     {
+      "@type": "Offer",
+      "@id": "https://studiohjrk.github.io/hannam-design-walk/collection.html#cv-room-shoes-komodo-krw",
+      "price": 250000,
+      "priceCurrency": "KRW",
+      "availability": "https://schema.org/InStock",
+      "url": "https://collection-voyageuse.com/product/room-shoes-komodo/34/",
+      "seller": {
+       "@id": "https://collection-voyageuse.com/#store"
+      }
+     }
+    ],
     "sku": "cv-room-shoes-komodo",
     "sourcePage": "https://studiohjrk.github.io/hannam-design-walk/collection.html#cv-room-shoes-komodo",
     "nameKo": "룸 슈즈 코모도",
     "colourKo": "네이비 벨벳 / 연두 리본",
     "dimensionsKo": "실측 방법에 따라 표기 사이즈와 다를 수 있음",
-    "leadTimeKo": "재고 1–2주 내 출고 · 제작 주문 4–6주",
+    "leadTimeKo": "재고 1–2주 · 제작 4–6주",
     "careKo": "세탁기 사용 금지 · 표백 금지 · 건조기 금지 · 다림질 금지 · 물세탁 금지",
     "price": {
-     "published": false,
-     "value": null,
-     "note": "Price on inquiry — see the contact below."
+     "published": true,
+     "policy": "official-shop-retail-price",
+     "checked": "2026-12-17",
+     "currency": [
+      "KRW"
+     ],
+     "value": {
+      "KRW": 250000
+     },
+     "formatted": {
+      "KRW": "₩250,000"
+     },
+     "availability": {
+      "KRW": "InStock"
+     },
+     "source": {
+      "KRW": "https://collection-voyageuse.com/product/room-shoes-komodo/34/"
+     },
+     "note": "Retail price set by the official online shop (collection-voyageuse.com for KRW, en.collection-voyageuse.com for USD), checked 2026-12-17. Order and pay at the shop; shipping is quoted there. Trade, wholesale and project terms are not published."
     },
     "orderLinks": {
      "en": "https://collection-voyageuse.com/product/room-shoes-komodo/34/",
@@ -684,7 +985,7 @@
      {
       "@type": "PropertyValue",
       "name": "Lead time",
-      "value": "In stock: dispatched in 1–2 weeks · made to order: 4–6 weeks"
+      "value": "1–2 weeks in stock · 4–6 weeks made to order"
      },
      {
       "@type": "PropertyValue",
@@ -694,12 +995,36 @@
      {
       "@type": "PropertyValue",
       "name": "Price",
-      "value": "Inquiry — not published; contact the showroom"
+      "value": "₩550,000 · US$430 — official online shop retail price, checked 2026-12-17"
      },
      {
       "@type": "PropertyValue",
       "name": "Care",
       "value": "Do not machine wash · do not bleach · do not tumble dry · do not iron · do not wet clean. To clean, separate the cover at the side zip and dry clean the cover only."
+     }
+    ],
+    "offers": [
+     {
+      "@type": "Offer",
+      "@id": "https://studiohjrk.github.io/hannam-design-walk/collection.html#cv-cushion-pistachio-krw",
+      "price": 550000,
+      "priceCurrency": "KRW",
+      "availability": "https://schema.org/InStock",
+      "url": "https://collection-voyageuse.com/product/pistachio/22/",
+      "seller": {
+       "@id": "https://collection-voyageuse.com/#store"
+      }
+     },
+     {
+      "@type": "Offer",
+      "@id": "https://studiohjrk.github.io/hannam-design-walk/collection.html#cv-cushion-pistachio-usd",
+      "price": 430,
+      "priceCurrency": "USD",
+      "availability": "https://schema.org/InStock",
+      "url": "https://en.collection-voyageuse.com/product/pistachio/22/",
+      "seller": {
+       "@id": "https://collection-voyageuse.com/#store"
+      }
      }
     ],
     "sku": "CV-MC-PISTACHIO",
@@ -708,12 +1033,33 @@
     "nameKo": "모헤어 쿠션 피스타치오",
     "colourKo": "피스타치오 — 산뜻한 그린",
     "dimensionsKo": "420 × 420 mm",
-    "leadTimeKo": "재고 1–2주 내 출고 · 제작 주문 4–6주",
+    "leadTimeKo": "재고 1–2주 · 제작 4–6주",
     "careKo": "세탁기·표백·건조기·다림질·물세탁 금지. 측면 지퍼로 커버를 분리한 뒤 커버만 드라이클리닝.",
     "price": {
-     "published": false,
-     "value": null,
-     "note": "Price on inquiry — see the contact below."
+     "published": true,
+     "policy": "official-shop-retail-price",
+     "checked": "2026-12-17",
+     "currency": [
+      "KRW",
+      "USD"
+     ],
+     "value": {
+      "KRW": 550000,
+      "USD": 430
+     },
+     "formatted": {
+      "KRW": "₩550,000",
+      "USD": "US$430"
+     },
+     "availability": {
+      "KRW": "InStock",
+      "USD": "InStock"
+     },
+     "source": {
+      "KRW": "https://collection-voyageuse.com/product/pistachio/22/",
+      "USD": "https://en.collection-voyageuse.com/product/pistachio/22/"
+     },
+     "note": "Retail price set by the official online shop (collection-voyageuse.com for KRW, en.collection-voyageuse.com for USD), checked 2026-12-17. Order and pay at the shop; shipping is quoted there. Trade, wholesale and project terms are not published."
     },
     "orderLinks": {
      "en": "https://en.collection-voyageuse.com/product/pistachio/22/",
@@ -758,7 +1104,7 @@
      {
       "@type": "PropertyValue",
       "name": "Lead time",
-      "value": "In stock: dispatched in 1–2 weeks · made to order: 4–6 weeks"
+      "value": "1–2 weeks in stock · 4–6 weeks made to order"
      },
      {
       "@type": "PropertyValue",
@@ -768,12 +1114,36 @@
      {
       "@type": "PropertyValue",
       "name": "Price",
-      "value": "Inquiry — not published; contact the showroom"
+      "value": "₩550,000 · US$430 — official online shop retail price, checked 2026-12-17"
      },
      {
       "@type": "PropertyValue",
       "name": "Care",
       "value": "Do not machine wash · do not bleach · do not tumble dry · do not iron · do not wet clean. To clean, separate the cover at the side zip and dry clean the cover only."
+     }
+    ],
+    "offers": [
+     {
+      "@type": "Offer",
+      "@id": "https://studiohjrk.github.io/hannam-design-walk/collection.html#cv-cushion-cognac-krw",
+      "price": 550000,
+      "priceCurrency": "KRW",
+      "availability": "https://schema.org/InStock",
+      "url": "https://collection-voyageuse.com/product/cognac/23/",
+      "seller": {
+       "@id": "https://collection-voyageuse.com/#store"
+      }
+     },
+     {
+      "@type": "Offer",
+      "@id": "https://studiohjrk.github.io/hannam-design-walk/collection.html#cv-cushion-cognac-usd",
+      "price": 430,
+      "priceCurrency": "USD",
+      "availability": "https://schema.org/InStock",
+      "url": "https://en.collection-voyageuse.com/product/cognac/23/",
+      "seller": {
+       "@id": "https://collection-voyageuse.com/#store"
+      }
      }
     ],
     "sku": "CV-MC-COGNAC",
@@ -782,12 +1152,33 @@
     "nameKo": "모헤어 쿠션 코냑",
     "colourKo": "코냑 — 익은 브랜디 브라운",
     "dimensionsKo": "420 × 420 mm",
-    "leadTimeKo": "재고 1–2주 내 출고 · 제작 주문 4–6주",
+    "leadTimeKo": "재고 1–2주 · 제작 4–6주",
     "careKo": "세탁기·표백·건조기·다림질·물세탁 금지. 측면 지퍼로 커버를 분리한 뒤 커버만 드라이클리닝.",
     "price": {
-     "published": false,
-     "value": null,
-     "note": "Price on inquiry — see the contact below."
+     "published": true,
+     "policy": "official-shop-retail-price",
+     "checked": "2026-12-17",
+     "currency": [
+      "KRW",
+      "USD"
+     ],
+     "value": {
+      "KRW": 550000,
+      "USD": 430
+     },
+     "formatted": {
+      "KRW": "₩550,000",
+      "USD": "US$430"
+     },
+     "availability": {
+      "KRW": "InStock",
+      "USD": "InStock"
+     },
+     "source": {
+      "KRW": "https://collection-voyageuse.com/product/cognac/23/",
+      "USD": "https://en.collection-voyageuse.com/product/cognac/23/"
+     },
+     "note": "Retail price set by the official online shop (collection-voyageuse.com for KRW, en.collection-voyageuse.com for USD), checked 2026-12-17. Order and pay at the shop; shipping is quoted there. Trade, wholesale and project terms are not published."
     },
     "orderLinks": {
      "en": "https://en.collection-voyageuse.com/product/cognac/23/",
@@ -832,7 +1223,7 @@
      {
       "@type": "PropertyValue",
       "name": "Lead time",
-      "value": "In stock: dispatched in 1–2 weeks · made to order: 4–6 weeks"
+      "value": "1–2 weeks in stock · 4–6 weeks made to order"
      },
      {
       "@type": "PropertyValue",
@@ -842,12 +1233,36 @@
      {
       "@type": "PropertyValue",
       "name": "Price",
-      "value": "Inquiry — not published; contact the showroom"
+      "value": "₩650,000 · US$510 — official online shop retail price, checked 2026-12-17"
      },
      {
       "@type": "PropertyValue",
       "name": "Care",
       "value": "Do not machine wash · do not bleach · do not tumble dry · do not iron · do not wet clean. To clean, separate the cover at the side zip and dry clean the cover only."
+     }
+    ],
+    "offers": [
+     {
+      "@type": "Offer",
+      "@id": "https://studiohjrk.github.io/hannam-design-walk/collection.html#cv-cushion-dune-krw",
+      "price": 650000,
+      "priceCurrency": "KRW",
+      "availability": "https://schema.org/InStock",
+      "url": "https://collection-voyageuse.com/product/dune/24/",
+      "seller": {
+       "@id": "https://collection-voyageuse.com/#store"
+      }
+     },
+     {
+      "@type": "Offer",
+      "@id": "https://studiohjrk.github.io/hannam-design-walk/collection.html#cv-cushion-dune-usd",
+      "price": 510,
+      "priceCurrency": "USD",
+      "availability": "https://schema.org/InStock",
+      "url": "https://en.collection-voyageuse.com/product/dune/24/",
+      "seller": {
+       "@id": "https://collection-voyageuse.com/#store"
+      }
      }
     ],
     "sku": "CV-MC-DUNE",
@@ -856,12 +1271,33 @@
     "nameKo": "모헤어 쿠션 듄",
     "colourKo": "듄 — 광택 있는 하이파일 샌드",
     "dimensionsKo": "420 × 420 mm",
-    "leadTimeKo": "재고 1–2주 내 출고 · 제작 주문 4–6주",
+    "leadTimeKo": "재고 1–2주 · 제작 4–6주",
     "careKo": "세탁기·표백·건조기·다림질·물세탁 금지. 측면 지퍼로 커버를 분리한 뒤 커버만 드라이클리닝.",
     "price": {
-     "published": false,
-     "value": null,
-     "note": "Price on inquiry — see the contact below."
+     "published": true,
+     "policy": "official-shop-retail-price",
+     "checked": "2026-12-17",
+     "currency": [
+      "KRW",
+      "USD"
+     ],
+     "value": {
+      "KRW": 650000,
+      "USD": 510
+     },
+     "formatted": {
+      "KRW": "₩650,000",
+      "USD": "US$510"
+     },
+     "availability": {
+      "KRW": "InStock",
+      "USD": "InStock"
+     },
+     "source": {
+      "KRW": "https://collection-voyageuse.com/product/dune/24/",
+      "USD": "https://en.collection-voyageuse.com/product/dune/24/"
+     },
+     "note": "Retail price set by the official online shop (collection-voyageuse.com for KRW, en.collection-voyageuse.com for USD), checked 2026-12-17. Order and pay at the shop; shipping is quoted there. Trade, wholesale and project terms are not published."
     },
     "orderLinks": {
      "en": "https://en.collection-voyageuse.com/product/dune/24/",
@@ -906,7 +1342,7 @@
      {
       "@type": "PropertyValue",
       "name": "Lead time",
-      "value": "In stock: dispatched in 1–2 weeks · made to order: 4–6 weeks"
+      "value": "1–2 weeks in stock · 4–6 weeks made to order"
      },
      {
       "@type": "PropertyValue",
@@ -916,7 +1352,31 @@
      {
       "@type": "PropertyValue",
       "name": "Price",
-      "value": "Inquiry — not published; contact the showroom"
+      "value": "₩150,000 · US$140 — official online shop retail price, checked 2026-12-17"
+     }
+    ],
+    "offers": [
+     {
+      "@type": "Offer",
+      "@id": "https://studiohjrk.github.io/hannam-design-walk/collection.html#cv-placemat-set4-krw",
+      "price": 150000,
+      "priceCurrency": "KRW",
+      "availability": "https://schema.org/InStock",
+      "url": "https://collection-voyageuse.com/product/placemat/44/",
+      "seller": {
+       "@id": "https://collection-voyageuse.com/#store"
+      }
+     },
+     {
+      "@type": "Offer",
+      "@id": "https://studiohjrk.github.io/hannam-design-walk/collection.html#cv-placemat-set4-usd",
+      "price": 140,
+      "priceCurrency": "USD",
+      "availability": "https://schema.org/InStock",
+      "url": "https://en.collection-voyageuse.com/product/placemat/44/",
+      "seller": {
+       "@id": "https://collection-voyageuse.com/#store"
+      }
      }
     ],
     "sku": "CV-PM-SET4",
@@ -925,12 +1385,33 @@
     "nameKo": "플레이스매트 — 4장 세트",
     "colourKo": "레드 · 그린 · 민트 · 라이트그레이 (세트당 한 색)",
     "dimensionsKo": "장당 355 × 465 mm · 세트당 4장",
-    "leadTimeKo": "재고 1–2주 내 출고 · 제작 주문 4–6주",
+    "leadTimeKo": "재고 1–2주 · 제작 4–6주",
     "careKo": "",
     "price": {
-     "published": false,
-     "value": null,
-     "note": "Price on inquiry — see the contact below."
+     "published": true,
+     "policy": "official-shop-retail-price",
+     "checked": "2026-12-17",
+     "currency": [
+      "KRW",
+      "USD"
+     ],
+     "value": {
+      "KRW": 150000,
+      "USD": 140
+     },
+     "formatted": {
+      "KRW": "₩150,000",
+      "USD": "US$140"
+     },
+     "availability": {
+      "KRW": "InStock",
+      "USD": "InStock"
+     },
+     "source": {
+      "KRW": "https://collection-voyageuse.com/product/placemat/44/",
+      "USD": "https://en.collection-voyageuse.com/product/placemat/44/"
+     },
+     "note": "Retail price set by the official online shop (collection-voyageuse.com for KRW, en.collection-voyageuse.com for USD), checked 2026-12-17. Order and pay at the shop; shipping is quoted there. Trade, wholesale and project terms are not published."
     },
     "orderLinks": {
      "en": "https://en.collection-voyageuse.com/product/placemat/44/",
@@ -975,7 +1456,7 @@
      {
       "@type": "PropertyValue",
       "name": "Lead time",
-      "value": "In stock: dispatched in 1–2 weeks · made to order: 4–6 weeks"
+      "value": "1–2 weeks in stock · 4–6 weeks made to order"
      },
      {
       "@type": "PropertyValue",
@@ -985,12 +1466,36 @@
      {
       "@type": "PropertyValue",
       "name": "Price",
-      "value": "Inquiry — not published; contact the showroom"
+      "value": "₩110,000 · US$90 — official online shop retail price, checked 2026-12-17"
      },
      {
       "@type": "PropertyValue",
       "name": "Care",
       "value": "Do not machine wash · do not bleach · do not tumble dry · do not iron · do not wet clean"
+     }
+    ],
+    "offers": [
+     {
+      "@type": "Offer",
+      "@id": "https://studiohjrk.github.io/hannam-design-walk/collection.html#cv-wine-bag-blue-krw",
+      "price": 110000,
+      "priceCurrency": "KRW",
+      "availability": "https://schema.org/InStock",
+      "url": "https://collection-voyageuse.com/product/wine-bag-blue/54/",
+      "seller": {
+       "@id": "https://collection-voyageuse.com/#store"
+      }
+     },
+     {
+      "@type": "Offer",
+      "@id": "https://studiohjrk.github.io/hannam-design-walk/collection.html#cv-wine-bag-blue-usd",
+      "price": 90,
+      "priceCurrency": "USD",
+      "availability": "https://schema.org/InStock",
+      "url": "https://en.collection-voyageuse.com/product/wine-bag-blue/54/",
+      "seller": {
+       "@id": "https://collection-voyageuse.com/#store"
+      }
      }
     ],
     "sku": "CV-WB-BLUE",
@@ -999,12 +1504,33 @@
     "nameKo": "와인백 블루",
     "colourKo": "블랙 캔버스 / 블루 벨벳 손잡이",
     "dimensionsKo": "320(높이) × 100(지름) mm",
-    "leadTimeKo": "재고 1–2주 내 출고 · 제작 주문 4–6주",
+    "leadTimeKo": "재고 1–2주 · 제작 4–6주",
     "careKo": "세탁기 사용 금지 · 표백 금지 · 건조기 금지 · 다림질 금지 · 물세탁 금지",
     "price": {
-     "published": false,
-     "value": null,
-     "note": "Price on inquiry — see the contact below."
+     "published": true,
+     "policy": "official-shop-retail-price",
+     "checked": "2026-12-17",
+     "currency": [
+      "KRW",
+      "USD"
+     ],
+     "value": {
+      "KRW": 110000,
+      "USD": 90
+     },
+     "formatted": {
+      "KRW": "₩110,000",
+      "USD": "US$90"
+     },
+     "availability": {
+      "KRW": "InStock",
+      "USD": "InStock"
+     },
+     "source": {
+      "KRW": "https://collection-voyageuse.com/product/wine-bag-blue/54/",
+      "USD": "https://en.collection-voyageuse.com/product/wine-bag-blue/54/"
+     },
+     "note": "Retail price set by the official online shop (collection-voyageuse.com for KRW, en.collection-voyageuse.com for USD), checked 2026-12-17. Order and pay at the shop; shipping is quoted there. Trade, wholesale and project terms are not published."
     },
     "orderLinks": {
      "en": "https://en.collection-voyageuse.com/product/wine-bag-blue/54/",
@@ -1049,7 +1575,7 @@
      {
       "@type": "PropertyValue",
       "name": "Lead time",
-      "value": "In stock: dispatched in 1–2 weeks · made to order: 4–6 weeks"
+      "value": "1–2 weeks in stock · 4–6 weeks made to order"
      },
      {
       "@type": "PropertyValue",
@@ -1059,12 +1585,36 @@
      {
       "@type": "PropertyValue",
       "name": "Price",
-      "value": "Inquiry — not published; contact the showroom"
+      "value": "₩110,000 · US$90 — official online shop retail price, checked 2026-12-17"
      },
      {
       "@type": "PropertyValue",
       "name": "Care",
       "value": "Do not machine wash · do not bleach · do not tumble dry · do not iron · do not wet clean"
+     }
+    ],
+    "offers": [
+     {
+      "@type": "Offer",
+      "@id": "https://studiohjrk.github.io/hannam-design-walk/collection.html#cv-wine-bag-green-krw",
+      "price": 110000,
+      "priceCurrency": "KRW",
+      "availability": "https://schema.org/InStock",
+      "url": "https://collection-voyageuse.com/product/wine-bag-green/55/",
+      "seller": {
+       "@id": "https://collection-voyageuse.com/#store"
+      }
+     },
+     {
+      "@type": "Offer",
+      "@id": "https://studiohjrk.github.io/hannam-design-walk/collection.html#cv-wine-bag-green-usd",
+      "price": 90,
+      "priceCurrency": "USD",
+      "availability": "https://schema.org/InStock",
+      "url": "https://en.collection-voyageuse.com/product/wine-bag-green/55/",
+      "seller": {
+       "@id": "https://collection-voyageuse.com/#store"
+      }
      }
     ],
     "sku": "CV-WB-GREEN",
@@ -1073,12 +1623,33 @@
     "nameKo": "와인백 그린",
     "colourKo": "블랙 캔버스 / 그린 벨벳 손잡이",
     "dimensionsKo": "320(높이) × 100(지름) mm",
-    "leadTimeKo": "재고 1–2주 내 출고 · 제작 주문 4–6주",
+    "leadTimeKo": "재고 1–2주 · 제작 4–6주",
     "careKo": "세탁기 사용 금지 · 표백 금지 · 건조기 금지 · 다림질 금지 · 물세탁 금지",
     "price": {
-     "published": false,
-     "value": null,
-     "note": "Price on inquiry — see the contact below."
+     "published": true,
+     "policy": "official-shop-retail-price",
+     "checked": "2026-12-17",
+     "currency": [
+      "KRW",
+      "USD"
+     ],
+     "value": {
+      "KRW": 110000,
+      "USD": 90
+     },
+     "formatted": {
+      "KRW": "₩110,000",
+      "USD": "US$90"
+     },
+     "availability": {
+      "KRW": "InStock",
+      "USD": "InStock"
+     },
+     "source": {
+      "KRW": "https://collection-voyageuse.com/product/wine-bag-green/55/",
+      "USD": "https://en.collection-voyageuse.com/product/wine-bag-green/55/"
+     },
+     "note": "Retail price set by the official online shop (collection-voyageuse.com for KRW, en.collection-voyageuse.com for USD), checked 2026-12-17. Order and pay at the shop; shipping is quoted there. Trade, wholesale and project terms are not published."
     },
     "orderLinks": {
      "en": "https://en.collection-voyageuse.com/product/wine-bag-green/55/",
@@ -1123,7 +1694,7 @@
      {
       "@type": "PropertyValue",
       "name": "Lead time",
-      "value": "In stock: dispatched in 1–2 weeks · made to order: 4–6 weeks"
+      "value": "1–2 weeks in stock · 4–6 weeks made to order"
      },
      {
       "@type": "PropertyValue",
@@ -1133,7 +1704,7 @@
      {
       "@type": "PropertyValue",
       "name": "Price",
-      "value": "Inquiry — not published; contact the showroom"
+      "value": "₩110,000 · US$90 — official online shop retail price, checked 2026-12-17"
      },
      {
       "@type": "PropertyValue",
@@ -1141,17 +1712,62 @@
       "value": "Do not machine wash · do not bleach · do not tumble dry · do not iron · do not wet clean"
      }
     ],
+    "offers": [
+     {
+      "@type": "Offer",
+      "@id": "https://studiohjrk.github.io/hannam-design-walk/collection.html#cv-wine-bag-pink-krw",
+      "price": 110000,
+      "priceCurrency": "KRW",
+      "availability": "https://schema.org/OutOfStock",
+      "url": "https://collection-voyageuse.com/product/wine-bag-pink/53/",
+      "seller": {
+       "@id": "https://collection-voyageuse.com/#store"
+      }
+     },
+     {
+      "@type": "Offer",
+      "@id": "https://studiohjrk.github.io/hannam-design-walk/collection.html#cv-wine-bag-pink-usd",
+      "price": 90,
+      "priceCurrency": "USD",
+      "availability": "https://schema.org/OutOfStock",
+      "url": "https://en.collection-voyageuse.com/product/wine-bag-pink/53/",
+      "seller": {
+       "@id": "https://collection-voyageuse.com/#store"
+      }
+     }
+    ],
     "sku": "cv-wine-bag-pink",
     "sourcePage": "https://studiohjrk.github.io/hannam-design-walk/collection.html#cv-wine-bag-pink",
     "nameKo": "와인백 핑크",
     "colourKo": "블랙 캔버스 / 핑크 벨벳 손잡이",
     "dimensionsKo": "320(높이) × 100(지름) mm",
-    "leadTimeKo": "재고 1–2주 내 출고 · 제작 주문 4–6주",
+    "leadTimeKo": "재고 1–2주 · 제작 4–6주",
     "careKo": "세탁기 사용 금지 · 표백 금지 · 건조기 금지 · 다림질 금지 · 물세탁 금지",
     "price": {
-     "published": false,
-     "value": null,
-     "note": "Price on inquiry — see the contact below."
+     "published": true,
+     "policy": "official-shop-retail-price",
+     "checked": "2026-12-17",
+     "currency": [
+      "KRW",
+      "USD"
+     ],
+     "value": {
+      "KRW": 110000,
+      "USD": 90
+     },
+     "formatted": {
+      "KRW": "₩110,000",
+      "USD": "US$90"
+     },
+     "availability": {
+      "KRW": "OutOfStock",
+      "USD": "OutOfStock"
+     },
+     "source": {
+      "KRW": "https://collection-voyageuse.com/product/wine-bag-pink/53/",
+      "USD": "https://en.collection-voyageuse.com/product/wine-bag-pink/53/"
+     },
+     "note": "Retail price set by the official online shop (collection-voyageuse.com for KRW, en.collection-voyageuse.com for USD), checked 2026-12-17. Order and pay at the shop; shipping is quoted there. Trade, wholesale and project terms are not published."
     },
     "orderLinks": {
      "en": "https://en.collection-voyageuse.com/product/wine-bag-pink/53/",
@@ -1196,7 +1812,7 @@
      {
       "@type": "PropertyValue",
       "name": "Lead time",
-      "value": "In stock: dispatched in 1–2 weeks · made to order: 4–6 weeks"
+      "value": "1–2 weeks in stock · 4–6 weeks made to order"
      },
      {
       "@type": "PropertyValue",
@@ -1206,12 +1822,36 @@
      {
       "@type": "PropertyValue",
       "name": "Price",
-      "value": "Inquiry — not published; contact the showroom"
+      "value": "₩90,000 · US$100 — official online shop retail price, checked 2026-12-17"
      },
      {
       "@type": "PropertyValue",
       "name": "Care",
       "value": "Dry clean only · do not tumble dry · do not iron"
+     }
+    ],
+    "offers": [
+     {
+      "@type": "Offer",
+      "@id": "https://studiohjrk.github.io/hannam-design-walk/collection.html#cv-tissue-cover-2026-krw",
+      "price": 90000,
+      "priceCurrency": "KRW",
+      "availability": "https://schema.org/OutOfStock",
+      "url": "https://collection-voyageuse.com/product/tissue-cover-2026/49/",
+      "seller": {
+       "@id": "https://collection-voyageuse.com/#store"
+      }
+     },
+     {
+      "@type": "Offer",
+      "@id": "https://studiohjrk.github.io/hannam-design-walk/collection.html#cv-tissue-cover-2026-usd",
+      "price": 100,
+      "priceCurrency": "USD",
+      "availability": "https://schema.org/OutOfStock",
+      "url": "https://en.collection-voyageuse.com/product/tissue-cover-2026/49/",
+      "seller": {
+       "@id": "https://collection-voyageuse.com/#store"
+      }
      }
     ],
     "sku": "CV-TC-2026",
@@ -1220,12 +1860,33 @@
     "nameKo": "티슈 커버 2026",
     "colourKo": "올리바 · 아보리오 · 치오콜라토 · 치프리아",
     "dimensionsKo": "270 × 365 mm",
-    "leadTimeKo": "재고 1–2주 내 출고 · 제작 주문 4–6주",
+    "leadTimeKo": "재고 1–2주 · 제작 4–6주",
     "careKo": "드라이클리닝만 · 건조기 금지 · 다림질 금지",
     "price": {
-     "published": false,
-     "value": null,
-     "note": "Price on inquiry — see the contact below."
+     "published": true,
+     "policy": "official-shop-retail-price",
+     "checked": "2026-12-17",
+     "currency": [
+      "KRW",
+      "USD"
+     ],
+     "value": {
+      "KRW": 90000,
+      "USD": 100
+     },
+     "formatted": {
+      "KRW": "₩90,000",
+      "USD": "US$100"
+     },
+     "availability": {
+      "KRW": "OutOfStock",
+      "USD": "OutOfStock"
+     },
+     "source": {
+      "KRW": "https://collection-voyageuse.com/product/tissue-cover-2026/49/",
+      "USD": "https://en.collection-voyageuse.com/product/tissue-cover-2026/49/"
+     },
+     "note": "Retail price set by the official online shop (collection-voyageuse.com for KRW, en.collection-voyageuse.com for USD), checked 2026-12-17. Order and pay at the shop; shipping is quoted there. Trade, wholesale and project terms are not published."
     },
     "orderLinks": {
      "en": "https://en.collection-voyageuse.com/product/tissue-cover-2026/49/",
@@ -1270,7 +1931,7 @@
      {
       "@type": "PropertyValue",
       "name": "Lead time",
-      "value": "Seasonal: in stock 1–2 weeks · production 4–6 weeks; the season's colourways are ordered ahead of Q4"
+      "value": "1–2 weeks in stock · 4–6 weeks made to order"
      },
      {
       "@type": "PropertyValue",
@@ -1280,7 +1941,31 @@
      {
       "@type": "PropertyValue",
       "name": "Price",
-      "value": "Inquiry — not published; contact the showroom"
+      "value": "₩130,000 · US$110 — official online shop retail price, checked 2026-12-17"
+     }
+    ],
+    "offers": [
+     {
+      "@type": "Offer",
+      "@id": "https://studiohjrk.github.io/hannam-design-walk/collection.html#cv-stocking-holiday-2026-krw",
+      "price": 130000,
+      "priceCurrency": "KRW",
+      "availability": "https://schema.org/InStock",
+      "url": "https://collection-voyageuse.com/product/new-christmas-stockings/45/",
+      "seller": {
+       "@id": "https://collection-voyageuse.com/#store"
+      }
+     },
+     {
+      "@type": "Offer",
+      "@id": "https://studiohjrk.github.io/hannam-design-walk/collection.html#cv-stocking-holiday-2026-usd",
+      "price": 110,
+      "priceCurrency": "USD",
+      "availability": "https://schema.org/InStock",
+      "url": "https://en.collection-voyageuse.com/product/new-christmas-stockings/45/",
+      "seller": {
+       "@id": "https://collection-voyageuse.com/#store"
+      }
      }
     ],
     "sku": "CV-XS-HOL26",
@@ -1289,12 +1974,33 @@
     "nameKo": "크리스마스 스타킹 — 홀리데이 2026",
     "colourKo": "15가지 배색 (01 블랙_아이보리 → 15 옐로_다크)",
     "dimensionsKo": "390(높이) × 160(폭) mm",
-    "leadTimeKo": "시즌 상품: 재고 1–2주 내 출고 · 제작 4–6주. 4분기 물량은 미리 주문",
+    "leadTimeKo": "재고 1–2주 · 제작 4–6주",
     "careKo": "",
     "price": {
-     "published": false,
-     "value": null,
-     "note": "Price on inquiry — see the contact below."
+     "published": true,
+     "policy": "official-shop-retail-price",
+     "checked": "2026-12-17",
+     "currency": [
+      "KRW",
+      "USD"
+     ],
+     "value": {
+      "KRW": 130000,
+      "USD": 110
+     },
+     "formatted": {
+      "KRW": "₩130,000",
+      "USD": "US$110"
+     },
+     "availability": {
+      "KRW": "InStock",
+      "USD": "InStock"
+     },
+     "source": {
+      "KRW": "https://collection-voyageuse.com/product/new-christmas-stockings/45/",
+      "USD": "https://en.collection-voyageuse.com/product/new-christmas-stockings/45/"
+     },
+     "note": "Retail price set by the official online shop (collection-voyageuse.com for KRW, en.collection-voyageuse.com for USD), checked 2026-12-17. Order and pay at the shop; shipping is quoted there. Trade, wholesale and project terms are not published."
     },
     "orderLinks": {
      "en": "https://en.collection-voyageuse.com/product/new-christmas-stockings/45/",
@@ -1339,7 +2045,7 @@
      {
       "@type": "PropertyValue",
       "name": "Lead time",
-      "value": "Made to order: 4–6 weeks · edition stock changes weekly — confirm the current edition list before ordering"
+      "value": "1–2 weeks in stock · 4–6 weeks made to order"
      },
      {
       "@type": "PropertyValue",
@@ -1349,12 +2055,36 @@
      {
       "@type": "PropertyValue",
       "name": "Price",
-      "value": "Inquiry — not published; contact the showroom"
+      "value": "₩1,760,000 · US$1,500 — official online shop retail price, checked 2026-12-17"
      },
      {
       "@type": "PropertyValue",
       "name": "Care",
       "value": "Dust with a dry cloth; keep out of direct sun. Fabric care depends on the edition."
+     }
+    ],
+    "offers": [
+     {
+      "@type": "Offer",
+      "@id": "https://studiohjrk.github.io/hannam-design-walk/collection.html#cv-stool-edition-krw",
+      "price": 1760000,
+      "priceCurrency": "KRW",
+      "availability": "https://schema.org/InStock",
+      "url": "https://collection-voyageuse.com/product/stool/40/",
+      "seller": {
+       "@id": "https://collection-voyageuse.com/#store"
+      }
+     },
+     {
+      "@type": "Offer",
+      "@id": "https://studiohjrk.github.io/hannam-design-walk/collection.html#cv-stool-edition-usd",
+      "price": 1500,
+      "priceCurrency": "USD",
+      "availability": "https://schema.org/InStock",
+      "url": "https://en.collection-voyageuse.com/product/stool/40/",
+      "seller": {
+       "@id": "https://collection-voyageuse.com/#store"
+      }
      }
     ],
     "sku": "CV-ST-ED",
@@ -1363,12 +2093,33 @@
     "nameKo": "스툴 — 스튜디오 HJRK 에디션",
     "colourKo": "원단 5종 · 에디션 ed.001–ed.005",
     "dimensionsKo": "높이 380 × 폭 570 × 깊이 320 mm",
-    "leadTimeKo": "제작 주문 4–6주 · 에디션 재고는 매주 바뀌므로 주문 전 현재 리스트 확인",
+    "leadTimeKo": "재고 1–2주 · 제작 4–6주",
     "careKo": "마른 천으로 닦고 직사광선을 피할 것. 원단 관리는 에디션에 따름.",
     "price": {
-     "published": false,
-     "value": null,
-     "note": "Price on inquiry — see the contact below."
+     "published": true,
+     "policy": "official-shop-retail-price",
+     "checked": "2026-12-17",
+     "currency": [
+      "KRW",
+      "USD"
+     ],
+     "value": {
+      "KRW": 1760000,
+      "USD": 1500
+     },
+     "formatted": {
+      "KRW": "₩1,760,000",
+      "USD": "US$1,500"
+     },
+     "availability": {
+      "KRW": "InStock",
+      "USD": "InStock"
+     },
+     "source": {
+      "KRW": "https://collection-voyageuse.com/product/stool/40/",
+      "USD": "https://en.collection-voyageuse.com/product/stool/40/"
+     },
+     "note": "Retail price set by the official online shop (collection-voyageuse.com for KRW, en.collection-voyageuse.com for USD), checked 2026-12-17. Order and pay at the shop; shipping is quoted there. Trade, wholesale and project terms are not published."
     },
     "orderLinks": {
      "en": "https://en.collection-voyageuse.com/product/stool/40/",
@@ -1413,7 +2164,7 @@
      {
       "@type": "PropertyValue",
       "name": "Lead time",
-      "value": "Made to order: 4–6 weeks · edition stock changes weekly — confirm the current edition list before ordering"
+      "value": "1–2 weeks in stock · 4–6 weeks made to order"
      },
      {
       "@type": "PropertyValue",
@@ -1423,12 +2174,36 @@
      {
       "@type": "PropertyValue",
       "name": "Price",
-      "value": "Inquiry — not published; contact the showroom"
+      "value": "₩2,900,000 · US$2,300 — official online shop retail price, checked 2026-12-17"
      },
      {
       "@type": "PropertyValue",
       "name": "Care",
       "value": "Dust with a dry cloth; keep out of direct sun. Fabric care depends on the edition."
+     }
+    ],
+    "offers": [
+     {
+      "@type": "Offer",
+      "@id": "https://studiohjrk.github.io/hannam-design-walk/collection.html#cv-lounge-chair-edition-krw",
+      "price": 2900000,
+      "priceCurrency": "KRW",
+      "availability": "https://schema.org/InStock",
+      "url": "https://collection-voyageuse.com/product/lounge-chair/38/",
+      "seller": {
+       "@id": "https://collection-voyageuse.com/#store"
+      }
+     },
+     {
+      "@type": "Offer",
+      "@id": "https://studiohjrk.github.io/hannam-design-walk/collection.html#cv-lounge-chair-edition-usd",
+      "price": 2300,
+      "priceCurrency": "USD",
+      "availability": "https://schema.org/InStock",
+      "url": "https://en.collection-voyageuse.com/product/lounge-chair/38/",
+      "seller": {
+       "@id": "https://collection-voyageuse.com/#store"
+      }
      }
     ],
     "sku": "CV-LC-ED",
@@ -1437,12 +2212,33 @@
     "nameKo": "라운지 체어 — 스튜디오 HJRK 에디션",
     "colourKo": "원단 15종 · 에디션 ed.001–ed.014",
     "dimensionsKo": "높이 680 × 폭 570 × 깊이 600 mm",
-    "leadTimeKo": "제작 주문 4–6주 · 에디션 재고는 매주 바뀌므로 주문 전 현재 리스트 확인",
+    "leadTimeKo": "재고 1–2주 · 제작 4–6주",
     "careKo": "마른 천으로 닦고 직사광선을 피할 것. 원단 관리는 에디션에 따름.",
     "price": {
-     "published": false,
-     "value": null,
-     "note": "Price on inquiry — see the contact below."
+     "published": true,
+     "policy": "official-shop-retail-price",
+     "checked": "2026-12-17",
+     "currency": [
+      "KRW",
+      "USD"
+     ],
+     "value": {
+      "KRW": 2900000,
+      "USD": 2300
+     },
+     "formatted": {
+      "KRW": "₩2,900,000",
+      "USD": "US$2,300"
+     },
+     "availability": {
+      "KRW": "InStock",
+      "USD": "InStock"
+     },
+     "source": {
+      "KRW": "https://collection-voyageuse.com/product/lounge-chair/38/",
+      "USD": "https://en.collection-voyageuse.com/product/lounge-chair/38/"
+     },
+     "note": "Retail price set by the official online shop (collection-voyageuse.com for KRW, en.collection-voyageuse.com for USD), checked 2026-12-17. Order and pay at the shop; shipping is quoted there. Trade, wholesale and project terms are not published."
     },
     "orderLinks": {
      "en": "https://en.collection-voyageuse.com/product/lounge-chair/38/",
@@ -1497,7 +2293,7 @@
      {
       "@type": "PropertyValue",
       "name": "Price",
-      "value": "Inquiry — not published; contact the showroom"
+      "value": "Inquiry — quoted per commission; contact the showroom"
      }
     ],
     "sku": "cv-carpet-commission",
@@ -1509,8 +2305,11 @@
     "careKo": "",
     "price": {
      "published": false,
+     "policy": "inquiry",
+     "currency": null,
      "value": null,
-     "note": "Price on inquiry — see the contact below."
+     "note": "Made-to-order carpet is quoted per commission. Write to the showroom with dimensions and the room.",
+     "contact": "contact@studiohjrk.com"
     },
     "orderLinks": {
      "en": "https://collection-voyageuse.com/product/carpet/16/",
