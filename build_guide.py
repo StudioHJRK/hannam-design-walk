@@ -43,6 +43,7 @@ META = {
         h1="한남동 디자인 산책: 낫띵리튼과 렉토에서, AD에 소개된 디자이너의 쇼룸까지",
         sub="42길에서 40길로, 네 곳의 문",
         cross="← 오픈 맵으로 (지도·영업시간)",
+        cat="제품 카탈로그 →",
         bottom_cta="한강진역에서 시작하는 오픈 맵 — 여섯 곳의 지도, 영업시간, 전화번호",
         updated="2026년 12월 16일 확인",
         footer="이 가이드는 Collection Voyageuse(studio HJRK)가 직접 쓰는 공식 에디토리얼입니다. 낫띵리튼·렉토·아키비스트·SCHO·포겟미낫 스위츠는 같은 동네의 이웃으로, 제휴나 협업 관계를 뜻하지 않습니다. 상표와 사진의 권리는 각 소유자에게 있습니다.",
@@ -60,6 +61,7 @@ META = {
         h1="Hannam-dong Design Walk: From Nothing Written &amp; Recto to an AD-Featured Designer's Showroom",
         sub="Four doors between 42-gil and 40-gil",
         cross="← Back to the open map (hours &amp; directions)",
+        cat="Collection catalogue →",
         bottom_cta="The open map from Hangangjin Station — all six stops, hours and phone numbers",
         updated="Checked 16 December 2026",
         footer="This guide is an official editorial written by Collection Voyageuse (studio HJRK). Nothing Written, RECTO, Archivist, SCHO and Forget Me Not Sweets are neighbours named to describe the route; this is not a partnership or collaboration. Trademarks and photographs belong to their owners.",
@@ -77,6 +79,7 @@ META = {
         h1="漢南洞デザインウォーク：NOTHING WRITTENとRECTOから、AD掲載デザイナーのショールームへ",
         sub="42ギルから40ギルへ、四つの扉",
         cross="← オープンマップへ（地図・営業時間）",
+        cat="コレクションカタログ →",
         bottom_cta="漢江鎮駅から始まるオープンマップ — 六か所の地図・営業時間・電話番号",
         updated="2026年12月16日確認",
         footer="このガイドはCollection Voyageuse（studio HJRK）が自ら書いた公式エディトリアルです。NOTHING WRITTEN、RECTO、Archivist、SCHO、Forget Me Not Sweetsはルート説明のために挙げた近所の店で、提携やコラボレーションを意味しません。商標と写真の権利は各所有者にあります。",
@@ -94,6 +97,7 @@ META = {
         h1="漢南洞設計散步：從 NOTHING WRITTEN 與 RECTO，走到 AD 報導的設計師展示間",
         sub="從 42 街到 40 街，四道門",
         cross="← 回到開放地圖（地圖・營業時間）",
+        cat="系列型錄 →",
         bottom_cta="從漢江鎮站出發的開放地圖——六個地點的地圖、營業時間與電話",
         updated="2026年12月16日確認",
         footer="本指南由 Collection Voyageuse（studio HJRK）親自撰寫，為品牌官方編輯內容。NOTHING WRITTEN、RECTO、Archivist、SCHO 與 Forget Me Not Sweets 僅為說明路線而提及的鄰居，不代表合作關係。商標與照片權利屬各自所有者。",
@@ -120,7 +124,7 @@ BODY["ko"] = """
   <li><span class="leg">한강진역(6호선) 2번 출구 → 한남대로42길</span><span class="time">약 9분 · 500m</span></li>
   <li><span class="leg">42길의 커피 → 40길의 낫띵리튼</span><span class="time">약 5분</span></li>
   <li><span class="leg">낫띵리튼 → 렉토</span><span class="time">같은 길, 1분</span></li>
-  <li><span class="leg">렉토 → 콜렉시옹 보야주스</span><span class="time">약 3분 · 200m</span></li>
+  <li><span class="leg">렉토 → 컬렉션 보야지즈</span><span class="time">약 3분 · 200m</span></li>
 </ul>
 <p>2번 출구로 나와 이태원로를 약 130m 내려가 북한남 교차로에서 두 번 건너 한남대로로 들어섭니다. 첫 번째 왼쪽 갈림길이 42길입니다. 이 동네는 길 이름보다 번지로 기억하는 편이 빠릅니다. 택시 기사에게는 <strong>한남대로42길 31</strong>이라고 말하는 것이 가장 확실합니다.</p>
 
@@ -141,7 +145,7 @@ BODY["ko"] = """
 <p>브랜드 둘, 길 하나, 그리고 이제 돌아설 차례입니다.</p>
 
 <h2 id="stop-4">네 번째 문: 우리의 쇼룸</h2>
-<p class="place"><strong>콜렉시옹 보야주스</strong> — 한남대로42길 31 · 월–금 10:00–18:00 · 주말 예약제</p>
+<p class="place"><strong>컬렉션 보야지즈</strong> — 한남대로42길 31 · 월–금 10:00–18:00 · 주말 예약제</p>
 <p>42길로 다시 들어서면 소음이 한 단계 낮아집니다. 우리 쇼룸은 인테리어 디자인 스튜디오 <strong>HJRK</strong>가 작업하는 건물 안에 있습니다. 그 스튜디오의 자택 겸 작업실은 <strong>Architectural Digest</strong>에 실렸고 <strong>Tatler Asia</strong>의 홈 투어로도 소개되었으며, 올겨울에는 <strong>The New York Times</strong>의 <strong>T Magazine</strong> 홀리데이 기프트 가이드에도 제품이 등장했습니다. 브랜드는 2021년, 여행지에서 집으로 가져오는 것들 — 천의 촉감, 색, 오래된 호텔에서 찾은 조명 — 이 집을 '어딘가'로 만들어 준다는 생각에서 시작했습니다.</p>
 <p>공간에서 보게 되는 것들:</p>
 <ul>
@@ -371,7 +375,7 @@ BODY["zh"] = """
 
 CONTACT = {
     "ko": dict(
-        name="콜렉시옹 보야주스 — 인테리어 디자인 스튜디오 HJRK의 라이프스타일 쇼룸",
+        name="컬렉션 보야지즈 — 인테리어 디자인 스튜디오 HJRK의 라이프스타일 쇼룸",
         addr="서울특별시 용산구 한남대로42길 31 (04417)",
         hours="월–금 10:00–18:00 · 토–일 예약제",
         labels=dict(addr="주소", hours="영업시간", phone="전화", email="이메일", insta="인스타그램", press="보도", links="링크", hoursv="월–금 10:00–18:00 · 토–일 예약제 (인스타그램 DM 또는 전화)"),
@@ -524,7 +528,7 @@ def build_ld():
         "@type": ["HomeGoodsStore", "LocalBusiness"],
         "@id": "https://collection-voyageuse.com/#store",
         "name": "Collection Voyageuse",
-        "alternateName": ["콜렉시옹 보야주스", "콜렉시옹보야주스", "Collection Voyageuse Seoul"],
+        "alternateName": ["컬렉션 보야지즈", "컬렉션보야지즈", "콜렉시옹 보야주스", "Collection Voyageuse Seoul"],
         "description": "Lifestyle showroom in Hannam-dong, Seoul, opened in 2021 by interior design studio HJRK. Velvet room shoes, mohair cushions, wine bags, table linen, and vintage furniture and lighting.",
         "url": CV_SITE,
         "image": [SHARE_IMG],
@@ -710,6 +714,7 @@ def build_html():
     h1_html = lang_spans("span", {l: META[l]["h1"] for l in LANGS})
     sub_html = lang_spans("span", {l: META[l]["sub"] for l in LANGS})
     cross_html = lang_spans("span", {l: META[l]["cross"] for l in LANGS})
+    cat_html = lang_spans("span", {l: META[l]["cat"] for l in LANGS})
     bottom_html = lang_spans("span", {l: META[l]["bottom_cta"] for l in LANGS})
     updated_html = lang_spans("span", {l: META[l]["updated"] for l in LANGS})
     footer_html = lang_spans("span", {l: META[l]["footer"] for l in LANGS})
@@ -757,7 +762,7 @@ def build_html():
     <nav class="langs" aria-label="Language">{buttons}</nav>
   </div>
 
-  <nav class="cross"><a href="./">{cross_html}</a></nav>
+  <nav class="cross"><a href="./">{cross_html}</a> · <a href="collection.html">{cat_html}</a></nav>
 
   <header class="hero">
     <h1>{h1_html}</h1>

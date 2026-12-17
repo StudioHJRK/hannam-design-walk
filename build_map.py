@@ -128,7 +128,7 @@ STOPS = [
     ),
     dict(
         num="06", lat=37.543524, lon=127.002884,
-        name=dict(ko="콜렉시옹 보야주스", en="Collection Voyageuse", ja="コレクション・ヴォヤージュ", zh="Collection Voyageuse"),
+        name=dict(ko="컬렉션 보야지즈", en="Collection Voyageuse", ja="コレクション・ヴォヤージュ", zh="Collection Voyageuse"),
         cat=dict(ko="리빙 · 패브릭 · 빈티지 가구", en="Living · fabric · vintage furniture", ja="リビング・ファブリック・ヴィンテージ家具", zh="生活選物・布料・古董家具"),
         desc=dict(
             ko="42길 31. studio HJRK가 2021년에 연 라이프스타일 쇼룸입니다. 벨벳 룸슈즈와 모헤어 쿠션, 카펫, 그리고 스튜디오가 오래 모아 온 빈티지 가구와 조명이 한 공간에 있습니다.",
@@ -148,7 +148,7 @@ STOPS = [
 T = dict(
     ko=dict(
         title="한남동 디자인 산책 · Collection Voyageuse 오픈 맵",
-        meta="한강진역 2번 출구에서 42길·40길을 잇는 약 1km, 여섯 곳의 디자인 산책 코스. 아키비스트·낫띵리튼·렉토·scho·포겟미낫 스위츠·콜렉시옹 보야주스.",
+        meta="한강진역 2번 출구에서 42길·40길을 잇는 약 1km, 여섯 곳의 디자인 산책 코스. 아키비스트·낫띵리튼·렉토·scho·포겟미낫 스위츠·컬렉션 보야지즈.",
         kicker="Hannam-dong · Seoul",
         h1="한남동 디자인 산책",
         sub="42길에서 40길로, 여섯 개의 문",
@@ -170,7 +170,7 @@ T = dict(
         practical=[
             ("요일", "화–토가 가장 좋습니다. 일요일은 scho가, 월요일은 낫띵리튼이 문을 닫습니다."),
             ("시간", "11시 무렵 출발하면 아키비스트에서 커피를 마시고 scho의 2시 개점에 맞물립니다."),
-            ("예약", "콜렉시옹 보야주스는 인스타그램 DM(@collection_voyageuse) 또는 070-7755-1775로 예약합니다."),
+            ("예약", "컬렉션 보야지즈는 인스타그램 DM(@collection_voyageuse) 또는 070-7755-1775로 예약합니다."),
             ("이동", "골목 안쪽이라 전용 주차 공간이 없습니다. 택시 기사에게 \"한남대로42길 31\"이라고 말하면 됩니다."),
             ("확인", "영업시간은 2026년 12월 확인 기준입니다. 출발 전에 각 매장의 인스타그램 공지를 확인해 주세요."),
         ],
@@ -180,6 +180,7 @@ T = dict(
         footer="Collection Voyageuse(studio HJRK)가 손님과 호텔 컨시어지 데스크를 위해 만든 무료 산책 안내입니다. 좌표 일부와 지도 타일 없이 그린 도식은 OpenStreetMap 기여자들의 데이터(ODbL)를 참고했습니다. 이 코스에 함께 소개된 다른 브랜드와 제휴·협업 관계를 뜻하지 않으며, 가게 이름과 위치는 방문 동선을 설명하기 위한 것입니다. 상표와 사진의 권리는 각 소유자에게 있습니다.",
         updated="2026년 12월 16일 확인",
         guide_cta="전체 에디토리얼 가이드 읽기 →",
+        cat_cta="컬렉션 카탈로그 — 소재·치수·리드타임 →",
         guide_bottom="이 산책을 글로 읽기 — 한남동 디자인 산책 에디토리얼 가이드",
         lang_name="한국어",
     ),
@@ -217,6 +218,7 @@ T = dict(
         footer="A free walking guide made by Collection Voyageuse (studio HJRK) for guests and hotel concierge desks. Some coordinates and the schematic drawing use OpenStreetMap contributor data (ODbL). Other brands are named only to describe the route; this is not a partnership or collaboration. Trademarks and photographs belong to their owners.",
         updated="Checked 16 December 2026",
         guide_cta="Read the full editorial guide →",
+        cat_cta="Collection catalogue — materials, dimensions, lead times →",
         guide_bottom="Read the walk as an essay — the Hannam-dong Design Walk editorial guide",
         lang_name="English",
     ),
@@ -254,6 +256,7 @@ T = dict(
         footer="Collection Voyageuse（studio HJRK）がお客様とホテルのコンシェルジュのために無料で作った散歩案内です。一部の座標と略図はOpenStreetMapの貢献者のデータ（ODbL）を参照しています。他のブランド名は道順の説明のためのもので、提携やコラボレーションを意味しません。商標と写真の権利は各所有者にあります。",
         updated="2026年12月16日確認",
         guide_cta="エディトリアルガイドを読む →",
+        cat_cta="コレクションカタログ — 素材・寸法・納期 →",
         guide_bottom="この散歩を文章で読む — 漢南洞デザインウォーク エディトリアルガイド",
         lang_name="日本語",
     ),
@@ -291,6 +294,7 @@ T = dict(
         footer="這份免費散步指南由 Collection Voyageuse（studio HJRK）為客人与飯店禮賓櫃檯製作。部分座標與示意圖參考 OpenStreetMap 貢獻者資料（ODbL）。其他品牌名稱僅用於說明路線，不代表合作關係。商標與照片權利屬各自所有者。",
         updated="2026年12月16日確認",
         guide_cta="閱讀完整編輯指南 →",
+        cat_cta="系列型錄 — 材質、尺寸、交期 →",
         guide_bottom="以文章閱讀這趟散步 — 漢南洞設計散步 編輯指南",
         lang_name="繁體中文",
     ),
@@ -411,7 +415,7 @@ def build_html():
         "@type": ["HomeGoodsStore", "LocalBusiness"],
         "@id": "https://collection-voyageuse.com/#store",
         "name": "Collection Voyageuse",
-        "alternateName": ["콜렉시옹 보야주스", "콜렉시옹보야주스", "Collection Voyageuse Seoul"],
+        "alternateName": ["컬렉션 보야지즈", "컬렉션보야지즈", "콜렉시옹 보야주스", "Collection Voyageuse Seoul"],
         "description": "Lifestyle showroom in Hannam-dong, Seoul, opened in 2021 by interior design studio HJRK. Velvet room shoes, mohair cushions, carpets, and vintage furniture and lighting.",
         "url": CV_SITE,
         "image": [SHARE_IMG],
@@ -689,6 +693,7 @@ def build_html():
     <p class="sub"><span data-lang="ko">42길에서 40길로, 여섯 개의 문</span><span data-lang="en">Six doors between 42-gil and 40-gil</span><span data-lang="ja">42ギルから40ギルへ、六つの扉</span><span data-lang="zh">從42街到40街，六道門</span></p>
     <p class="lead"><span data-lang="ko">{T['ko']['lead']}</span><span data-lang="en">{T['en']['lead']}</span><span data-lang="ja">{T['ja']['lead']}</span><span data-lang="zh">{T['zh']['lead']}</span></p>
     <p class="guide-link"><a href="guide.html"><span data-lang="ko">{T['ko']['guide_cta']}</span><span data-lang="en">{T['en']['guide_cta']}</span><span data-lang="ja">{T['ja']['guide_cta']}</span><span data-lang="zh">{T['zh']['guide_cta']}</span></a></p>
+    <p class="guide-link"><a href="collection.html"><span data-lang="ko">{T['ko']['cat_cta']}</span><span data-lang="en">{T['en']['cat_cta']}</span><span data-lang="ja">{T['ja']['cat_cta']}</span><span data-lang="zh">{T['zh']['cat_cta']}</span></a></p>
   </header>
 
   <ul class="facts row">{facts}</ul>
@@ -703,7 +708,7 @@ def build_html():
   <a class="cta" href="{ROUTE_URL}" target="_blank" rel="noopener"><span data-lang="ko">전체 코스를 Google Maps로 열기 ↗</span><span data-lang="en">Open the whole course in Google Maps ↗</span><span data-lang="ja">コース全体をGoogle Mapsで開く ↗</span><span data-lang="zh">用 Google Maps 開啟整條路線 ↗</span></a>
 
   <section class="finale" id="collection-voyageuse">
-    <h2><span data-lang="ko">마지막 문 · 콜렉시옹 보야주스</span><span data-lang="en">The last door · Collection Voyageuse</span><span data-lang="ja">最後の扉 · コレクション・ヴォヤージュ</span><span data-lang="zh">最後一道門 · Collection Voyageuse</span></h2>
+    <h2><span data-lang="ko">마지막 문 · 컬렉션 보야지즈</span><span data-lang="en">The last door · Collection Voyageuse</span><span data-lang="ja">最後の扉 · コレクション・ヴォヤージュ</span><span data-lang="zh">最後一道門 · Collection Voyageuse</span></h2>
     <p class="lead"><span data-lang="ko">{T['ko']['cv_lead']}</span><span data-lang="en">{T['en']['cv_lead']}</span><span data-lang="ja">{T['ja']['cv_lead']}</span><span data-lang="zh">{T['zh']['cv_lead']}</span></p>
     <dl class="cv">
       <dt><span data-lang="ko">영업시간</span><span data-lang="en">Hours</span><span data-lang="ja">営業時間</span><span data-lang="zh">營業時間</span></dt>
@@ -879,7 +884,11 @@ if __name__ == "__main__":
         f.write(html_text)
     with open(os.path.join(HERE, "hannam-design-walk.geojson"), "w", encoding="utf-8") as f:
         json.dump(build_geojson(), f, ensure_ascii=False, indent=2)
-    guide_path = os.path.join(HERE, "guide.html")
-    subset_src = html_text + ("\n" + open(guide_path, encoding="utf-8").read() if os.path.exists(guide_path) else "")
+    extra_pages = ["guide.html", "collection.html", "trade.html"]
+    subset_src = html_text
+    for page in extra_pages:
+        page_path = os.path.join(HERE, page)
+        if os.path.exists(page_path):
+            subset_src += "\n" + open(page_path, encoding="utf-8").read()
     print("wrote index.html, hannam-design-walk.geojson")
     print(refresh_jeju_subset(subset_src))
