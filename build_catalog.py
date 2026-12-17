@@ -389,8 +389,18 @@ def trust_strip():
 '''
 
 
-def trust_box():
+def trust_box(with_viewing=True):
     press = "".join(f'<li><a href="{u}" target="_blank" rel="noopener">{esc(n)} ↗</a></li>' for n, u in PRESS)
+    viewing = '' if not with_viewing else '''      <div>
+        <h4>Seen in person</h4>
+        <p>The pieces are shown in a real room rather than only on a screen: a private viewing at the Hannam-dong
+          showroom, by appointment, Monday to Friday 10:00–18:00. Fabric editions and numbered furniture pieces
+          can be laid out on a table and compared.</p>
+        <p class="ko" style="color:var(--muted)">한남동 쇼룸에서 예약제로 직접 보실 수 있습니다. 원단 에디션과 넘버드 가구를
+          한자리에서 비교해 보세요.</p>
+      </div>
+'''
+    cols_class = "cols" if with_viewing else "cols one"
     return f'''\n  <section class="family" id="studio">
     <h2>The studio behind the collection<span class="h2ko">스튜디오 HJRK · 한남동 쇼룸</span></h2>
     <p class="intro">Collection Voyageuse is the home collection of the interior design studio HJRK. The studio's
@@ -402,16 +412,8 @@ def trust_box():
       Architectural Digest와 Tatler Asia에, 컬렉션의 한 제품은 2026년 뉴욕타임스 T 매거진 홀리데이 기프트 가이드에
       소개되었습니다. 2023년부터 한남동 쇼룸과 자체 온라인 스토어에서 판매하고 있으며, 이탈리아 아레초의 SUGAR와
       서울의 THE EDIT에 입점해 있습니다.</p>
-    <div class="cols">
-      <div>
-        <h4>Seen in person</h4>
-        <p>The pieces are shown in a real room rather than only on a screen: a private viewing at the Hannam-dong
-          showroom, by appointment, Monday to Friday 10:00–18:00. Fabric editions and numbered furniture pieces
-          can be laid out on a table and compared.</p>
-        <p class="ko" style="color:var(--muted)">한남동 쇼룸에서 예약제로 직접 보실 수 있습니다. 원단 에디션과 넘버드 가구를
-          한자리에서 비교해 보세요.</p>
-      </div>
-      <div>
+    <div class="{cols_class}">
+{viewing}      <div>
         <h4>Selected by, not filtered by</h4>
         <p>The collection is material-led rather than trend-led: European mohair, silk from France and Italy,
           hand-finished white oak, made by the studio's makers in Korea. Nothing is licensed, nothing is copied
@@ -541,6 +543,7 @@ CSS = r"""
   .box p{font-size:14.5px;line-height:1.8;color:var(--soft);margin:0 0 10px}
   .box p:last-child{margin-bottom:0}
   .cols{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin:18px 0 0}
+  .cols.one{grid-template-columns:1fr}
   .cols h4{font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);font-weight:400;margin:0 0 6px}
   .cols p,.cols li{font-size:14px;line-height:1.75;color:var(--soft)}
   ul.tight{margin:0;padding-left:1.1em}
@@ -1040,7 +1043,7 @@ def build_trade():
       agreed per project in writing. Retail prices are shown on the official online shop, and every piece on this
       page is described in full on the <a href="collection.html">collection catalogue</a>.</p>
   </div>
-{trust_box()}{agent_policy_block("Agent access policy for trade enquiries")}
+{trust_box(with_viewing=False)}{agent_policy_block("Agent access policy for trade enquiries")}
 
   <footer class="foot">
     <p>Specification facts were checked on {DATE} against the studio's specification sheet and the official shop
