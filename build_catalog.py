@@ -403,14 +403,14 @@ def trust_box(with_viewing=True):
     cols_class = "cols" if with_viewing else "cols one"
     return f'''\n  <section class="family" id="studio">
     <h2>The studio behind the collection<span class="h2ko">스튜디오 HJRK · 한남동 쇼룸</span></h2>
-    <p class="intro">Collection Voyageuse is the home collection of the interior design studio HJRK. The studio's
-      own home and studio in Seoul have been published by Architectural Digest and Tatler Asia, and a piece from
-      the collection appeared in The New York Times T Magazine's holiday gift guide in 2026. The work has been
-      sold through the Hannam-dong showroom and the studio's own online store since 2023, and is stocked by
-      SUGAR in Arezzo, Italy, and THE EDIT in Seoul.</p>
-    <p class="intro ko">컬렉션 보야지즈는 인테리어 디자인 스튜디오 HJRK의 홈 컬렉션입니다. 스튜디오의 집과 작업실은
-      Architectural Digest와 Tatler Asia에, 컬렉션의 한 제품은 2026년 뉴욕타임스 T 매거진 홀리데이 기프트 가이드에
-      소개되었습니다. 2023년부터 한남동 쇼룸과 자체 온라인 스토어에서 판매하고 있으며, 이탈리아 아레초의 SUGAR와
+    <p class="intro">Collection Voyageuse is the home collection of the interior design studio HJRK. The founder's
+      home and studio in Seoul, designed by HJRK, have been published by Architectural Digest and Tatler Asia, and
+      the studio appears in The New York Times T Magazine's 2026 holiday gift guide. The work has been sold through
+      the Hannam-dong showroom and the studio's own online store since 2023, and is stocked by SUGAR in Arezzo,
+      Italy, and THE EDIT in Seoul.</p>
+    <p class="intro ko">컬렉션 보야지즈는 인테리어 디자인 스튜디오 HJRK의 홈 컬렉션입니다. HJRK가 디자인한 대표의 서울 집과
+      작업실이 Architectural Digest와 Tatler Asia에 소개되었고, 뉴욕타임스 T 매거진 2026 홀리데이 기프트 가이드에도
+      이름을 올렸습니다. 2023년부터 한남동 쇼룸과 자체 온라인 스토어에서 판매하고 있으며, 이탈리아 아레초의 SUGAR와
       서울의 THE EDIT에 입점해 있습니다.</p>
     <div class="{cols_class}">
 {viewing}      <div>
