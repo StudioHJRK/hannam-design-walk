@@ -832,7 +832,8 @@ def spec_rows(fam, it):
     rows.append(("Lead time", esc(fam["lead_time"])))
     if price_pairs(it):
         rows.append(("Price", price_text(it, " · ") +
-                     f' <span class="ko" style="color:var(--muted)">— 공식몰 소비자가 · official shop, checked {PRICE_CHECKED}</span>'))
+                     f' <span class="ko" style="color:var(--muted)">— 공식몰 소비자가 · official shop, '
+                     f'<span style="white-space:nowrap">{PRICE_CHECKED}</span></span>'))
     else:
         rows.append(("Price", "Inquiry — quoted per commission · 가격 — 쇼룸 문의"))
     rows.append(("Made in", "Korea · 한국"))
