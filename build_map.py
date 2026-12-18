@@ -415,7 +415,7 @@ def build_html():
         "@type": ["HomeGoodsStore", "LocalBusiness"],
         "@id": "https://collection-voyageuse.com/#store",
         "name": "Collection Voyageuse",
-        "alternateName": ["컬렉션 보야지즈", "컬렉션보야지즈", "콜렉시옹 보야주스", "Collection Voyageuse Seoul"],
+        "alternateName": ["컬렉션 보야지즈", "컬렉션보야지즈", "Collection Voyageuse Seoul"],
         "description": "Lifestyle showroom in Hannam-dong, Seoul, opened in 2021 by interior design studio HJRK. Velvet room shoes, mohair cushions, carpets, and vintage furniture and lighting.",
         "url": CV_SITE,
         "image": [SHARE_IMG],

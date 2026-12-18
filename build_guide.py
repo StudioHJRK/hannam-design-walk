@@ -160,7 +160,7 @@ BODY["ko"] = """
 <h2 id="before">오기 전에</h2>
 <ul>
   <li><strong>먼저 예약하세요.</strong> 평일은 10:00–18:00, 주말은 예약제입니다. 인스타그램 <strong>@collection_voyageuse</strong> DM 또는 전화 <strong>+82 70 7755 1775</strong>. 예약해 주시면 방문 전에 재고와 사이즈를 확인해 둡니다.</li>
-  <li><strong>소량 제작입니다.</strong> 재고는 일부러 적게 잡습니다. 품절된 제품은 다시 만드는데 최대 3주가 걸릴 수 있습니다. 귀국 항공편이 그보다 빠르다면 참고하세요.</li>
+  <li><strong>소량 제작입니다.</strong> 재고는 일부러 적게 잡습니다. 리드타임은 재고 보유 시 1–2주 · 주문 제작 4–6주입니다. 귀국 항공편이 그보다 빠르다면 참고하세요.</li>
   <li><strong>택시로 오실 때는</strong> 기사에게 <strong>한남대로42길 31</strong>을 보여 주세요. 주거 지역의 좁은 골목이고 전용 주차 공간은 없습니다.</li>
   <li><strong>시간을 두고 오세요.</strong> 사진보다 손으로 만져 보는 가게입니다. 30분은 금방 지나갑니다.</li>
 </ul>
@@ -225,7 +225,7 @@ BODY["en"] = """
 <h2 id="before">Before you come</h2>
 <ul>
   <li><strong>Book first.</strong> Weekdays are open 10:00–18:00; weekends are by appointment. Message <strong>@collection_voyageuse</strong> on Instagram or call <strong>+82 70 7755 1775</strong>. Booking also lets us check stock and sizes before you arrive.</li>
-  <li><strong>Small batches.</strong> Stock is deliberately small; sold-out pieces are remade, which can take up to three weeks. Worth knowing if your flight home is sooner than that.</li>
+  <li><strong>Small batches.</strong> Stock is deliberately small. Lead time: 1–2 weeks in stock · 4–6 weeks made to order. Worth knowing if your flight home is sooner than that.</li>
   <li><strong>By taxi,</strong> show the driver <strong>한남대로42길 31</strong>. The lane is residential and narrow, and there is no dedicated parking.</li>
   <li><strong>Bring the time.</strong> This is a shop you handle rather than photograph; half an hour disappears quickly.</li>
 </ul>
@@ -290,7 +290,7 @@ BODY["ja"] = """
 <h2 id="before">来る前に</h2>
 <ul>
   <li><strong>まずご予約を。</strong> 平日は10:00〜18:00、週末は予約制です。InstagramのDM（<strong>@collection_voyageuse</strong>）または電話（<strong>+82 70 7755 1775</strong>）へ。ご予約いただければ、在庫とサイズを事前にお調べしておきます。</li>
-  <li><strong>少量生産です。</strong> 売り切れた品は再製作となり、最大3週間ほどかかります。帰国の便が近い方はご注意ください。</li>
+  <li><strong>少量生産です。</strong> 在庫は意図的に少なくしています。納期は在庫ありの場合1–2週間・受注製作の場合4–6週間です。帰国の便が近い方はご注意ください。</li>
   <li><strong>タクシーの場合</strong>は「<strong>한남대로42길 31</strong>」を見せてください。住宅街の細い路地で、専用駐車場はありません。</li>
   <li><strong>時間に余裕を。</strong> 写真より手ざわりの店です。30分はあっという間に過ぎます。</li>
 </ul>
@@ -355,7 +355,7 @@ BODY["zh"] = """
 <h2 id="before">來訪之前</h2>
 <ul>
   <li><strong>先預約。</strong> 平日 10:00–18:00 開放，週末採預約制。請透過 Instagram <strong>@collection_voyageuse</strong> 私訊，或致電 <strong>+82 70 7755 1775</strong>。預約也能讓我們在你抵達前先確認庫存與尺寸。</li>
-  <li><strong>小批量製作。</strong> 庫存刻意維持少量；售完的款式會重新製作，可能需要最多三週。若你的回程班機比這更早，請留意。</li>
+  <li><strong>小批量製作。</strong> 庫存刻意維持少量。交期為現貨 1–2 週 · 訂製 4–6 週。若你的回程班機比這更早，請留意。</li>
   <li><strong>搭計程車</strong>請給司機看「<strong>한남대로42길 31</strong>」。巷子是住宅區、相當狹窄，沒有專用停車位。</li>
   <li><strong>留點時間。</strong> 這是一家用雙手觸摸勝過拍照的店，半小時很快就過去。</li>
 </ul>
@@ -528,7 +528,7 @@ def build_ld():
         "@type": ["HomeGoodsStore", "LocalBusiness"],
         "@id": "https://collection-voyageuse.com/#store",
         "name": "Collection Voyageuse",
-        "alternateName": ["컬렉션 보야지즈", "컬렉션보야지즈", "콜렉시옹 보야주스", "Collection Voyageuse Seoul"],
+        "alternateName": ["컬렉션 보야지즈", "컬렉션보야지즈", "Collection Voyageuse Seoul"],
         "description": "Lifestyle showroom in Hannam-dong, Seoul, opened in 2021 by interior design studio HJRK. Velvet room shoes, mohair cushions, wine bags, table linen, and vintage furniture and lighting.",
         "url": CV_SITE,
         "image": [SHARE_IMG],
