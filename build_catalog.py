@@ -6,7 +6,7 @@ Collection Voyageuse — 카탈로그 페이지 생성기
 
 정본 근거
   · cv-marketing/CV_Global_Wholesale_Linesheet.md (2026-12-16, style no.·소재·치수·리드타임)
-  · 컬렉션 보야지즈 공식몰 상품 상세(국문·영문) 캡처 — 소재·치수·관리·색상명
+  · 콜렉시옹 보야주스 공식몰 상품 상세(국문·영문) 캡처 — 소재·치수·관리·색상명
   · CV 사이트 AI 에이전트 대응 점검(2026-12-16) P1 #6·#8
 
 가드레일
@@ -14,7 +14,7 @@ Collection Voyageuse — 카탈로그 페이지 생성기
     쓰지 않는다(Trade & FF&E 는 "프로젝트별 서면 합의 / Inquiry" 유지).
   · 가격은 확인한 날짜(PRICE_CHECKED)를 붙여 싣고, 라이브에서 확인되지 않은 값은 추측하지 않는다.
   · 확인되지 않은 사실(방염 등급, COM/COL 가능 여부, 재고 수량, 수상·거래처)은 쓰지 않는다.
-  · 브랜드 한글 표기: 컬렉션 보야지즈 (통일 표기).
+  · 브랜드 한글 표기: 콜렉시옹 보야주스 (통일 표기).
 디자인: index.html·guide.html 과 같은 토큰 — Karla · Jeju Myeongjo(자체 서브셋) · Cormorant Garamond.
 생성 후 build_map.py 를 다시 실행해 Jeju 서브셋에 새 페이지 글자를 포함시킨다.
 """
@@ -461,7 +461,7 @@ def trust_box(with_viewing=True):
       the studio appears in The New York Times T Magazine's 2026 holiday gift guide. The work has been sold through
       the Hannam-dong showroom and the studio's own online store since 2023, and is stocked by SUGAR in Arezzo,
       Italy, and THE EDIT in Seoul.</p>
-    <p class="intro ko">컬렉션 보야지즈는 인테리어 디자인 스튜디오 HJRK의 홈 컬렉션입니다. HJRK가 디자인한 대표의 서울 집과
+    <p class="intro ko">콜렉시옹 보야주스는 인테리어 디자인 스튜디오 HJRK의 홈 컬렉션입니다. HJRK가 디자인한 대표의 서울 집과
       작업실이 Architectural Digest와 Tatler Asia에 소개되었고, 뉴욕타임스 T 매거진 2026 홀리데이 기프트 가이드에도
       이름을 올렸습니다. 2023년부터 한남동 쇼룸과 자체 온라인 스토어에서 판매하고 있으며, 이탈리아 아레초의 SUGAR와
       서울의 THE EDIT에 입점해 있습니다.</p>
@@ -676,7 +676,7 @@ def head(title, desc, url, extra_lang_ld, extra_head="", css=None):
 <div class="wrap">
 
   <div class="top">
-    <span class="kicker">Collection Voyageuse · 컬렉션 보야지즈 · Seoul</span>
+    <span class="kicker">Collection Voyageuse · 콜렉시옹 보야주스 · Seoul</span>
     <nav class="site" aria-label="Hannam-dong hub">{nav_html(extra_lang_ld.get("__current", ""))}</nav>
   </div>
 """
@@ -687,7 +687,7 @@ def org_node():
         "@type": ["HomeGoodsStore", "LocalBusiness"],
         "@id": CV_STORE_ID,
         "name": "Collection Voyageuse",
-        "alternateName": ["컬렉션 보야지즈", "Collection Voyageuse Seoul"],
+        "alternateName": ["콜렉시옹 보야주스", "Collection Voyageuse Seoul"],
         "url": CV_SITE,
         "image": SHARE_IMG,
         "telephone": CV_PHONE,
@@ -895,7 +895,7 @@ def build_collection():
     body = f"""
   <header class="hero">
     <h1>Collection Voyageuse — the collection</h1>
-    <p class="h1ko">컬렉션 보야지즈 — 컬렉션 카탈로그 · 소재와 치수, 공식몰 소비자가</p>
+    <p class="h1ko">콜렉시옹 보야주스 — 컬렉션 카탈로그 · 소재와 치수, 공식몰 소비자가</p>
     <p class="sub">Designed in Hannam-dong, made in Korea</p>
     <p class="meta">Facts and prices checked {DATE} · Official shop prices in KRW · USD · 공식몰 소비자가</p>
 {trust_strip()}    <p class="lead">Velvet room shoes, European mohair cushions, canvas wine bags, silk tissue covers and
@@ -1050,7 +1050,7 @@ def build_trade():
       it: hotel rooms and suites, residential and hospitality interiors, concept stores and gift programmes.
       Everything below is a specification, not a marketing page — dimensions, materials, how long it takes,
       and how to see it in person.</p>
-    <p class="lead ko">컬렉션 보야지즈는 한남동 쇼룸에서 디자인하고 한국에서 제작합니다. 원단은 프랑스·이탈리아,
+    <p class="lead ko">콜렉시옹 보야주스는 한남동 쇼룸에서 디자인하고 한국에서 제작합니다. 원단은 프랑스·이탈리아,
       모헤어는 유럽에서 옵니다. 이 페이지는 호텔 객실·프로젝트 인테리어·편집숍·기프트 프로그램을 담당하는 분들을 위한
       스펙 페이지입니다.</p>
   </header>
@@ -1236,7 +1236,7 @@ def build_feed():
         "url": FEED_URL,
         "dateModified": DATE,
         "numberOfItems": len(items),
-        "brand": {"@type": "Brand", "name": "Collection Voyageuse", "alternateName": "컬렉션 보야지즈"},
+        "brand": {"@type": "Brand", "name": "Collection Voyageuse", "alternateName": "콜렉시옹 보야주스"},
         "publisher": org_node(),
         "pricingPolicy": {
             "published": True,

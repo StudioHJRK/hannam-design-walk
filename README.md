@@ -54,7 +54,7 @@ Product facts (style numbers, colourways, dimensions, materials, lead times) and
 | 03 | RECTO · 렉토 (clothing, courtyard building) | 한남대로40길 8 | Daily 11:00–20:00 |
 | 04 | SCHO · 쇼 (jewellery atelier + café The Room) | 한남대로42가길 4, 1F | Mon–Sat 14:00–19:00, closed Sun |
 | 05 | Forget Me Not Sweets · 포겟미낫 스위츠 (dessert café) | 한남대로40길 22, B1 | Daily 10:00–22:00 (LO 21:30) |
-| 06 | **Collection Voyageuse** · 컬렉션 보야지즈 (living showroom) | 한남대로42길 31 | Mon–Fri 10:00–18:00 · weekends by appointment |
+| 06 | **Collection Voyageuse** · 콜렉시옹 보야주스 (living showroom) | 한남대로42길 31 | Mon–Fri 10:00–18:00 · weekends by appointment |
 
 The "whole course" button uses Google Maps waypoints by name (`Archivist Hannam|Nothing Written|RECTO|SCHO|Forget Me Not Sweets`). Google sometimes resolves a name to the wrong branch — if the drawn route looks off, replace the waypoints with the street addresses from the table above.
 
@@ -137,4 +137,4 @@ Posting this is your call: it is public, it carries your account name, and the s
 
 **주의할 선** — 이 코스에 함께 소개된 낫띵리튼·렉토·scho·아키비스트·포겟미낫은 위치를 설명하기 위해 이름만 적은 곳입니다. 제휴·협업으로 읽히는 표현을 넣지 마세요. 페이지 하단에 네 개 언어로 그 사실을 밝혀 두었습니다.
 
-**확인된 사실과 아닌 것** — 좌표 중 컬렉션 보야지즈는 구글 지도 값(37.543524, 127.002884)으로, 비즈니스 프로필 핀으로 한 번 더 확인하는 편이 좋습니다. 도보 917m는 OpenStreetMap 보행망 기준 측정값이고, GeoJSON의 연결선은 방향을 보여 주기 위한 도식입니다(경로 안내가 아님). 영업시간은 2026년 12월 16일 확인 기준입니다.
+**확인된 사실과 아닌 것** — 좌표 중 콜렉시옹 보야주스는 구글 지도 값(37.543524, 127.002884)으로, 비즈니스 프로필 핀으로 한 번 더 확인하는 편이 좋습니다. 도보 917m는 OpenStreetMap 보행망 기준 측정값이고, GeoJSON의 연결선은 방향을 보여 주기 위한 도식입니다(경로 안내가 아님). 영업시간은 2026년 12월 16일 확인 기준입니다.

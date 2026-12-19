@@ -10,7 +10,7 @@
  "brand": {
   "@type": "Brand",
   "name": "Collection Voyageuse",
-  "alternateName": "컬렉션 보야지즈"
+  "alternateName": "콜렉시옹 보야주스"
  },
  "publisher": {
   "@type": [
@@ -20,7 +20,7 @@
   "@id": "https://collection-voyageuse.com/#store",
   "name": "Collection Voyageuse",
   "alternateName": [
-   "컬렉션 보야지즈",
+   "콜렉시옹 보야주스",
    "Collection Voyageuse Seoul"
   ],
   "url": "https://collection-voyageuse.com/",

@@ -128,7 +128,7 @@ STOPS = [
     ),
     dict(
         num="06", lat=37.543524, lon=127.002884,
-        name=dict(ko="컬렉션 보야지즈", en="Collection Voyageuse", ja="コレクション・ヴォヤージュ", zh="Collection Voyageuse"),
+        name=dict(ko="콜렉시옹 보야주스", en="Collection Voyageuse", ja="コレクション・ヴォヤージュ", zh="Collection Voyageuse"),
         cat=dict(ko="리빙 · 패브릭 · 빈티지 가구", en="Living · fabric · vintage furniture", ja="リビング・ファブリック・ヴィンテージ家具", zh="生活選物・布料・古董家具"),
         desc=dict(
             ko="42길 31. studio HJRK가 2021년에 연 라이프스타일 쇼룸입니다. 벨벳 룸슈즈와 모헤어 쿠션, 카펫, 그리고 스튜디오가 오래 모아 온 빈티지 가구와 조명이 한 공간에 있습니다.",
@@ -148,7 +148,7 @@ STOPS = [
 T = dict(
     ko=dict(
         title="한남동 디자인 산책 · Collection Voyageuse 오픈 맵",
-        meta="한강진역 2번 출구에서 42길·40길을 잇는 약 1km, 여섯 곳의 디자인 산책 코스. 아키비스트·낫띵리튼·렉토·scho·포겟미낫 스위츠·컬렉션 보야지즈.",
+        meta="한강진역 2번 출구에서 42길·40길을 잇는 약 1km, 여섯 곳의 디자인 산책 코스. 아키비스트·낫띵리튼·렉토·scho·포겟미낫 스위츠·콜렉시옹 보야주스.",
         kicker="Hannam-dong · Seoul",
         h1="한남동 디자인 산책",
         sub="42길에서 40길로, 여섯 개의 문",
@@ -170,7 +170,7 @@ T = dict(
         practical=[
             ("요일", "화–토가 가장 좋습니다. 일요일은 scho가, 월요일은 낫띵리튼이 문을 닫습니다."),
             ("시간", "11시 무렵 출발하면 아키비스트에서 커피를 마시고 scho의 2시 개점에 맞물립니다."),
-            ("예약", "컬렉션 보야지즈는 인스타그램 DM(@collection_voyageuse) 또는 070-7755-1775로 예약합니다."),
+            ("예약", "콜렉시옹 보야주스는 인스타그램 DM(@collection_voyageuse) 또는 070-7755-1775로 예약합니다."),
             ("이동", "골목 안쪽이라 전용 주차 공간이 없습니다. 택시 기사에게 \"한남대로42길 31\"이라고 말하면 됩니다."),
             ("확인", "영업시간은 2026년 12월 확인 기준입니다. 출발 전에 각 매장의 인스타그램 공지를 확인해 주세요."),
         ],
@@ -415,7 +415,7 @@ def build_html():
         "@type": ["HomeGoodsStore", "LocalBusiness"],
         "@id": "https://collection-voyageuse.com/#store",
         "name": "Collection Voyageuse",
-        "alternateName": ["컬렉션 보야지즈", "컬렉션보야지즈", "Collection Voyageuse Seoul"],
+        "alternateName": ["콜렉시옹 보야주스", "콜렉시옹보야주스", "Collection Voyageuse Seoul"],
         "description": "Lifestyle showroom in Hannam-dong, Seoul, opened in 2021 by interior design studio HJRK. Velvet room shoes, mohair cushions, carpets, and vintage furniture and lighting.",
         "url": CV_SITE,
         "image": [SHARE_IMG],
@@ -708,7 +708,7 @@ def build_html():
   <a class="cta" href="{ROUTE_URL}" target="_blank" rel="noopener"><span data-lang="ko">전체 코스를 Google Maps로 열기 ↗</span><span data-lang="en">Open the whole course in Google Maps ↗</span><span data-lang="ja">コース全体をGoogle Mapsで開く ↗</span><span data-lang="zh">用 Google Maps 開啟整條路線 ↗</span></a>
 
   <section class="finale" id="collection-voyageuse">
-    <h2><span data-lang="ko">마지막 문 · 컬렉션 보야지즈</span><span data-lang="en">The last door · Collection Voyageuse</span><span data-lang="ja">最後の扉 · コレクション・ヴォヤージュ</span><span data-lang="zh">最後一道門 · Collection Voyageuse</span></h2>
+    <h2><span data-lang="ko">마지막 문 · 콜렉시옹 보야주스</span><span data-lang="en">The last door · Collection Voyageuse</span><span data-lang="ja">最後の扉 · コレクション・ヴォヤージュ</span><span data-lang="zh">最後一道門 · Collection Voyageuse</span></h2>
     <p class="lead"><span data-lang="ko">{T['ko']['cv_lead']}</span><span data-lang="en">{T['en']['cv_lead']}</span><span data-lang="ja">{T['ja']['cv_lead']}</span><span data-lang="zh">{T['zh']['cv_lead']}</span></p>
     <dl class="cv">
       <dt><span data-lang="ko">영업시간</span><span data-lang="en">Hours</span><span data-lang="ja">営業時間</span><span data-lang="zh">營業時間</span></dt>
