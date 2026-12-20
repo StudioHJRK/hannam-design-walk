@@ -16,6 +16,7 @@ HTML_LANG = {"ko": "ko", "en": "en", "ja": "ja", "zh": "zh-Hant"}
 SHARE_IMG = "https://collection-voyageuse.com/web/upload/share-image-1-d57ac3e7544ea1e6d7c4267c233eddc2.jpg"
 CV_SITE = "https://collection-voyageuse.com/"
 CV_INSTA = "https://www.instagram.com/collection_voyageuse/"
+CV_TRIP = "https://www.tripadvisor.com/34882528"
 CV_PHONE = "+82-70-7755-1775"
 CV_PLACE_ID = "ChIJu4-D0WyjfDURHAvXMka5k3s"
 CV_REVIEW = f"https://search.google.com/local/writereview?placeid={CV_PLACE_ID}"
@@ -139,7 +140,7 @@ STOPS = [
         addr=dict(ko="한남대로42길 31 (한남동 790-4, 1층)", en="31 Hannam-daero 42-gil, Yongsan-gu, Seoul 04417", ja="漢南大路42ギル31（漢南洞790-4, 1階）", zh="漢南大路42街31號（漢南洞790-4，1樓）"),
         hours=dict(ko="월–금 10:00–18:00 · 주말 예약제", en="Mon–Fri 10:00–18:00 · weekends by appointment", ja="月–金 10:00–18:00・週末は予約制", zh="週一–週五 10:00–18:00・週末採預約制"),
         phone="+82-70-7755-1775",
-        links=[("collection-voyageuse.com", CV_SITE), ("Instagram @collection_voyageuse", CV_INSTA)],
+        links=[("collection-voyageuse.com", CV_SITE), ("Instagram @collection_voyageuse", CV_INSTA), ("Tripadvisor", CV_TRIP)],
         maps=CV_MAPS,
         place="Collection Voyageuse", addr_ld=("31 Hannam-daero 42-gil", "Yongsan-gu", "Seoul", "04417"),
     ),
@@ -449,7 +450,7 @@ def build_html():
                 "description": "By appointment only (Instagram DM @collection_voyageuse or +82-70-7755-1775)",
             }
         ],
-        "sameAs": [CV_INSTA, "https://studiohjrk.com/"] + [u for _, u in PRESS],
+        "sameAs": [CV_INSTA, CV_TRIP, "https://studiohjrk.com/"] + [u for _, u in PRESS],
         "parentOrganization": {"@type": "Organization", "name": "Studio HJRK", "url": "https://studiohjrk.com/"},
         "areaServed": {"@type": "City", "name": "Seoul"},
         "knowsAbout": ["room shoes", "mohair cushion", "carpet", "vintage furniture", "vintage lighting", "made-to-order furniture"],
@@ -727,6 +728,7 @@ def build_html():
     <div class="cvlinks">
       <a href="{CV_MAPS}" target="_blank" rel="noopener"><span data-lang="ko">지도에서 보기</span><span data-lang="en">Open in maps</span><span data-lang="ja">地図で見る</span><span data-lang="zh">在地圖中查看</span> ↗</a>
       <a href="{CV_INSTA}" target="_blank" rel="noopener"><span data-lang="ko">인스타그램</span><span data-lang="en">Instagram</span><span data-lang="ja">Instagram</span><span data-lang="zh">Instagram</span> ↗</a>
+      <a href="{CV_TRIP}" target="_blank" rel="noopener"><span data-lang="ko">트립어드바이저</span><span data-lang="en">Tripadvisor</span><span data-lang="ja">Tripadvisor</span><span data-lang="zh">Tripadvisor</span> ↗</a>
       <a href="{CV_REVIEW}" target="_blank" rel="noopener"><span data-lang="ko">구글 리뷰 남기기</span><span data-lang="en">Leave a Google review</span><span data-lang="ja">Googleレビューを書く</span><span data-lang="zh">留下 Google 評論</span> ↗</a>
     </div>
   </section>

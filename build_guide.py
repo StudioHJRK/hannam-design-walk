@@ -18,6 +18,7 @@ SHARE_IMG = "https://collection-voyageuse.com/web/upload/share-image-1-d57ac3e75
 CV_SITE = "https://collection-voyageuse.com/"
 CV_EN = "https://en.collection-voyageuse.com/"
 CV_INSTA = "https://www.instagram.com/collection_voyageuse/"
+CV_TRIP = "https://www.tripadvisor.com/34882528"
 CV_PHONE = "+82-70-7755-1775"
 CV_PLACE_ID = "ChIJu4-D0WyjfDURHAvXMka5k3s"
 CV_REVIEW = f"https://search.google.com/local/writereview?placeid={CV_PLACE_ID}"
@@ -562,7 +563,7 @@ def build_ld():
                 "description": "By appointment only (Instagram DM @collection_voyageuse or +82-70-7755-1775)",
             }
         ],
-        "sameAs": [CV_INSTA, CV_EN, "https://studiohjrk.com/"] + [u for _, u in PRESS],
+        "sameAs": [CV_INSTA, CV_TRIP, CV_EN, "https://studiohjrk.com/"] + [u for _, u in PRESS],
         "parentOrganization": {"@type": "Organization", "name": "Studio HJRK", "url": "https://studiohjrk.com/"},
         "knowsAbout": ["room shoes", "mohair cushion", "wine bag", "table linen", "vintage furniture", "vintage lighting"],
     }
@@ -706,6 +707,7 @@ def build_html():
         <a href="{CV_SITE}" target="_blank" rel="noopener">{META[l]["website"]} ↗</a>
         <a href="{CV_EN}" target="_blank" rel="noopener">{META[l]["en_shop"]} ↗</a>
         <a href="{CV_INSTA}" target="_blank" rel="noopener">{META[l]["insta"]} ↗</a>
+        <a href="{CV_TRIP}" target="_blank" rel="noopener">Tripadvisor ↗</a>
         <a href="{CV_REVIEW}" target="_blank" rel="noopener">{META[l]["review"]} ↗</a>
       </div>
     </div>''')

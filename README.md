@@ -137,6 +137,6 @@ Posting this is your call: it is public, it carries your account name, and the s
 
 **주의할 선** — 이 코스에 함께 소개된 낫띵리튼·렉토·scho·아키비스트·포겟미낫은 위치를 설명하기 위해 이름만 적은 곳입니다. 제휴·협업으로 읽히는 표현을 넣지 마세요. 페이지 하단에 네 개 언어로 그 사실을 밝혀 두었습니다.
 
-**공식 채널 (한국어)** — 이 산책 코스는 네이버 블로그 첫 글로도 발행했습니다: https://blog.naver.com/collection_voyageuse/224522578827 · 브랜드 공식몰 https://collection-voyageuse.com/ · 영문몰 https://en.collection-voyageuse.com/ · 인스타그램 https://www.instagram.com/collection_voyageuse/ · 스튜디오 https://studiohjrk.com/ . `llms.txt`의 Official sites 목록에도 같은 주소를 넣어 두었으니, 새 채널이 생기면 두 곳을 함께 고치세요.
+**공식 채널 (한국어)** — 이 산책 코스는 네이버 블로그 첫 글로도 발행했습니다: https://blog.naver.com/collection_voyageuse/224522578827 · 브랜드 공식몰 https://collection-voyageuse.com/ · 영문몰 https://en.collection-voyageuse.com/ · 인스타그램 https://www.instagram.com/collection_voyageuse/ · 트립어드바이저 https://www.tripadvisor.com/34882528 (2026년 12월 20일 승인) · 스튜디오 https://studiohjrk.com/ . `llms.txt`의 Official sites 목록에도 같은 주소를 넣어 두었으니, 새 채널이 생기면 두 곳을 함께 고치세요.
 
 **확인된 사실과 아닌 것** — 좌표 중 콜렉시옹 보야주스는 구글 지도 값(37.543524, 127.002884)으로, 비즈니스 프로필 핀으로 한 번 더 확인하는 편이 좋습니다. 도보 917m는 OpenStreetMap 보행망 기준 측정값이고, GeoJSON의 연결선은 방향을 보여 주기 위한 도식입니다(경로 안내가 아님). 영업시간은 2026년 12월 16일 확인 기준입니다.

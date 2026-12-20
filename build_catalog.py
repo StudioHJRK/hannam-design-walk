@@ -31,6 +31,7 @@ MAP_URL = SITE_URL
 CV_SITE = "https://collection-voyageuse.com/"
 CV_EN = "https://en.collection-voyageuse.com/"
 CV_INSTA = "https://www.instagram.com/collection_voyageuse/"
+CV_TRIP = "https://www.tripadvisor.com/34882528"
 CV_PHONE = "+82-70-7755-1775"
 CV_TEL = "+82 70 7755 1775"
 CV_EMAIL = "contact@studiohjrk.com"
@@ -700,7 +701,7 @@ def org_node():
                                        "opens": "10:00", "closes": "18:00"}],
         "specialOpeningHoursSpecification": {"@type": "OpeningHoursSpecification",
                                              "description": "Saturday and Sunday by appointment (Instagram DM @collection_voyageuse or +82 70 7755 1775)"},
-        "sameAs": [CV_INSTA, CV_EN, "https://studiohjrk.com/",
+        "sameAs": [CV_INSTA, CV_TRIP, CV_EN, "https://studiohjrk.com/",
                    "https://www.architecturaldigest.com/story/hye-jin-ris-kim-seoul-home-and-studio",
                    "https://www.tatlerasia.com/homes/home-tours/home-tour-hye-jin-ris-kim-seoul-home-studio-hjrk",
                    "https://www.nytimes.com/2026/11/11/t-magazine/holiday-gift-guide-advice.html"],
@@ -1156,7 +1157,8 @@ def build_trade():
       <a href="mailto:{CV_EMAIL}?subject=Collection%20Voyageuse%20%E2%80%94%20trade%20enquiry">{CV_EMAIL}</a><br>
       Online: <a href="{CV_SITE}" target="_blank" rel="noopener">collection-voyageuse.com</a> ·
       <a href="{CV_EN}" target="_blank" rel="noopener">en.collection-voyageuse.com</a> ·
-      <a href="{CV_INSTA}" target="_blank" rel="noopener">@collection_voyageuse</a></p>
+      <a href="{CV_INSTA}" target="_blank" rel="noopener">@collection_voyageuse</a> ·
+      <a href="{CV_TRIP}" target="_blank" rel="noopener">Tripadvisor</a></p>
     <p>Wholesale prices, trade tiers, minimum quantities and contract terms are not published here; they are
       agreed per project in writing. The retail price of every piece — Korean won and US dollars — is listed on the
       <a href="collection.html">collection catalogue</a>, and the official online shop is where a person orders.</p>
