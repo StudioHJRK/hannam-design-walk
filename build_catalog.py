@@ -644,7 +644,9 @@ def nav_html(current):
 
 
 def head(title, desc, url, extra_lang_ld, extra_head="", css=None):
-    ld = json.dumps(extra_lang_ld, ensure_ascii=False, separators=(",", ":"))
+    # __current 같은 생성기 내부 키는 JSON-LD 로 내보내지 않는다.
+    ld_data = {k: v for k, v in extra_lang_ld.items() if not k.startswith("__")}
+    ld = json.dumps(ld_data, ensure_ascii=False, separators=(",", ":"))
     return f"""<!doctype html>
 <html lang="en">
 <head>
@@ -777,10 +779,41 @@ def product_node(fam, it):
     return node
 
 
+def commission_node(fam, it):
+    """주문 제작·견적 품목(카펫) — 공개 소비자가가 없어 Google Product 스니펫 필수 요건
+    (`offers`·`review`·`aggregateRating` 중 하나)을 사실대로 채울 수 없으므로, Product 가 아닌
+    Service(주문 제작 커미션)로 표기한다. (GSC Product snippets invalid 해소, 2026-12-21)"""
+    props = [
+        {"@type": "PropertyValue", "name": "Dimensions", "value": it["dimensions"]},
+        {"@type": "PropertyValue", "name": "Lead time", "value": fam["lead_time"]},
+        {"@type": "PropertyValue", "name": "Made in", "value": "Korea"},
+        {"@type": "PropertyValue", "name": "Price",
+         "value": "Inquiry — quoted per commission; contact the showroom"},
+    ]
+    if fam.get("care"):
+        props.append({"@type": "PropertyValue", "name": "Care", "value": fam["care"]})
+    return {
+        "@type": "Service",
+        "@id": COLL_URL + "#" + it["id"],
+        "name": it["name_en"],
+        "alternateName": it["name_ko"],
+        "serviceType": "Made-to-order carpet commission",
+        "category": fam["name_en"],
+        "description": fam["intro_en"],
+        "provider": {"@id": CV_STORE_ID},
+        "areaServed": ["KR", "JP", "US", "HK"],
+        "image": it["image"],
+        "url": it["url_ko"],
+        "additionalProperty": props,
+    }
+
+
 def collection_ld():
     items = []
     for i, (fam, it) in enumerate(all_items(), start=1):
-        items.append({"@type": "ListItem", "position": i, "item": product_node(fam, it)})
+        # 가격이 공개된 품목만 Product(제품 스니펫 자격 충족), 견적 품목은 Service 로.
+        node = product_node(fam, it) if offers_for(it) else commission_node(fam, it)
+        items.append({"@type": "ListItem", "position": i, "item": node})
     return {
         "@context": "https://schema.org",
         "@graph": [
