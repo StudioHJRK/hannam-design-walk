@@ -707,7 +707,7 @@ def org_node():
                    "https://www.architecturaldigest.com/story/hye-jin-ris-kim-seoul-home-and-studio",
                    "https://www.tatlerasia.com/homes/home-tours/home-tour-hye-jin-ris-kim-seoul-home-studio-hjrk",
                    "https://www.nytimes.com/2026/11/11/t-magazine/holiday-gift-guide-advice.html"],
-        "parentOrganization": {"@type": "Organization", "name": "Studio HJRK", "url": "https://studiohjrk.com/"},
+        "parentOrganization": {"@type": "Organization", "name": "Studio HJRK", "url": "https://studiohjrk.com/", "sameAs": ["https://www.wikidata.org/wiki/Q142885642", "https://www.instagram.com/studiohjrk/"]},
     }
 
 

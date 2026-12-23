@@ -564,7 +564,7 @@ def build_ld():
             }
         ],
         "sameAs": [CV_INSTA, CV_TRIP, CV_EN, "https://studiohjrk.com/"] + [u for _, u in PRESS],
-        "parentOrganization": {"@type": "Organization", "name": "Studio HJRK", "url": "https://studiohjrk.com/"},
+        "parentOrganization": {"@type": "Organization", "name": "Studio HJRK", "url": "https://studiohjrk.com/", "sameAs": ["https://www.wikidata.org/wiki/Q142885642", "https://www.instagram.com/studiohjrk/"]},
         "knowsAbout": ["room shoes", "mohair cushion", "wine bag", "table linen", "vintage furniture", "vintage lighting"],
     }
     places = [
