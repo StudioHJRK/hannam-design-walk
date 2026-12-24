@@ -709,7 +709,7 @@ def org_node():
                                        "opens": "10:00", "closes": "18:00"}],
         "specialOpeningHoursSpecification": {"@type": "OpeningHoursSpecification",
                                              "description": "Saturday and Sunday by appointment (Instagram DM @collection_voyageuse or +82 70 7755 1775)"},
-        "sameAs": [CV_INSTA, CV_TRIP, CV_EN, "https://studiohjrk.com/",
+        "sameAs": ["https://www.wikidata.org/wiki/Q142956137", CV_INSTA, CV_TRIP, CV_EN, "https://studiohjrk.com/",
                    "https://www.architecturaldigest.com/story/hye-jin-ris-kim-seoul-home-and-studio",
                    "https://www.tatlerasia.com/homes/home-tours/home-tour-hye-jin-ris-kim-seoul-home-studio-hjrk",
                    "https://www.nytimes.com/2026/11/11/t-magazine/holiday-gift-guide-advice.html"],

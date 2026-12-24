@@ -564,7 +564,7 @@ def build_ld():
                 "description": "By appointment only (Instagram DM @collection_voyageuse or +82-70-7755-1775)",
             }
         ],
-        "sameAs": [CV_INSTA, CV_TRIP, CV_EN, "https://studiohjrk.com/"] + [u for _, u in PRESS],
+        "sameAs": ["https://www.wikidata.org/wiki/Q142956137", CV_INSTA, CV_TRIP, CV_EN, "https://studiohjrk.com/"] + [u for _, u in PRESS],
         "parentOrganization": {"@type": "Organization", "@id": "https://studiohjrk.com/#organization", "name": "Studio HJRK", "url": "https://studiohjrk.com/", "sameAs": ["https://www.wikidata.org/wiki/Q142885642", "https://www.instagram.com/studiohjrk/"]},
         "knowsAbout": ["room shoes", "mohair cushion", "wine bag", "table linen", "vintage furniture", "vintage lighting"],
     }

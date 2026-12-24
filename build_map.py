@@ -450,7 +450,7 @@ def build_html():
                 "description": "By appointment only (Instagram DM @collection_voyageuse or +82-70-7755-1775)",
             }
         ],
-        "sameAs": [CV_INSTA, CV_TRIP, "https://studiohjrk.com/"] + [u for _, u in PRESS],
+        "sameAs": ["https://www.wikidata.org/wiki/Q142956137", CV_INSTA, CV_TRIP, "https://studiohjrk.com/"] + [u for _, u in PRESS],
         "parentOrganization": {"@type": "Organization", "@id": "https://studiohjrk.com/#organization", "name": "Studio HJRK", "url": "https://studiohjrk.com/", "sameAs": ["https://www.wikidata.org/wiki/Q142885642", "https://www.instagram.com/studiohjrk/"]},
         "areaServed": {"@type": "City", "name": "Seoul"},
         "knowsAbout": ["room shoes", "mohair cushion", "carpet", "vintage furniture", "vintage lighting", "made-to-order furniture"],
