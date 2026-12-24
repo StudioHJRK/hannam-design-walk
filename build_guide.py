@@ -26,6 +26,7 @@ CV_MAPS = f"https://www.google.com/maps/search/?api=1&query=Collection+Voyageuse
 SITE_URL = "https://studiohjrk.github.io/hannam-design-walk/"
 GUIDE_URL = SITE_URL + "guide.html"
 DATE = "2026-12-16"
+MODIFIED = "2026-12-24"
 
 PRESS = [
     ("Architectural Digest", "https://www.architecturaldigest.com/story/hye-jin-ris-kim-seoul-home-and-studio"),
@@ -564,7 +565,7 @@ def build_ld():
             }
         ],
         "sameAs": [CV_INSTA, CV_TRIP, CV_EN, "https://studiohjrk.com/"] + [u for _, u in PRESS],
-        "parentOrganization": {"@type": "Organization", "name": "Studio HJRK", "url": "https://studiohjrk.com/", "sameAs": ["https://www.wikidata.org/wiki/Q142885642", "https://www.instagram.com/studiohjrk/"]},
+        "parentOrganization": {"@type": "Organization", "@id": "https://studiohjrk.com/#organization", "name": "Studio HJRK", "url": "https://studiohjrk.com/", "sameAs": ["https://www.wikidata.org/wiki/Q142885642", "https://www.instagram.com/studiohjrk/"]},
         "knowsAbout": ["room shoes", "mohair cushion", "wine bag", "table linen", "vintage furniture", "vintage lighting"],
     }
     places = [
@@ -585,7 +586,7 @@ def build_ld():
         "description": META["en"]["meta"],
         "inLanguage": ["ko", "en", "ja", "zh-Hant"],
         "datePublished": DATE,
-        "dateModified": DATE,
+        "dateModified": MODIFIED,
         "isAccessibleForFree": True,
         "author": {"@type": "Organization", "name": "Collection Voyageuse", "url": CV_SITE},
         "publisher": {

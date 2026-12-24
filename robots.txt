@@ -6,3 +6,5 @@ User-agent: *
 Allow: /
 
 Sitemap: https://studiohjrk.github.io/hannam-design-walk/sitemap.xml
+
+# LLM / AI-agent summary: https://studiohjrk.github.io/hannam-design-walk/llms.txt

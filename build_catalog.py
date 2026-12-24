@@ -40,6 +40,7 @@ CV_ADDR_KO = "서울특별시 용산구 한남대로42길 31 (04417)"
 CV_STORE_ID = "https://collection-voyageuse.com/#store"
 SHARE_IMG = "https://collection-voyageuse.com/web/upload/share-image-1-d57ac3e7544ea1e6d7c4267c233eddc2.jpg"
 DATE = "2026-12-17"
+MODIFIED = "2026-12-24"
 DATE_KO = "2026년 12월 17일"
 
 # 리드타임은 전 품목·안내문에서 같은 표기를 쓴다 (사용자 승인, 2026-12-17)
@@ -661,9 +662,14 @@ def head(title, desc, url, extra_lang_ld, extra_head="", css=None):
 <meta property="og:title" content="{esc(title)}">
 <meta property="og:description" content="{esc(desc)}">
 <meta property="og:image" content="{SHARE_IMG}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="628">
 <meta property="og:locale" content="en_GB">
 <meta property="og:locale:alternate" content="ko_KR">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{esc(title)}">
+<meta name="twitter:description" content="{esc(desc)}">
+<meta name="twitter:image" content="{SHARE_IMG}">
 <link rel="canonical" href="{url}">
 <meta property="og:url" content="{url}">
 <link rel="alternate" type="application/json" href="products.json" title="Collection Voyageuse product feed (JSON)">
@@ -707,7 +713,7 @@ def org_node():
                    "https://www.architecturaldigest.com/story/hye-jin-ris-kim-seoul-home-and-studio",
                    "https://www.tatlerasia.com/homes/home-tours/home-tour-hye-jin-ris-kim-seoul-home-studio-hjrk",
                    "https://www.nytimes.com/2026/11/11/t-magazine/holiday-gift-guide-advice.html"],
-        "parentOrganization": {"@type": "Organization", "name": "Studio HJRK", "url": "https://studiohjrk.com/", "sameAs": ["https://www.wikidata.org/wiki/Q142885642", "https://www.instagram.com/studiohjrk/"]},
+        "parentOrganization": {"@type": "Organization", "@id": "https://studiohjrk.com/#organization", "name": "Studio HJRK", "url": "https://studiohjrk.com/", "sameAs": ["https://www.wikidata.org/wiki/Q142885642", "https://www.instagram.com/studiohjrk/"]},
     }
 
 
@@ -829,7 +835,7 @@ def collection_ld():
                              "name": "Hannam-dong Design Walk"},
                 "about": {"@id": CV_STORE_ID},
                 "relatedLink": [MAP_URL, GUIDE_URL, TRADE_URL, FEED_URL],
-                "dateModified": DATE,
+                "dateModified": MODIFIED,
                 "primaryImageOfPage": SHARE_IMG,
             },
             {
@@ -1045,7 +1051,7 @@ def build_trade():
                 "isPartOf": {"@type": "WebSite", "@id": SITE_URL + "#website", "url": SITE_URL},
                 "about": {"@id": CV_STORE_ID},
                 "relatedLink": [COLL_URL, FEED_URL, GUIDE_URL, MAP_URL],
-                "dateModified": DATE,
+                "dateModified": MODIFIED,
             },
             {
                 "@type": "BreadcrumbList",
@@ -1269,7 +1275,7 @@ def build_feed():
                         "price in KRW and USD, and the official product page. Trade and wholesale terms are "
                         "not included."),
         "url": FEED_URL,
-        "dateModified": DATE,
+        "dateModified": MODIFIED,
         "numberOfItems": len(items),
         "brand": {"@type": "Brand", "name": "Collection Voyageuse", "alternateName": "콜렉시옹 보야주스"},
         "publisher": org_node(),

@@ -451,7 +451,7 @@ def build_html():
             }
         ],
         "sameAs": [CV_INSTA, CV_TRIP, "https://studiohjrk.com/"] + [u for _, u in PRESS],
-        "parentOrganization": {"@type": "Organization", "name": "Studio HJRK", "url": "https://studiohjrk.com/", "sameAs": ["https://www.wikidata.org/wiki/Q142885642", "https://www.instagram.com/studiohjrk/"]},
+        "parentOrganization": {"@type": "Organization", "@id": "https://studiohjrk.com/#organization", "name": "Studio HJRK", "url": "https://studiohjrk.com/", "sameAs": ["https://www.wikidata.org/wiki/Q142885642", "https://www.instagram.com/studiohjrk/"]},
         "areaServed": {"@type": "City", "name": "Seoul"},
         "knowsAbout": ["room shoes", "mohair cushion", "carpet", "vintage furniture", "vintage lighting", "made-to-order furniture"],
     }
@@ -467,7 +467,7 @@ def build_html():
         "description": T["en"]["meta"],
         "inLanguage": ["ko", "en", "ja", "zh-Hant"],
         "datePublished": "2026-12-16",
-        "dateModified": "2026-12-16",
+        "dateModified": "2026-12-24",
         "isAccessibleForFree": True,
         "author": {"@type": "Organization", "name": "Collection Voyageuse", "url": CV_SITE},
         "publisher": {"@type": "Organization", "name": "Collection Voyageuse", "url": CV_SITE, "logo": {"@type": "ImageObject", "url": SHARE_IMG}},

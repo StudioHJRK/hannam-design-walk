@@ -5,7 +5,7 @@
  "name": "Collection Voyageuse — product catalogue feed",
  "description": "Machine-readable feed of every Collection Voyageuse piece for AI shopping agents and external parsers: names in English and Korean, category, style number, colourways, dimensions, materials, care, lead time, country of origin, the official shop retail price in KRW and USD, and the official product page. Trade and wholesale terms are not included.",
  "url": "https://studiohjrk.github.io/hannam-design-walk/products.json",
- "dateModified": "2026-12-17",
+ "dateModified": "2026-12-24",
  "numberOfItems": 19,
  "brand": {
   "@type": "Brand",
@@ -68,6 +68,7 @@
   ],
   "parentOrganization": {
    "@type": "Organization",
+   "@id": "https://studiohjrk.com/#organization",
    "name": "Studio HJRK",
    "url": "https://studiohjrk.com/",
    "sameAs": [
