@@ -23,6 +23,12 @@ A one-kilometre, six-stop design walk in Hannam-dong, Seoul — built as a singl
 | `sitemap.xml` | Lists `/`, `/guide.html`, `/collection.html` and `/trade.html` for search engines. |
 | `robots.txt` | Allows all crawlers and points to `sitemap.xml`. |
 | `llms.txt` | Machine-readable summary for AI search engines: showroom facts, the collection with dimensions, lead times and official shop retail prices, page links, the agent access policy (what agents may and may not do), press links. |
+| `studio-hjrk.html` | Studio HJRK official search & entity hub page (Q142885642): English/Korean copy with Japanese and Traditional Chinese lines, `Organization` + `Person` + 16 `subjectOf` items JSON-LD, verified press cards, A2A links. No external scripts or stylesheets. |
+| `llms-full.txt` | Single-file plain-text brief for AI agents: both entities, showroom, design walk, price-free catalogue summary, 19 verified press records and every A2A endpoint. |
+| `.well-known/agent.json`, `.well-known/agent-card.json` | Read-only dual-entity A2A discovery card (Collection Voyageuse × Studio HJRK). |
+| `api/v1/*.json` | Read-only JSON: `entity.json`, `showroom.json`, `catalog.json` (no prices), `press.json`, `walk.json`, `studiohjrk.json`, `studiohjrk-agent.json`. |
+| `openapi.json` | OpenAPI 3.1.0 specification for the read-only GET endpoints. |
+| `.nojekyll` | Disables Jekyll processing so `.well-known/` and other files are served verbatim on GitHub Pages. |
 
 Preview locally:
 
@@ -140,3 +146,29 @@ Posting this is your call: it is public, it carries your account name, and the s
 **공식 채널 (한국어)** — 이 산책 코스는 네이버 블로그 첫 글로도 발행했습니다: https://blog.naver.com/collection_voyageuse/224522578827 · 브랜드 공식몰 https://collection-voyageuse.com/ · 영문몰 https://en.collection-voyageuse.com/ · 인스타그램 https://www.instagram.com/collection_voyageuse/ · 트립어드바이저 https://www.tripadvisor.com/34882528 (2026년 12월 20일 승인) · 스튜디오 https://studiohjrk.com/ . `llms.txt`의 Official sites 목록에도 같은 주소를 넣어 두었으니, 새 채널이 생기면 두 곳을 함께 고치세요.
 
 **확인된 사실과 아닌 것** — 좌표 중 콜렉시옹 보야주스는 구글 지도 값(37.543524, 127.002884)으로, 비즈니스 프로필 핀으로 한 번 더 확인하는 편이 좋습니다. 도보 917m는 OpenStreetMap 보행망 기준 측정값이고, GeoJSON의 연결선은 방향을 보여 주기 위한 도식입니다(경로 안내가 아님). 영업시간은 2026년 12월 16일 확인 기준입니다.
+
+
+---
+
+## 8. Agent / A2A layer and Studio HJRK hub (added 2026-12-24)
+
+Read-only, no authentication, non-transactional. No prices, discounts, wholesale rates, MOQ or contract terms are published in these files.
+
+| Path | What it is |
+|---|---|
+| `studio-hjrk.html` | Studio HJRK official search & entity hub page (Q142885642) — English/Korean main copy, Japanese and Traditional Chinese lines, full `Organization` + `Person` + `subjectOf` JSON-LD (16 verified press items only), verified press cards, A2A links. No external scripts or stylesheets. |
+| `.well-known/agent.json`, `.well-known/agent-card.json` | Dual-entity A2A discovery card (Collection Voyageuse × Studio HJRK). Skills: `get_studio_hjrk_profile`, `get_showroom_info`, `list_verified_press`, `browse_design_objects`, `get_hannam_design_walk`. |
+| `api/v1/studiohjrk-agent.json` | Standalone Studio HJRK agent card, portable to `studiohjrk.com/.well-known/agent.json`. |
+| `api/v1/studiohjrk.json` | Studio HJRK profile: founded 2015, founder & creative director Hye-Jin Ris Kim (@hhjjrrkk, verified), practice areas, public Hannam-dong address, sameAs, 16 verified press links, Collection Voyageuse link. |
+| `api/v1/entity.json` | Bidirectional entity graph: Q142885642 ↔ Q142956137 (P355 / P749), identifiers (Tripadvisor 34882528, OSM node/14500950546), social accounts, hub links. |
+| `api/v1/showroom.json` | Showroom visiting information: address EN/KO, coordinates, hours, contact, maps, directions. |
+| `api/v1/catalog.json` | Price-free machine catalogue generated from `products.json` (19 pieces, 9 families): `inquiry_required: true`, no price or offer fields. |
+| `api/v1/press.json` | Verified press ledger: 16 Studio HJRK + 3 Collection Voyageuse URLs, all HTTP 200 on 2026-12-24, with `wikidata_p973` true/false. |
+| `api/v1/walk.json` | Hannam-dong Design Walk as JSON (from `hannam-design-walk.geojson`). |
+| `openapi.json` | OpenAPI 3.1.0 specification for all GET endpoints. |
+| `llms-full.txt` | Single-file plain-text brief for AI agents. |
+| `.nojekyll` | Disables Jekyll processing so `.well-known/` and every other file are served verbatim on GitHub Pages. |
+
+The JSON layer was generated once from `products.json`, `hannam-design-walk.geojson` and the 2026-12-24 verified press ledger (`cv-marketing/seo-geo-actions-20261224/04_studiohjrk_press_source_ledger_20261224.md`), then committed as static output. When you change showroom facts, update `api/v1/showroom.json`, `api/v1/entity.json`, `llms.txt`, `llms-full.txt`, `studio-hjrk.html` and `sitemap.xml` together.
+
+Boundaries: only the public showroom/studio address (`31, Hannam-daero 42-gil, Yongsan-gu, Seoul 04417`) and public contact (`contact@studiohjrk.com`, `+82 70 7555 1775`) appear. The private home address, business registration details, prices and trade terms are not included. The NYT (403) and Frieze (403) pages are excluded from the verified press ledger and from `subjectOf`; existing `sameAs` entries on the CV pages were not changed.

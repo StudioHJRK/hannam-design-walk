@@ -8,3 +8,5 @@ Allow: /
 Sitemap: https://studiohjrk.github.io/hannam-design-walk/sitemap.xml
 
 # LLM / AI-agent summary: https://studiohjrk.github.io/hannam-design-walk/llms.txt
+
+# A2A / agent endpoints (read-only JSON): https://studiohjrk.github.io/hannam-design-walk/.well-known/agent.json · OpenAPI: https://studiohjrk.github.io/hannam-design-walk/openapi.json · full brief: https://studiohjrk.github.io/hannam-design-walk/llms-full.txt

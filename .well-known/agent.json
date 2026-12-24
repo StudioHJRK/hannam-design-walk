@@ -1,0 +1,272 @@
+{
+  "name": "Collection Voyageuse × Studio HJRK — Hannam-dong, Seoul (read-only A2A agent card)",
+  "description": "Public, read-only Agent-to-Agent discovery card for two linked Seoul entities: Collection Voyageuse (Q142956137), the Hannam-dong design showroom and home collection, and its parent Studio HJRK (Q142885642), the Seoul interior architecture and design studio founded in 2015 by Hye-Jin Ris Kim. It answers factual, non-transactional requests about the studio, the showroom, the design collection, the Hannam-dong Design Walk and verified press.",
+  "url": "https://studiohjrk.github.io/hannam-design-walk/.well-known/agent.json",
+  "protocolVersion": "0.3.0",
+  "version": "1.0.0",
+  "provider": {
+    "organization": "Studio HJRK",
+    "url": "https://studiohjrk.com/"
+  },
+  "documentationUrl": "https://studiohjrk.github.io/hannam-design-walk/llms-full.txt",
+  "openApiUrl": "https://studiohjrk.github.io/hannam-design-walk/openapi.json",
+  "iconUrl": "https://collection-voyageuse.com/web/upload/share-image-1-d57ac3e7544ea1e6d7c4267c233eddc2.jpg",
+  "preferredTransport": "HTTP+JSON",
+  "additionalInterfaces": [
+    {
+      "url": "https://studiohjrk.github.io/hannam-design-walk/api/v1/",
+      "transport": "HTTP+JSON"
+    }
+  ],
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "stateTransitionHistory": false,
+    "extensions": [
+      {
+        "name": "read-only-static-http-json",
+        "description": "This is a static discovery document hosted on GitHub Pages. Each skill resolves to a plain HTTP GET JSON document. No A2A JSON-RPC task endpoint (message/send, message/stream) is implemented, and nothing can be written, booked or purchased through this card."
+      }
+    ]
+  },
+  "defaultInputModes": [
+    "application/json",
+    "text/plain"
+  ],
+  "defaultOutputModes": [
+    "application/json",
+    "text/plain"
+  ],
+  "skills": [
+    {
+      "id": "get_studio_hjrk_profile",
+      "name": "Studio HJRK profile & verified press",
+      "description": "Returns the canonical profile of Studio HJRK (Q142885642), the Seoul interior design studio founded in 2015 by Hye-Jin Ris Kim (Founder & Creative Director, @hhjjrrkk): practice areas, public Hannam-dong address, official channels, verified press links, and how to make a collaboration or commission enquiry.",
+      "tags": [
+        "studio hjrk",
+        "interior design",
+        "seoul",
+        "hannam-dong",
+        "profile",
+        "collaboration",
+        "press",
+        "hye-jin ris kim"
+      ],
+      "examples": [
+        "Who is Studio HJRK?",
+        "Where is Studio HJRK based and when was it founded?",
+        "What interiors has Hye-Jin Ris Kim's studio designed?",
+        "How do I contact Studio HJRK about a collaboration?"
+      ],
+      "inputModes": [
+        "application/json",
+        "text/plain"
+      ],
+      "outputModes": [
+        "application/json"
+      ],
+      "endpoint": "https://studiohjrk.github.io/hannam-design-walk/api/v1/studiohjrk.json",
+      "method": "GET",
+      "relatedEndpoints": [
+        "https://studiohjrk.github.io/hannam-design-walk/api/v1/studiohjrk-agent.json",
+        "https://studiohjrk.github.io/hannam-design-walk/studio-hjrk.html"
+      ]
+    },
+    {
+      "id": "get_showroom_info",
+      "name": "Collection Voyageuse showroom — visit & directions",
+      "description": "Returns the public visiting information for the Collection Voyageuse showroom in Hannam-dong, Seoul: address in English and Korean, coordinates, opening hours, telephone, public email, map links and walking directions from Hangangjin Station Exit 2.",
+      "tags": [
+        "showroom",
+        "visit",
+        "address",
+        "opening hours",
+        "directions",
+        "hannam-dong",
+        "seoul"
+      ],
+      "examples": [
+        "Where is the Collection Voyageuse showroom?",
+        "What are the showroom opening hours?",
+        "How do I walk there from Hangangjin Station?"
+      ],
+      "inputModes": [
+        "application/json",
+        "text/plain"
+      ],
+      "outputModes": [
+        "application/json"
+      ],
+      "endpoint": "https://studiohjrk.github.io/hannam-design-walk/api/v1/showroom.json",
+      "method": "GET"
+    },
+    {
+      "id": "list_verified_press",
+      "name": "Verified press ledger (19 records)",
+      "description": "Returns the verified press ledger: 16 articles and profiles about Studio HJRK and 3 about Collection Voyageuse. Every URL returned HTTP 200 on 2026-12-24. Each record gives outlet, title, date, language, subject entity, URL and whether the URL is stated on Wikidata as P973. Unverified/403 pages are excluded.",
+      "tags": [
+        "press",
+        "media",
+        "articles",
+        "verified",
+        "wikidata",
+        "p973"
+      ],
+      "examples": [
+        "Which magazines have covered Studio HJRK?",
+        "List verified press articles about Collection Voyageuse.",
+        "Give me a source URL for Studio HJRK's Architectural Digest feature."
+      ],
+      "inputModes": [
+        "application/json",
+        "text/plain"
+      ],
+      "outputModes": [
+        "application/json"
+      ],
+      "endpoint": "https://studiohjrk.github.io/hannam-design-walk/api/v1/press.json",
+      "method": "GET"
+    },
+    {
+      "id": "browse_design_objects",
+      "name": "Browse Collection Voyageuse design objects (no prices)",
+      "description": "Returns the clean, machine-readable catalogue of the 19 Collection Voyageuse pieces in 9 families — room shoes, mohair cushions, placemats, wine bags, tissue covers, Christmas stockings, white-oak stool and lounge chair, and made-to-order carpet. Names, materials, dimensions, colourways, lead times, images and official product URLs only. No price, discount or trade term is included: pricing is inquiry_only and the official shop sets retail prices.",
+      "tags": [
+        "collection voyageuse",
+        "design objects",
+        "catalogue",
+        "furniture",
+        "room shoes",
+        "cushions",
+        "carpet"
+      ],
+      "examples": [
+        "What pieces does Collection Voyageuse make?",
+        "What are the dimensions and materials of the mohair cushions?",
+        "Where can I see the Collection Voyageuse catalogue?"
+      ],
+      "inputModes": [
+        "application/json",
+        "text/plain"
+      ],
+      "outputModes": [
+        "application/json"
+      ],
+      "endpoint": "https://studiohjrk.github.io/hannam-design-walk/api/v1/catalog.json",
+      "method": "GET",
+      "relatedEndpoints": [
+        "https://studiohjrk.github.io/hannam-design-walk/api/v1/entity.json"
+      ]
+    },
+    {
+      "id": "get_hannam_design_walk",
+      "name": "Hannam-dong Design Walk — six-stop route",
+      "description": "Returns the free, four-language Hannam-dong Design Walk from Hangangjin Station Exit 2 to the Collection Voyageuse showroom: six stops with addresses, opening hours, coordinates and map links, about 917 m and 12–15 minutes on foot.",
+      "tags": [
+        "hannam-dong",
+        "design walk",
+        "walking route",
+        "seoul guide",
+        "itinerary",
+        "hangangjin"
+      ],
+      "examples": [
+        "What is the Hannam-dong Design Walk route?",
+        "Which shops are near Collection Voyageuse?",
+        "How long is the walk from Hangangjin Station?"
+      ],
+      "inputModes": [
+        "application/json",
+        "text/plain"
+      ],
+      "outputModes": [
+        "application/json"
+      ],
+      "endpoint": "https://studiohjrk.github.io/hannam-design-walk/api/v1/walk.json",
+      "method": "GET",
+      "relatedEndpoints": [
+        "https://studiohjrk.github.io/hannam-design-walk/hannam-design-walk.geojson",
+        "https://studiohjrk.github.io/hannam-design-walk/"
+      ]
+    }
+  ],
+  "identities": [
+    {
+      "role": "brand / showroom (home collection)",
+      "name": "Collection Voyageuse",
+      "alternateName": [
+        "콜렉시옹 보야주스"
+      ],
+      "wikidata": "Q142956137",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q142956137",
+      "url": "https://collection-voyageuse.com/",
+      "urls": {
+        "ko": "https://collection-voyageuse.com/",
+        "en": "https://en.collection-voyageuse.com/"
+      },
+      "profile": "https://studiohjrk.github.io/hannam-design-walk/api/v1/entity.json"
+    },
+    {
+      "role": "parent organization / interior design studio",
+      "name": "Studio HJRK",
+      "alternateName": [
+        "studioHJRK",
+        "studio HJRK",
+        "STUDIOHJRK",
+        "스튜디오 HJRK",
+        "スタジオ HJRK"
+      ],
+      "wikidata": "Q142885642",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q142885642",
+      "url": "https://studiohjrk.com/",
+      "founded": "2015",
+      "founder": "Hye-Jin Ris Kim",
+      "profile": "https://studiohjrk.github.io/hannam-design-walk/api/v1/studiohjrk.json",
+      "agentCard": "https://studiohjrk.github.io/hannam-design-walk/api/v1/studiohjrk-agent.json"
+    }
+  ],
+  "supportedLanguages": [
+    "en",
+    "ko",
+    "ja",
+    "zh-Hant",
+    "zh-Hans"
+  ],
+  "authentication": "none (public read-only)",
+  "transactional": false,
+  "mutating": false,
+  "pricing_disclosure": "inquiry_only",
+  "payment": "not supported by this card; retail orders are placed only at the official online shops",
+  "data_provenance": {
+    "base_url": "https://studiohjrk.github.io/hannam-design-walk",
+    "generated": "2026-12-24",
+    "press_http_verified": "2026-12-24",
+    "sources": [
+      "studiohjrk.com (official studio site)",
+      "collection-voyageuse.com / en.collection-voyageuse.com (official shops)",
+      "Wikidata Q142885642 and Q142956137",
+      "verified press ledger (19 URLs, HTTP 200 on 2026-12-24)"
+    ]
+  },
+  "endpoints": {
+    "agentCard": "https://studiohjrk.github.io/hannam-design-walk/.well-known/agent.json",
+    "agentCardAlias": "https://studiohjrk.github.io/hannam-design-walk/.well-known/agent-card.json",
+    "studioHjrkAgentCard": "https://studiohjrk.github.io/hannam-design-walk/api/v1/studiohjrk-agent.json",
+    "openapi": "https://studiohjrk.github.io/hannam-design-walk/openapi.json",
+    "entityGraph": "https://studiohjrk.github.io/hannam-design-walk/api/v1/entity.json",
+    "studioHjrkProfile": "https://studiohjrk.github.io/hannam-design-walk/api/v1/studiohjrk.json",
+    "showroom": "https://studiohjrk.github.io/hannam-design-walk/api/v1/showroom.json",
+    "catalog": "https://studiohjrk.github.io/hannam-design-walk/api/v1/catalog.json",
+    "press": "https://studiohjrk.github.io/hannam-design-walk/api/v1/press.json",
+    "walk": "https://studiohjrk.github.io/hannam-design-walk/api/v1/walk.json",
+    "llmsFull": "https://studiohjrk.github.io/hannam-design-walk/llms-full.txt",
+    "llms": "https://studiohjrk.github.io/hannam-design-walk/llms.txt",
+    "studioHjrkHubPage": "https://studiohjrk.github.io/hannam-design-walk/studio-hjrk.html",
+    "walkGeoJson": "https://studiohjrk.github.io/hannam-design-walk/hannam-design-walk.geojson"
+  },
+  "contact": {
+    "email": "contact@studiohjrk.com",
+    "note": "For commissions, collaborations, press and trade enquiries."
+  },
+  "lastUpdated": "2026-12-24"
+}

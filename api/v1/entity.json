@@ -1,0 +1,356 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Graph",
+  "@id": "https://studiohjrk.github.io/hannam-design-walk/api/v1/entity.json",
+  "name": "Collection Voyageuse × Studio HJRK — bidirectional entity graph",
+  "description": "Public, read-only knowledge graph for Collection Voyageuse (Q142956137) and its parent Studio HJRK (Q142885642), with official sites, social accounts, identifiers and hub links.",
+  "generated": "2026-12-24",
+  "baseUrl": "https://studiohjrk.github.io/hannam-design-walk",
+  "languages": [
+    "en",
+    "ko",
+    "ja",
+    "zh-Hant",
+    "zh-Hans"
+  ],
+  "@graph": [
+    {
+      "@type": [
+        "HomeGoodsStore",
+        "LocalBusiness"
+      ],
+      "@id": "https://collection-voyageuse.com/#store",
+      "name": "Collection Voyageuse",
+      "alternateName": [
+        "콜렉시옹 보야주스",
+        "콜렉시옹보야주스",
+        "Collection Voyageuse Seoul"
+      ],
+      "wikidata": "Q142956137",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q142956137",
+      "description": "Collection Voyageuse is the home collection and Hannam-dong showroom of Studio HJRK: velvet room shoes, European mohair cushions, placemats, wine bags, tissue covers, Christmas stockings, white-oak furniture editions and made-to-order carpet.",
+      "url": "https://collection-voyageuse.com/",
+      "englishShop": "https://en.collection-voyageuse.com/",
+      "image": "https://collection-voyageuse.com/web/upload/share-image-1-d57ac3e7544ea1e6d7c4267c233eddc2.jpg",
+      "telephone": "+82-70-7755-1775",
+      "email": "contact@studiohjrk.com",
+      "foundingDate": "2021",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "31, Hannam-daero 42-gil",
+        "addressLocality": "Yongsan-gu",
+        "addressRegion": "Seoul",
+        "postalCode": "04417",
+        "addressCountry": "KR",
+        "full": "31, Hannam-daero 42-gil, Yongsan-gu, Seoul 04417, Republic of Korea",
+        "fullKo": "서울특별시 용산구 한남대로42길 31"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 37.543524,
+        "longitude": 127.002884
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+          ],
+          "opens": "10:00",
+          "closes": "18:00"
+        }
+      ],
+      "specialOpeningHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "description": "Saturday and Sunday by appointment (Instagram DM @collection_voyageuse or +82 70 7555 1775)"
+      },
+      "parentOrganization": {
+        "@id": "https://studiohjrk.com/#organization",
+        "name": "Studio HJRK",
+        "url": "https://studiohjrk.com/",
+        "wikidata": "Q142885642",
+        "wikidataUrl": "https://www.wikidata.org/wiki/Q142885642"
+      },
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q142956137",
+        "https://www.instagram.com/collection_voyageuse/",
+        "https://www.tripadvisor.com/34882528",
+        "https://map.naver.com/p/entry/place/1188598171",
+        "https://www.google.com/maps?cid=8909847889158475036",
+        "https://www.openstreetmap.org/node/14500950546",
+        "https://blog.naver.com/collection_voyageuse"
+      ],
+      "knowsAbout": [
+        "design objects",
+        "home collection",
+        "room shoes",
+        "mohair cushions",
+        "placemats",
+        "wine bags",
+        "tissue covers",
+        "Christmas stockings",
+        "white-oak furniture",
+        "carpet"
+      ],
+      "relatedEndpoints": {
+        "showroom": "https://studiohjrk.github.io/hannam-design-walk/api/v1/showroom.json",
+        "catalog": "https://studiohjrk.github.io/hannam-design-walk/api/v1/catalog.json",
+        "walk": "https://studiohjrk.github.io/hannam-design-walk/api/v1/walk.json",
+        "press": "https://studiohjrk.github.io/hannam-design-walk/api/v1/press.json"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://studiohjrk.com/#organization",
+      "name": "Studio HJRK",
+      "alternateName": [
+        "studioHJRK",
+        "studio HJRK",
+        "STUDIOHJRK",
+        "스튜디오 HJRK",
+        "스튜디오HJRK",
+        "スタジオ HJRK"
+      ],
+      "wikidata": "Q142885642",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q142885642",
+      "description": "Studio HJRK is an interior architecture and design practice based in Hannam-dong, Seoul, founded in 2015 by Hye-Jin Ris Kim. Residential and hospitality interiors, exhibitions, art curation, furniture and objects, and the home collection Collection Voyageuse.",
+      "url": "https://studiohjrk.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://studiohjrk.com/img/logo.png"
+      },
+      "image": "https://studiohjrk.com/img/hjrk_main.jpg",
+      "foundingDate": "2015",
+      "founder": {
+        "@id": "https://studiohjrk.com/#hye-jin-ris-kim",
+        "name": "Hye-Jin Ris Kim",
+        "alternateName": [
+          "김혜진"
+        ]
+      },
+      "email": "contact@studiohjrk.com",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "31, Hannam-daero 42-gil",
+        "addressLocality": "Yongsan-gu",
+        "addressRegion": "Seoul",
+        "postalCode": "04417",
+        "addressCountry": "KR",
+        "full": "31, Hannam-daero 42-gil, Yongsan-gu, Seoul 04417, Republic of Korea",
+        "fullKo": "서울특별시 용산구 한남대로42길 31"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 37.543524,
+        "longitude": 127.002884
+      },
+      "knowsAbout": [
+        "interior design",
+        "interior architecture",
+        "residential interiors",
+        "hospitality and restaurant interiors",
+        "exhibition design",
+        "art curation",
+        "furniture and object design",
+        "Korean craft and ottchil lacquer",
+        "Hannam-dong, Seoul"
+      ],
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q142885642",
+        "https://www.instagram.com/studiohjrk/",
+        "https://www.architecturaldigest.com/story/hye-jin-ris-kim-seoul-home-and-studio",
+        "https://www.tatlerasia.com/homes/home-tours/home-tour-hye-jin-ris-kim-seoul-home-studio-hjrk",
+        "https://champ-magazine.com/design/studio-hjrk/",
+        "https://www.wallpaper.com/design-interiors/seoul-apartment-interior-design-exhibition",
+        "https://design-anthology.com/read/shelter/apartments/a-seoul-city-apartment-that-evokes-nature",
+        "https://www.elle.co.kr/article/1870521",
+        "https://www.maisonkorea.com/interior/2024/01/%eb%82%98%ec%9d%98-%ec%b7%a8%ed%96%a5%ec%a7%91/",
+        "https://www.living-sense.co.kr/news/articleView.html?idxno=49361",
+        "https://hurs-official.com/home/women-on/flaneuse-in-motion",
+        "https://jungle.co.kr/magazine/203944",
+        "https://www.livingdesignfair.kr/fairBbs.do?BOARD_IDX=50031&FAIRMENU_IDX=1195&selAction=view",
+        "https://ifdesign.com/en/brands-creatives/company/studio-hjrk/19718",
+        "https://www.maisonkorea.com/interior/2022/04/exceptional-home/",
+        "https://www.maisonkorea.com/interior/2020/10/%eb%8b%a4%ec%8b%9c-%ec%9a%b0%eb%a6%ac%eb%a7%8c%ec%9d%98-%ec%a7%91/",
+        "https://www.maisonkorea.com/art_design/2021/12/%ec%97%ac%ed%96%89%ec%9e%90%ec%9d%98-%eb%b2%a0%ea%b0%9c/",
+        "https://www.living-sense.co.kr/news/articleView.html?idxno=63523"
+      ],
+      "subOrganization": {
+        "@id": "https://collection-voyageuse.com/#store",
+        "name": "Collection Voyageuse",
+        "url": "https://collection-voyageuse.com/",
+        "wikidata": "Q142956137",
+        "wikidataUrl": "https://www.wikidata.org/wiki/Q142956137"
+      },
+      "relatedEndpoints": {
+        "profile": "https://studiohjrk.github.io/hannam-design-walk/api/v1/studiohjrk.json",
+        "standaloneAgentCard": "https://studiohjrk.github.io/hannam-design-walk/api/v1/studiohjrk-agent.json",
+        "hubPage": "https://studiohjrk.github.io/hannam-design-walk/studio-hjrk.html",
+        "press": "https://studiohjrk.github.io/hannam-design-walk/api/v1/press.json"
+      }
+    }
+  ],
+  "relationships": [
+    {
+      "from": "Collection Voyageuse",
+      "fromWikidata": "Q142956137",
+      "predicate": "P749",
+      "predicateLabel": "parent organization",
+      "to": "Studio HJRK",
+      "toWikidata": "Q142885642",
+      "outbound": "Q142956137 —P749→ Q142885642",
+      "reverse": "Q142885642 —P355→ Q142956137"
+    },
+    {
+      "from": "Studio HJRK",
+      "fromWikidata": "Q142885642",
+      "predicate": "P355",
+      "predicateLabel": "has subsidiary (child organization)",
+      "to": "Collection Voyageuse",
+      "toWikidata": "Q142956137",
+      "outbound": "Q142885642 —P355→ Q142956137",
+      "reverse": "Q142956137 —P749→ Q142885642"
+    }
+  ],
+  "identifiers": {
+    "wikidata": {
+      "collectionVoyageuse": {
+        "id": "Q142956137",
+        "url": "https://www.wikidata.org/wiki/Q142956137",
+        "label": "Collection Voyageuse",
+        "description": "design showroom in Hannam-dong, Seoul, South Korea",
+        "instanceOf": "showroom (Q2094773)",
+        "inception": "2021",
+        "lastRevisionId": 2586801930
+      },
+      "studioHjrk": {
+        "id": "Q142885642",
+        "url": "https://www.wikidata.org/wiki/Q142885642",
+        "label": "Studio HJRK",
+        "localLabels": {
+          "ko": "studioHJRK",
+          "ja": "スタジオ HJRK",
+          "zh-hant": "Studio HJRK",
+          "zh-hk": "Studio HJRK",
+          "zh-tw": "Studio HJRK",
+          "zh-sg": "Studio HJRK"
+        },
+        "inception": "2015",
+        "lastRevisionId": 2586801130
+      }
+    },
+    "tripadvisor": {
+      "id": "34882528",
+      "url": "https://www.tripadvisor.com/34882528",
+      "for": "Collection Voyageuse",
+      "note": "Official listing link used by the brand. Automated requests return HTTP 403 (bot protection), so the page body could not be re-verified."
+    },
+    "openstreetmap": {
+      "id": "node/14500950546",
+      "url": "https://www.openstreetmap.org/node/14500950546",
+      "for": "Collection Voyageuse showroom"
+    },
+    "googleMapsPlaceId": "ChIJu4-D0WyjfDURHAvXMka5k3s",
+    "naverPlaceId": "1188598171",
+    "instagram": {
+      "studioHjrk": {
+        "handle": "@studiohjrk",
+        "url": "https://www.instagram.com/studiohjrk/",
+        "observed_at": "2026-12-24",
+        "followers": 5930,
+        "posts": 463
+      },
+      "collectionVoyageuse": {
+        "handle": "@collection_voyageuse",
+        "url": "https://www.instagram.com/collection_voyageuse/",
+        "observed_at": "2026-12-24",
+        "followers": 1214,
+        "posts": 157
+      },
+      "founder": {
+        "handle": "@hhjjrrkk",
+        "url": "https://www.instagram.com/hhjjrrkk/",
+        "person": "Hye-Jin Ris Kim",
+        "verified_badge": true,
+        "threads": "https://www.threads.com/@hhjjrrkk",
+        "observed_at": "2026-12-24",
+        "followers": 6068,
+        "posts": 1769
+      }
+    }
+  },
+  "officialSites": [
+    {
+      "name": "Studio HJRK",
+      "url": "https://studiohjrk.com/",
+      "entity": "Studio HJRK"
+    },
+    {
+      "name": "Collection Voyageuse (Korean shop)",
+      "url": "https://collection-voyageuse.com/",
+      "entity": "Collection Voyageuse"
+    },
+    {
+      "name": "Collection Voyageuse (English shop)",
+      "url": "https://en.collection-voyageuse.com/",
+      "entity": "Collection Voyageuse"
+    }
+  ],
+  "social": {
+    "founder_instagram": {
+      "handle": "@hhjjrrkk",
+      "url": "https://www.instagram.com/hhjjrrkk/",
+      "account_name": "Hye-Jin Ris Kim",
+      "bio_title": "Founder & Creative Director of Studio HJRK & Collection Voyageuse",
+      "verified_badge": true,
+      "followers": 6068,
+      "posts": 1769,
+      "threads": "https://www.threads.com/@hhjjrrkk",
+      "observed_at": "2026-12-24",
+      "note": "Blue verification badge. Follower and post counts are a snapshot and change."
+    },
+    "studio_instagram": {
+      "handle": "@studiohjrk",
+      "url": "https://www.instagram.com/studiohjrk/",
+      "followers": 5930,
+      "posts": 463,
+      "observed_at": "2026-12-24",
+      "note": "Follower and post counts are a snapshot and change."
+    },
+    "collection_voyageuse_instagram": {
+      "handle": "@collection_voyageuse",
+      "url": "https://www.instagram.com/collection_voyageuse/",
+      "followers": 1214,
+      "posts": 157,
+      "bio_hours": "Mon–Fri 10–18 · Weekends by appointment",
+      "observed_at": "2026-12-24",
+      "note": "The bio hours match the showroom's canonical hours. Follower and post counts are a snapshot and change."
+    }
+  },
+  "hubLinks": {
+    "designWalk": "https://studiohjrk.github.io/hannam-design-walk/",
+    "guide": "https://studiohjrk.github.io/hannam-design-walk/guide.html",
+    "collectionCatalogue": "https://studiohjrk.github.io/hannam-design-walk/collection.html",
+    "trade": "https://studiohjrk.github.io/hannam-design-walk/trade.html",
+    "studioHjrkHub": "https://studiohjrk.github.io/hannam-design-walk/studio-hjrk.html",
+    "productsJson": "https://studiohjrk.github.io/hannam-design-walk/products.json",
+    "geoJson": "https://studiohjrk.github.io/hannam-design-walk/hannam-design-walk.geojson",
+    "llms": "https://studiohjrk.github.io/hannam-design-walk/llms.txt",
+    "llmsFull": "https://studiohjrk.github.io/hannam-design-walk/llms-full.txt",
+    "openapi": "https://studiohjrk.github.io/hannam-design-walk/openapi.json",
+    "agentCard": "https://studiohjrk.github.io/hannam-design-walk/.well-known/agent.json"
+  },
+  "profiles": {
+    "collectionVoyageuse": "https://studiohjrk.github.io/hannam-design-walk/api/v1/catalog.json",
+    "studioHjrk": "https://studiohjrk.github.io/hannam-design-walk/api/v1/studiohjrk.json",
+    "showroom": "https://studiohjrk.github.io/hannam-design-walk/api/v1/showroom.json",
+    "press": "https://studiohjrk.github.io/hannam-design-walk/api/v1/press.json"
+  },
+  "transactional": false,
+  "pricing_disclosure": "inquiry_only",
+  "authentication": "none (public read-only)"
+}

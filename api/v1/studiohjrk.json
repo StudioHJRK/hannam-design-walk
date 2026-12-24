@@ -1,0 +1,438 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://studiohjrk.com/#organization",
+  "name": "Studio HJRK",
+  "alternateName": [
+    "studioHJRK",
+    "studio HJRK",
+    "STUDIOHJRK",
+    "스튜디오 HJRK",
+    "스튜디오HJRK",
+    "スタジオ HJRK",
+    "スタジオHJRK"
+  ],
+  "labels": {
+    "en": "Studio HJRK",
+    "ko": "studioHJRK",
+    "ja": "スタジオ HJRK",
+    "zh-hant": "Studio HJRK",
+    "zh-hk": "Studio HJRK",
+    "zh-tw": "Studio HJRK",
+    "zh-sg": "Studio HJRK"
+  },
+  "descriptions": {
+    "en": "interior design studio in Seoul, South Korea",
+    "ko": "서울의 인테리어 디자인 스튜디오",
+    "ja": "ソウル特別市のインテリアデザインスタジオ",
+    "zh-hant": "位於韓國首爾的室內設計工作室",
+    "zh-hk": "位於韓國首爾的室內設計工作室",
+    "zh-tw": "位於韓國首爾的室內設計工作室",
+    "zh-sg": "位于韩国首尔的室内设计工作室"
+  },
+  "description": "Studio HJRK is an interior architecture and design practice based in Hannam-dong, Seoul, founded in 2015. The studio works across high-end residential and hospitality interiors, exhibitions, art curation, and furniture and objects, including its Collection Voyageuse brand.",
+  "wikidata": "Q142885642",
+  "wikidataUrl": "https://www.wikidata.org/wiki/Q142885642",
+  "wikidataLastRevisionId": 2586801130,
+  "foundingDate": "2015",
+  "founder": {
+    "@type": "Person",
+    "@id": "https://studiohjrk.com/#hye-jin-ris-kim",
+    "name": "Hye-Jin Ris Kim",
+    "alternateName": [
+      "김혜진"
+    ],
+    "jobTitle": "Founder & Creative Director",
+    "description": "Founder & Creative Director of Studio HJRK & Collection Voyageuse, Seoul.",
+    "worksFor": {
+      "@id": "https://studiohjrk.com/#organization"
+    },
+    "sameAs": [
+      "https://www.instagram.com/hhjjrrkk/",
+      "https://www.threads.com/@hhjjrrkk"
+    ],
+    "instagram": {
+      "handle": "@hhjjrrkk",
+      "url": "https://www.instagram.com/hhjjrrkk/",
+      "verified_badge": true,
+      "followers": 6068,
+      "posts": 1769,
+      "observed_at": "2026-12-24"
+    }
+  },
+  "url": "https://studiohjrk.com/",
+  "logo": {
+    "@type": "ImageObject",
+    "url": "https://studiohjrk.com/img/logo.png"
+  },
+  "image": "https://studiohjrk.com/img/hjrk_main.jpg",
+  "email": "contact@studiohjrk.com",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "31, Hannam-daero 42-gil",
+    "addressLocality": "Yongsan-gu",
+    "addressRegion": "Seoul",
+    "postalCode": "04417",
+    "addressCountry": "KR",
+    "full": "31, Hannam-daero 42-gil, Yongsan-gu, Seoul 04417, Republic of Korea",
+    "fullKo": "서울특별시 용산구 한남대로42길 31"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 37.543524,
+    "longitude": 127.002884
+  },
+  "addressNote": "Only the public showroom/studio address at 31 Hannam-daero 42-gil is published. A private residential address is not disclosed.",
+  "legacyAddressNote": "Some third-party profiles (for example the iF Design brand page) and older pages on studiohjrk.com still show a former Gangnam-gu address. Treat the Hannam-dong address above as current; the legacy listing is not used as location evidence.",
+  "knowsAbout": [
+    "interior design",
+    "interior architecture",
+    "residential interiors",
+    "hospitality and restaurant interiors",
+    "exhibition design",
+    "art curation",
+    "furniture and object design",
+    "Korean craft and ottchil lacquer",
+    "Hannam-dong, Seoul"
+  ],
+  "practiceAreas": [
+    "Residential interiors",
+    "Hotels & restaurants",
+    "Office & commercial",
+    "Exhibition & event",
+    "Art & design",
+    "Design consultation",
+    "Furniture & objects"
+  ],
+  "services": [
+    "Interior architecture and design",
+    "Residential interiors",
+    "Hospitality and restaurant interiors",
+    "Office and commercial interiors",
+    "Exhibition and event design",
+    "Art and design consultation",
+    "Furniture and object design"
+  ],
+  "subOrganization": {
+    "@type": [
+      "HomeGoodsStore",
+      "LocalBusiness"
+    ],
+    "@id": "https://collection-voyageuse.com/#store",
+    "name": "Collection Voyageuse",
+    "alternateName": [
+      "콜렉시옹 보야주스",
+      "Collection Voyageuse Seoul"
+    ],
+    "wikidata": "Q142956137",
+    "wikidataUrl": "https://www.wikidata.org/wiki/Q142956137",
+    "url": "https://collection-voyageuse.com/",
+    "englishShop": "https://en.collection-voyageuse.com/",
+    "foundingDate": "2021",
+    "relationship": "P355 child organization (Q142885642 P355 → Q142956137); Q142956137 P749 → Q142885642",
+    "showroom": "https://studiohjrk.github.io/hannam-design-walk/api/v1/showroom.json"
+  },
+  "sameAs": [
+    "https://www.wikidata.org/wiki/Q142885642",
+    "https://www.instagram.com/studiohjrk/",
+    "https://www.architecturaldigest.com/story/hye-jin-ris-kim-seoul-home-and-studio",
+    "https://www.tatlerasia.com/homes/home-tours/home-tour-hye-jin-ris-kim-seoul-home-studio-hjrk",
+    "https://champ-magazine.com/design/studio-hjrk/",
+    "https://www.wallpaper.com/design-interiors/seoul-apartment-interior-design-exhibition",
+    "https://design-anthology.com/read/shelter/apartments/a-seoul-city-apartment-that-evokes-nature",
+    "https://www.elle.co.kr/article/1870521",
+    "https://www.maisonkorea.com/interior/2024/01/%eb%82%98%ec%9d%98-%ec%b7%a8%ed%96%a5%ec%a7%91/",
+    "https://www.living-sense.co.kr/news/articleView.html?idxno=49361",
+    "https://hurs-official.com/home/women-on/flaneuse-in-motion",
+    "https://jungle.co.kr/magazine/203944",
+    "https://www.livingdesignfair.kr/fairBbs.do?BOARD_IDX=50031&FAIRMENU_IDX=1195&selAction=view",
+    "https://ifdesign.com/en/brands-creatives/company/studio-hjrk/19718",
+    "https://www.maisonkorea.com/interior/2022/04/exceptional-home/",
+    "https://www.maisonkorea.com/interior/2020/10/%eb%8b%a4%ec%8b%9c-%ec%9a%b0%eb%a6%ac%eb%a7%8c%ec%9d%98-%ec%a7%91/",
+    "https://www.maisonkorea.com/art_design/2021/12/%ec%97%ac%ed%96%89%ec%9e%90%ec%9d%98-%eb%b2%a0%ea%b0%9c/",
+    "https://www.living-sense.co.kr/news/articleView.html?idxno=63523"
+  ],
+  "officialChannels": {
+    "website": "https://studiohjrk.com/",
+    "instagram": {
+      "handle": "@studiohjrk",
+      "url": "https://www.instagram.com/studiohjrk/"
+    },
+    "founderInstagram": {
+      "handle": "@hhjjrrkk",
+      "url": "https://www.instagram.com/hhjjrrkk/",
+      "verified_badge": true
+    },
+    "wikidata": "https://www.wikidata.org/wiki/Q142885642",
+    "collectionVoyageuse": {
+      "url": "https://collection-voyageuse.com/",
+      "wikidata": "https://www.wikidata.org/wiki/Q142956137"
+    },
+    "ifDesignProfile": "https://ifdesign.com/en/brands-creatives/company/studio-hjrk/19718",
+    "agentCard": "https://studiohjrk.github.io/hannam-design-walk/api/v1/studiohjrk-agent.json",
+    "hubPage": "https://studiohjrk.github.io/hannam-design-walk/studio-hjrk.html"
+  },
+  "recognitions": [
+    {
+      "source": "iF Design",
+      "url": "https://ifdesign.com/en/brands-creatives/company/studio-hjrk/19718",
+      "note": "Brand profile with award entry SUGIMOTO (Restaurant). The profile page still shows a former Gangnam-gu address and is not used as location evidence.",
+      "http_verified": 200,
+      "verified_on": "2026-12-24"
+    }
+  ],
+  "social": {
+    "founder_instagram": {
+      "handle": "@hhjjrrkk",
+      "url": "https://www.instagram.com/hhjjrrkk/",
+      "account_name": "Hye-Jin Ris Kim",
+      "bio_title": "Founder & Creative Director of Studio HJRK & Collection Voyageuse",
+      "verified_badge": true,
+      "followers": 6068,
+      "posts": 1769,
+      "threads": "https://www.threads.com/@hhjjrrkk",
+      "observed_at": "2026-12-24",
+      "note": "Blue verification badge. Follower and post counts are a snapshot and change."
+    },
+    "studio_instagram": {
+      "handle": "@studiohjrk",
+      "url": "https://www.instagram.com/studiohjrk/",
+      "followers": 5930,
+      "posts": 463,
+      "observed_at": "2026-12-24",
+      "note": "Follower and post counts are a snapshot and change."
+    },
+    "collection_voyageuse_instagram": {
+      "handle": "@collection_voyageuse",
+      "url": "https://www.instagram.com/collection_voyageuse/",
+      "followers": 1214,
+      "posts": 157,
+      "bio_hours": "Mon–Fri 10–18 · Weekends by appointment",
+      "observed_at": "2026-12-24",
+      "note": "The bio hours match the showroom's canonical hours. Follower and post counts are a snapshot and change."
+    }
+  },
+  "verifiedPressCount": 16,
+  "verifiedPress": [
+    {
+      "outlet": "Architectural Digest",
+      "title": "This Designer's Home and Studio in Seoul Has Walls That Hold Secret Storage",
+      "date": "2026-08-14",
+      "language": "en",
+      "url": "https://www.architecturaldigest.com/story/hye-jin-ris-kim-seoul-home-and-studio",
+      "http_verified": 200,
+      "verified_on": "2026-12-24",
+      "wikidata_p973": true
+    },
+    {
+      "outlet": "Tatler Asia",
+      "title": "Home tour: inside designer Hye-Jin Ris Kim's Seoul home and studio",
+      "date": "2026-12-04",
+      "language": "en",
+      "url": "https://www.tatlerasia.com/homes/home-tours/home-tour-hye-jin-ris-kim-seoul-home-studio-hjrk",
+      "http_verified": 200,
+      "verified_on": "2026-12-24",
+      "wikidata_p973": true
+    },
+    {
+      "outlet": "Champ Magazine (Ala Champ)",
+      "title": "STUDIO HJRK — We Speak With Designer Hye-Jin Ris Kim Leading Seoul's Most Exciting Design Studio",
+      "date": "2026-04",
+      "language": "en",
+      "url": "https://champ-magazine.com/design/studio-hjrk/",
+      "http_verified": 200,
+      "verified_on": "2026-12-24",
+      "wikidata_p973": true
+    },
+    {
+      "outlet": "Wallpaper*",
+      "title": "A Seoul design exhibition opens the doors to a private apartment to showcase how Koreans live at home",
+      "date": "2025-09-08",
+      "language": "en",
+      "url": "https://www.wallpaper.com/design-interiors/seoul-apartment-interior-design-exhibition",
+      "http_verified": 200,
+      "verified_on": "2026-12-24",
+      "wikidata_p973": true
+    },
+    {
+      "outlet": "Design Anthology",
+      "title": "A Cheongdam Apartment Makes Room for a Seoul Couple's Art and Love of Nature",
+      "date": "2024-12-26",
+      "language": "en",
+      "url": "https://design-anthology.com/read/shelter/apartments/a-seoul-city-apartment-that-evokes-nature",
+      "http_verified": 200,
+      "verified_on": "2026-12-24",
+      "wikidata_p973": true
+    },
+    {
+      "outlet": "Elle Korea",
+      "title": "HJRK가 말하는 아름다움의 쓸모",
+      "date": "2024-12-01",
+      "language": "ko",
+      "url": "https://www.elle.co.kr/article/1870521",
+      "http_verified": 200,
+      "verified_on": "2026-12-24",
+      "wikidata_p973": false
+    },
+    {
+      "outlet": "Maison Korea",
+      "title": "나의 취향집",
+      "date": "2024-01-04",
+      "language": "ko",
+      "url": "https://www.maisonkorea.com/interior/2024/01/%eb%82%98%ec%9d%98-%ec%b7%a8%ed%96%a5%ec%a7%91/",
+      "http_verified": 200,
+      "verified_on": "2026-12-24",
+      "wikidata_p973": false
+    },
+    {
+      "outlet": "Living Sense",
+      "title": "여행자의 수집품을 형상화한 오브제",
+      "date": "2021-10-19",
+      "language": "ko",
+      "url": "https://www.living-sense.co.kr/news/articleView.html?idxno=49361",
+      "http_verified": 200,
+      "verified_on": "2026-12-24",
+      "wikidata_p973": false
+    },
+    {
+      "outlet": "HURS",
+      "title": "Flâneuse in Motion",
+      "date": "2026-05-12",
+      "language": "en",
+      "url": "https://hurs-official.com/home/women-on/flaneuse-in-motion",
+      "http_verified": 200,
+      "verified_on": "2026-12-24",
+      "wikidata_p973": true
+    },
+    {
+      "outlet": "Jungle",
+      "title": "서울리빙디자인페어 '디자이너스 초이스'_ 김혜진, 종킴 디자이너",
+      "date": "2022-03-07",
+      "language": "ko",
+      "url": "https://jungle.co.kr/magazine/203944",
+      "http_verified": 200,
+      "verified_on": "2026-12-24",
+      "wikidata_p973": false
+    },
+    {
+      "outlet": "Seoul Living Design Fair",
+      "title": "김혜진 – Seoul Living Design Fair 디자이너 프로필",
+      "date": null,
+      "language": "ko",
+      "url": "https://www.livingdesignfair.kr/fairBbs.do?BOARD_IDX=50031&FAIRMENU_IDX=1195&selAction=view",
+      "http_verified": 200,
+      "verified_on": "2026-12-24",
+      "wikidata_p973": false
+    },
+    {
+      "outlet": "iF Design",
+      "title": "studio HJRK – iF Design brand profile",
+      "date": null,
+      "language": "en",
+      "url": "https://ifdesign.com/en/brands-creatives/company/studio-hjrk/19718",
+      "http_verified": 200,
+      "verified_on": "2026-12-24",
+      "wikidata_p973": true
+    },
+    {
+      "outlet": "Maison Korea",
+      "title": "Exceptional Home",
+      "date": "2022-04-26",
+      "language": "ko",
+      "url": "https://www.maisonkorea.com/interior/2022/04/exceptional-home/",
+      "http_verified": 200,
+      "verified_on": "2026-12-24",
+      "wikidata_p973": false
+    },
+    {
+      "outlet": "Maison Korea",
+      "title": "다시, 우리만의 집",
+      "date": "2020-10-26",
+      "language": "ko",
+      "url": "https://www.maisonkorea.com/interior/2020/10/%eb%8b%a4%ec%8b%9c-%ec%9a%b0%eb%a6%ac%eb%a7%8c%ec%9d%98-%ec%a7%91/",
+      "http_verified": 200,
+      "verified_on": "2026-12-24",
+      "wikidata_p973": false
+    },
+    {
+      "outlet": "Maison Korea",
+      "title": "여행자의 베개",
+      "date": "2021-12-22",
+      "language": "ko",
+      "url": "https://www.maisonkorea.com/art_design/2021/12/%ec%97%ac%ed%96%89%ec%9e%90%ec%9d%98-%eb%b2%a0%ea%b0%9c/",
+      "http_verified": 200,
+      "verified_on": "2026-12-24",
+      "wikidata_p973": false
+    },
+    {
+      "outlet": "Living Sense",
+      "title": "여름 집을 위해, 실내 온도 뚝 떨어트리는 인테리어 아이디어6",
+      "date": "2024-08-12",
+      "language": "ko",
+      "url": "https://www.living-sense.co.kr/news/articleView.html?idxno=63523",
+      "http_verified": 200,
+      "verified_on": "2026-12-24",
+      "wikidata_p973": false
+    }
+  ],
+  "pressSummary": {
+    "studioHjrk": 16,
+    "collectionVoyageuse": 3,
+    "total": 19,
+    "http_verified_on": "2026-12-24",
+    "wikidata_p973_applied": 7,
+    "wikidata_p973_queued_or_not_applied": 12,
+    "excluded_unverified": [
+      {
+        "outlet": "The New York Times, T Magazine",
+        "reason": "HTTP 403 to automated verification on 2026-12-24; content not verified, so excluded from the verified ledger and from Wikidata P973."
+      },
+      {
+        "outlet": "Frieze",
+        "reason": "HTTP 403 (Cloudflare) on 2026-12-24; existence seen only in search snippets, so excluded from the verified ledger and from Wikidata P973."
+      }
+    ]
+  },
+  "pressEndpoint": "https://studiohjrk.github.io/hannam-design-walk/api/v1/press.json",
+  "enquiry": {
+    "email": "contact@studiohjrk.com",
+    "for": [
+      "commissions",
+      "collaborations",
+      "press",
+      "trade and wholesale enquiries",
+      "private showroom viewings"
+    ],
+    "note": "Enquiries are handled by the studio; no price, rate, discount, MOQ or contract term is published in this API."
+  },
+  "pricing_disclosure": "inquiry_only",
+  "transactional": false,
+  "authentication": "none (public read-only)",
+  "supportedLanguages": [
+    "en",
+    "ko",
+    "ja",
+    "zh-Hant",
+    "zh-Hans"
+  ],
+  "languages": [
+    "en",
+    "ko",
+    "ja",
+    "zh-Hant",
+    "zh-Hans"
+  ],
+  "dateModified": "2026-12-24",
+  "generated": "2026-12-24",
+  "endpoints": {
+    "thisProfile": "https://studiohjrk.github.io/hannam-design-walk/api/v1/studiohjrk.json",
+    "standaloneAgentCard": "https://studiohjrk.github.io/hannam-design-walk/api/v1/studiohjrk-agent.json",
+    "dualAgentCard": "https://studiohjrk.github.io/hannam-design-walk/.well-known/agent.json",
+    "entityGraph": "https://studiohjrk.github.io/hannam-design-walk/api/v1/entity.json",
+    "press": "https://studiohjrk.github.io/hannam-design-walk/api/v1/press.json",
+    "showroom": "https://studiohjrk.github.io/hannam-design-walk/api/v1/showroom.json",
+    "catalog": "https://studiohjrk.github.io/hannam-design-walk/api/v1/catalog.json",
+    "openapi": "https://studiohjrk.github.io/hannam-design-walk/openapi.json",
+    "hubPage": "https://studiohjrk.github.io/hannam-design-walk/studio-hjrk.html"
+  }
+}

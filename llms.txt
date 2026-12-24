@@ -5,6 +5,7 @@
 ## Key facts
 
 - Brand: Collection Voyageuse — Korean name 콜렉시옹 보야주스 (Wikidata Q142956137 · https://www.wikidata.org/wiki/Q142956137). Home collection of Studio HJRK, the Seoul interior design studio (https://studiohjrk.com/, Wikidata Q142885642).
+- Studio HJRK: Seoul interior architecture and design studio — studioHJRK (스튜디오 HJRK · スタジオ HJRK) · Wikidata Q142885642 · https://studiohjrk.com/ · founded 2015 in Hannam-dong · founder & creative director Hye-Jin Ris Kim (@hhjjrrkk, verified) · Instagram @studiohjrk · Instagram @collection_voyageuse · hub page: https://studiohjrk.github.io/hannam-design-walk/studio-hjrk.html
 - Showroom: Collection Voyageuse — 31, Hannam-daero 42-gil, Yongsan-gu, Seoul 04417, Republic of Korea (한남대로42길 31)
 - Phone: +82 70 7755 1775 · Email: contact@studiohjrk.com · Instagram: @collection_voyageuse
 - Hours: Monday–Friday 10:00–18:00; Saturday–Sunday by appointment (Instagram DM or phone)
@@ -29,6 +30,22 @@
 - [Product feed (JSON)](https://studiohjrk.github.io/hannam-design-walk/products.json): machine-readable feed of the same 19 pieces — English and Korean names, category, style number, colourways, dimensions, materials, care, lead time, country of origin, official shop retail price in KRW and USD with per-shop availability, and the official product page.
 - [GeoJSON](https://studiohjrk.github.io/hannam-design-walk/hannam-design-walk.geojson): the same course as open map data (1 start point, 6 stops, 1 schematic connector line).
 - [Sitemap](https://studiohjrk.github.io/hannam-design-walk/sitemap.xml)
+- [Studio HJRK — official search & entity hub](https://studiohjrk.github.io/hannam-design-walk/studio-hjrk.html): Studio HJRK (studioHJRK · Wikidata Q142885642) profile — founded 2015 in Hannam-dong, founder Hye-Jin Ris Kim, verified press, Instagram and A2A JSON endpoints.
+- [Full agent brief, single GET (text/plain)](https://studiohjrk.github.io/hannam-design-walk/llms-full.txt): both entities, showroom, design walk, price-free catalogue summary, 19 verified press records and every A2A endpoint in one plain-text file.
+
+## Agent & A2A endpoints (read-only, HTTP GET — no authentication, no transactions)
+
+- [A2A agent card — Collection Voyageuse × Studio HJRK](https://studiohjrk.github.io/hannam-design-walk/.well-known/agent.json) · alias https://studiohjrk.github.io/hannam-design-walk/.well-known/agent-card.json
+- [Standalone Studio HJRK agent card](https://studiohjrk.github.io/hannam-design-walk/api/v1/studiohjrk-agent.json) — portable to studiohjrk.com/.well-known/agent.json
+- [OpenAPI 3.1.0](https://studiohjrk.github.io/hannam-design-walk/openapi.json)
+- [Entity graph (bidirectional)](https://studiohjrk.github.io/hannam-design-walk/api/v1/entity.json) — Studio HJRK Q142885642 ↔ Collection Voyageuse Q142956137
+- [Studio HJRK profile](https://studiohjrk.github.io/hannam-design-walk/api/v1/studiohjrk.json) — Studio HJRK Q142885642: founded 2015, founder Hye-Jin Ris Kim, 16 verified press links
+- [Showroom & directions](https://studiohjrk.github.io/hannam-design-walk/api/v1/showroom.json)
+- [Design objects catalogue (no prices, inquiry_only)](https://studiohjrk.github.io/hannam-design-walk/api/v1/catalog.json) — 19 pieces, 9 families
+- [Verified press ledger](https://studiohjrk.github.io/hannam-design-walk/api/v1/press.json) — 16 Studio HJRK + 3 Collection Voyageuse records, HTTP 200 checked 2026-12-24
+- [Hannam-dong Design Walk](https://studiohjrk.github.io/hannam-design-walk/api/v1/walk.json) — 6 stops
+
+These endpoints are static JSON documents. `transactional: false`, `pricing_disclosure: inquiry_only`, `authentication: none (public read-only)`. Skills: `get_studio_hjrk_profile`, `get_showroom_info`, `list_verified_press`, `browse_design_objects`, `get_hannam_design_walk`. No price, discount, wholesale rate, MOQ or contract term is published in any of them.
 
 ## Collection — facts an agent can quote
 
@@ -71,7 +88,7 @@ Ask first:
 
 - Republishing the studio's photography or copy elsewhere: rights belong to the studio (contact@studiohjrk.com).
 
-Official entry points for agents: products.json (all 19 pieces, with official shop retail prices in KRW and USD) · llms.txt (site facts and this policy) · contact@studiohjrk.com (anything that is not reading).
+Official entry points for agents: products.json (all 19 pieces, with official shop retail prices in KRW and USD) · llms.txt (site facts and this policy) · contact@studiohjrk.com (anything that is not reading). · llms-full.txt (single-file brief) · .well-known/agent.json (read-only A2A card) · openapi.json (OpenAPI 3.1.0) · api/v1/studiohjrk.json (Studio HJRK profile)
 
 ## Official sites
 
@@ -81,6 +98,8 @@ Official entry points for agents: products.json (all 19 pieces, with official sh
 - [Collection Voyageuse on Wikidata](https://www.wikidata.org/wiki/Q142956137) — Wikidata item Q142956137 (parent organization: Studio HJRK, Q142885642)
 - [Collection Voyageuse — official Naver Blog (한국어)](https://blog.naver.com/collection_voyageuse/224522578827): the brand's Korean blog, where the first post covers this Hannam-dong design walk.
 - Instagram: https://www.instagram.com/collection_voyageuse/
+- Studio HJRK on Instagram: https://www.instagram.com/studiohjrk/ (@studiohjrk)
+- Hye-Jin Ris Kim on Instagram: https://www.instagram.com/hhjjrrkk/ (@hhjjrrkk — Founder & Creative Director of Studio HJRK & Collection Voyageuse, verified)
 - [Collection Voyageuse on Tripadvisor](https://www.tripadvisor.com/34882528): the official Tripadvisor listing (approved and live since December 2026).
 
 ## Press

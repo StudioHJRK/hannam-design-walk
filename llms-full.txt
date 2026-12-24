@@ -1,0 +1,148 @@
+# Collection Voyageuse × Studio HJRK — full machine-readable brief
+# Location: Hannam-dong, Seoul, Republic of Korea
+# Base URL: https://studiohjrk.github.io/hannam-design-walk/
+# Last verified: 2026-12-24 (KST) · Read-only · No authentication · Non-transactional
+# Companion to https://studiohjrk.github.io/hannam-design-walk/llms.txt. Everything below is public.
+# pricing_disclosure = inquiry_only: no prices, discounts, wholesale rates, MOQ or contract terms are published in this file.
+
+## 1. A2A / AXO endpoints (HTTP GET — JSON unless noted)
+- Dual-entity agent card (Collection Voyageuse × Studio HJRK): https://studiohjrk.github.io/hannam-design-walk/.well-known/agent.json
+- Dual-entity agent card alias (same content): https://studiohjrk.github.io/hannam-design-walk/.well-known/agent-card.json
+- Standalone Studio HJRK agent card (portable to studiohjrk.com/.well-known/agent.json): https://studiohjrk.github.io/hannam-design-walk/api/v1/studiohjrk-agent.json
+- OpenAPI 3.1.0: https://studiohjrk.github.io/hannam-design-walk/openapi.json
+- Entity graph (bidirectional): https://studiohjrk.github.io/hannam-design-walk/api/v1/entity.json
+- Studio HJRK profile: https://studiohjrk.github.io/hannam-design-walk/api/v1/studiohjrk.json
+- Showroom & directions: https://studiohjrk.github.io/hannam-design-walk/api/v1/showroom.json
+- Design objects catalogue (no prices): https://studiohjrk.github.io/hannam-design-walk/api/v1/catalog.json
+- Verified press ledger (19 records): https://studiohjrk.github.io/hannam-design-walk/api/v1/press.json
+- Hannam-dong Design Walk: https://studiohjrk.github.io/hannam-design-walk/api/v1/walk.json  (GeoJSON: https://studiohjrk.github.io/hannam-design-walk/hannam-design-walk.geojson)
+- This full brief (text/plain): https://studiohjrk.github.io/hannam-design-walk/llms-full.txt
+- Short brief: https://studiohjrk.github.io/hannam-design-walk/llms.txt
+- Studio HJRK hub page (HTML): https://studiohjrk.github.io/hannam-design-walk/studio-hjrk.html
+- Design walk map (HTML): https://studiohjrk.github.io/hannam-design-walk/
+- Supported languages: en, ko, ja, zh-Hant, zh-Hans
+- Skills: get_studio_hjrk_profile, get_showroom_info, list_verified_press, browse_design_objects, get_hannam_design_walk
+
+## 2. Entities
+
+### Collection Voyageuse — Wikidata Q142956137
+- Name: Collection Voyageuse · Korean: 콜렉시옹 보야주스 · Wikidata: https://www.wikidata.org/wiki/Q142956137
+- What: the home collection and living showroom of Studio HJRK — velvet room shoes (7 colourways), European mohair cushions (3), cotton placemats, canvas wine bags (3), silk and linen-silk tissue covers, handmade Christmas stockings (15 colourways), hand-finished white-oak furniture editions (stool, lounge chair) and made-to-order carpet. 19 pieces in 9 families.
+- Founded: 2021. Made in Korea; materials from Europe (mohair, fabric woven in France and Italy, white oak).
+- Official shops: https://collection-voyageuse.com/ (Korean) · https://en.collection-voyageuse.com/ (English)
+- Showroom: 31, Hannam-daero 42-gil, Yongsan-gu, Seoul 04417, Republic of Korea
+- Showroom (Korean): 서울특별시 용산구 한남대로42길 31
+- Coordinates: 37.543524, 127.002884
+- Hours: Monday–Friday 10:00–18:00; Saturday–Sunday by appointment (Instagram DM @collection_voyageuse or +82 70 7555 1775)
+- Telephone: +82 70 7555 1775 · Email: contact@studiohjrk.com
+- Instagram: @collection_voyageuse — https://www.instagram.com/collection_voyageuse/ (bio: Mon–Fri 10–18 · Weekends by appointment)
+- Naver Blog: https://blog.naver.com/collection_voyageuse · first post: https://blog.naver.com/collection_voyageuse/224522578827
+- Tripadvisor: 34882528 — https://www.tripadvisor.com/34882528 (official listing; automated requests get HTTP 403 bot protection)
+- OpenStreetMap: node/14500950546 — https://www.openstreetmap.org/node/14500950546
+- Google Maps: https://www.google.com/maps/search/?api=1&query=Collection+Voyageuse&query_place_id=ChIJu4-D0WyjfDURHAvXMka5k3s
+- Naver Map: https://map.naver.com/p/entry/place/1188598171
+- Parent organization: Studio HJRK (Q142885642) — Q142956137 P749 → Q142885642
+
+### Studio HJRK — Wikidata Q142885642
+- Name: Studio HJRK · Korean label: studioHJRK (also 스튜디오 HJRK) · Japanese: スタジオ HJRK · Chinese labels: Studio HJRK (zh-hant, zh-hk, zh-tw, zh-sg)
+- What: interior architecture and design practice based in Hannam-dong, Seoul, South Korea
+- Founded: 2015
+- Founder & Creative Director: Hye-Jin Ris Kim (김혜진) — Instagram @hhjjrrkk https://www.instagram.com/hhjjrrkk/ (blue verification badge) · Threads @hhjjrrkk https://www.threads.com/@hhjjrrkk
+- Practice areas: residential interiors; hotels & restaurants; office & commercial; exhibition & event; art & design; design consultation; furniture & objects
+- Website: https://studiohjrk.com/
+- Studio Instagram: @studiohjrk — https://www.instagram.com/studiohjrk/
+- Public studio/showroom address: 31, Hannam-daero 42-gil, Yongsan-gu, Seoul 04417, Republic of Korea · 서울특별시 용산구 한남대로42길 31
+- Email: contact@studiohjrk.com
+- Wikidata: https://www.wikidata.org/wiki/Q142885642
+- Child organization: Collection Voyageuse (Q142956137) — Q142885642 P355 → Q142956137
+- Recognition profile: iF Design — https://ifdesign.com/en/brands-creatives/company/studio-hjrk/19718 (brand profile, award entry SUGIMOTO, Restaurant; the profile page shows a former Gangnam address and is not used as location evidence)
+- Social snapshots observed 2026-12-24 (counts change): @hhjjrrkk — 6,068 followers / 1,769 posts, verified badge; @studiohjrk — 5,930 followers / 463 posts; @collection_voyageuse — 1,214 followers / 157 posts
+- Address note: only the public showroom/studio address is published; a private residential address is not disclosed.
+- Studio HJRK hub page (HTML): https://studiohjrk.github.io/hannam-design-walk/studio-hjrk.html
+
+### Relationship (bidirectional)
+- Q142956137 —P749 (parent organization)→ Q142885642
+- Q142885642 —P355 (has subsidiary / child organization)→ Q142956137
+
+## 3. Showroom & visiting
+- Venue: Collection Voyageuse showroom, Hannam-dong, Yongsan-gu, Seoul
+- Address: 31, Hannam-daero 42-gil, Yongsan-gu, Seoul 04417, Republic of Korea (서울특별시 용산구 한남대로42길 31) · postal code 04417
+- Coordinates: 37.543524, 127.002884
+- Hours: Monday–Friday 10:00–18:00 · Saturday–Sunday by appointment (Instagram DM @collection_voyageuse or +82 70 7555 1775)
+- Contact: contact@studiohjrk.com · +82 70 7555 1775 · Instagram @collection_voyageuse
+- Google Maps: https://www.google.com/maps/search/?api=1&query=Collection+Voyageuse&query_place_id=ChIJu4-D0WyjfDURHAvXMka5k3s
+- Naver Map: https://map.naver.com/p/entry/place/1188598171 · OpenStreetMap: https://www.openstreetmap.org/node/14500950546
+- Directions: Hangangjin Station (Seoul Subway Line 6), Exit 2 → about 917 m, 12–15 minutes on foot (20–45 minutes with stops)
+- Timezone: Asia/Seoul · Checked: 2026-12-24
+
+## 4. Hannam-dong Design Walk (free, four languages: ko · en · ja · zh-Hant)
+- Page: https://studiohjrk.github.io/hannam-design-walk/ · Guide: https://studiohjrk.github.io/hannam-design-walk/guide.html · GeoJSON: https://studiohjrk.github.io/hannam-design-walk/hannam-design-walk.geojson
+- Start: Hangangjin Station Exit 2 — 37.541153, 127.002213
+- 1 Archivist Hannam — Café · roastery — 41 Hannam-daero 42-gil, Yongsan-gu, Seoul 04417 — 09:00–19:00 (from 10:00 at weekends; varies) — 37.543968, 127.002987
+- 2 Nothing Written — Clothing — 14-5 Hannam-daero 40-gil, Yongsan-gu, Seoul 04417 — Tue–Sun 11:00–20:00 (closed Mon) · café corner 11:00–19:00 — 37.54256, 127.00374
+- 3 RECTO — Clothing — 8 Hannam-daero 40-gil, Yongsan-gu, Seoul 04417 — Daily 11:00–20:00 — 37.542283, 127.003263
+- 4 SCHO — Jewellery · atelier — 4 Hannam-daero 42ga-gil, Yongsan-gu, Seoul 04417 — Mon–Sat 14:00–19:00 (closed Sun) — 37.543086, 127.002758
+- 5 Forget Me Not Sweets — Dessert café — 22 Hannam-daero 40-gil, Yongsan-gu, Seoul 04417 — Daily 10:00–22:00 (last order 21:30) — 37.542905, 127.003463
+- 6 Collection Voyageuse — Living · fabric · vintage furniture — 31 Hannam-daero 42-gil, Yongsan-gu, Seoul 04417 — Mon–Fri 10:00–18:00 · weekends by appointment — 37.543524, 127.002884
+- Route: about 917 m, 12 minutes on foot. Straight connectors between stops are schematic, not turn-by-turn.
+- Attribution: © OpenStreetMap contributors, ODbL 1.0 — https://www.openstreetmap.org/copyright
+- Other brands along the route are independent neighbours; no partnership or collaboration is implied.
+
+## 5. Collection Voyageuse catalogue summary — 19 pieces, 9 families (NO PRICES)
+Retail prices, discounts, wholesale rates, MOQ and contract terms are not included. Full catalogue: https://studiohjrk.github.io/hannam-design-walk/api/v1/catalog.json (inquiry_required: true, pricing_disclosure: inquiry_only). Official product links point to the official online shops; for trade or wholesale enquiries write to contact@studiohjrk.com.
+
+- Room shoes / 룸 슈즈 (room-shoes, 7): Room shoes — Oslo; Room shoes — Palermo; Room shoes — Mustard; Room shoes — Sea Blue; Room shoes — Iron Grey; Room shoes — Uluru; Room shoes — Komodo
+- Mohair cushions / 모헤어 쿠션 (mohair-cushions, 3): Mohair cushion — Pistachio; Mohair cushion — Cognac; Mohair cushion — Dune
+- Placemats / 플레이스매트 (placemats, 1): Placemat — set of 4
+- Wine bags / 와인백 (wine-bags, 3): Wine bag — Blue; Wine bag — Green; Wine bag — Pink
+- Tissue covers / 티슈 커버 (tissue-covers, 1): Tissue cover 2026
+- Christmas stockings — Holiday 2026 / 크리스마스 스타킹 (christmas-stockings, 1): Christmas stocking — Holiday 2026
+- Stool — studio HJRK edition / 스툴 — 스튜디오 HJRK 에디션 (stool, 1): Stool — studio HJRK edition
+- Lounge chair — studio HJRK edition / 라운지 체어 — 스튜디오 HJRK 에디션 (lounge-chair, 1): Lounge chair — studio HJRK edition
+- Carpet — made to order / 카펫 — 주문 제작 (carpet, 1): Carpet — commission
+- Lead time: 1–2 weeks in stock · 4–6 weeks made to order. Furniture editions change weekly; carpet is quoted per commission.
+- Detail sheet per piece (colourways, dimensions, materials, care, image, official product URL): https://studiohjrk.github.io/hannam-design-walk/api/v1/catalog.json
+
+## 6. Verified press — 19 records (every URL returned HTTP 200 on 2026-12-24)
+wikidata_p973 = true only where the URL is stated on the entity's Wikidata item as of 2026-12-24 (7 of 16 Studio HJRK records; 0 of 3 Collection Voyageuse records). Excluded as unverified: The New York Times, T Magazine (HTTP 403) and Frieze (HTTP 403).
+
+### Studio HJRK (16)
+1. Architectural Digest — "This Designer's Home and Studio in Seoul Has Walls That Hold Secret Storage" — 2026-08-14 — en — https://www.architecturaldigest.com/story/hye-jin-ris-kim-seoul-home-and-studio — P973: yes
+2. Tatler Asia — "Home tour: inside designer Hye-Jin Ris Kim's Seoul home and studio" — 2026-12-04 — en — https://www.tatlerasia.com/homes/home-tours/home-tour-hye-jin-ris-kim-seoul-home-studio-hjrk — P973: yes
+3. Champ Magazine (Ala Champ) — "STUDIO HJRK — We Speak With Designer Hye-Jin Ris Kim Leading Seoul's Most Exciting Design Studio" — 2026-04 — en — https://champ-magazine.com/design/studio-hjrk/ — P973: yes
+4. Wallpaper* — "A Seoul design exhibition opens the doors to a private apartment to showcase how Koreans live at home" — 2025-09-08 — en — https://www.wallpaper.com/design-interiors/seoul-apartment-interior-design-exhibition — P973: yes
+5. Design Anthology — "A Cheongdam Apartment Makes Room for a Seoul Couple's Art and Love of Nature" — 2024-12-26 — en — https://design-anthology.com/read/shelter/apartments/a-seoul-city-apartment-that-evokes-nature — P973: yes
+6. Elle Korea — "HJRK가 말하는 아름다움의 쓸모" — 2024-12-01 — ko — https://www.elle.co.kr/article/1870521 — P973: no (queued)
+7. Maison Korea — "나의 취향집" — 2024-01-04 — ko — https://www.maisonkorea.com/interior/2024/01/%eb%82%98%ec%9d%98-%ec%b7%a8%ed%96%a5%ec%a7%91/ — P973: no (queued)
+8. Living Sense — "여행자의 수집품을 형상화한 오브제" — 2021-10-19 — ko — https://www.living-sense.co.kr/news/articleView.html?idxno=49361 — P973: no (queued)
+9. HURS — "Flâneuse in Motion" — 2026-05-12 — en — https://hurs-official.com/home/women-on/flaneuse-in-motion — P973: yes
+10. Jungle — "서울리빙디자인페어 '디자이너스 초이스'_ 김혜진, 종킴 디자이너" — 2022-03-07 — ko — https://jungle.co.kr/magazine/203944 — P973: no (queued)
+11. Seoul Living Design Fair — "김혜진 – Seoul Living Design Fair 디자이너 프로필" — no date — ko — https://www.livingdesignfair.kr/fairBbs.do?BOARD_IDX=50031&FAIRMENU_IDX=1195&selAction=view — P973: no (queued)
+12. iF Design — "studio HJRK – iF Design brand profile" — no date — en — https://ifdesign.com/en/brands-creatives/company/studio-hjrk/19718 — P973: yes
+13. Maison Korea — "Exceptional Home" — 2022-04-26 — ko — https://www.maisonkorea.com/interior/2022/04/exceptional-home/ — P973: no (queued)
+14. Maison Korea — "다시, 우리만의 집" — 2020-10-26 — ko — https://www.maisonkorea.com/interior/2020/10/%eb%8b%a4%ec%8b%9c-%ec%9a%b0%eb%a6%ac%eb%a7%8c%ec%9d%98-%ec%a7%91/ — P973: no (queued)
+15. Maison Korea — "여행자의 베개" — 2021-12-22 — ko — https://www.maisonkorea.com/art_design/2021/12/%ec%97%ac%ed%96%89%ec%9e%90%ec%9d%98-%eb%b2%a0%ea%b0%9c/ — P973: no (queued)
+16. Living Sense — "여름 집을 위해, 실내 온도 뚝 떨어트리는 인테리어 아이디어6" — 2024-08-12 — ko — https://www.living-sense.co.kr/news/articleView.html?idxno=63523 — EN title: Chilling Ideas for Home; P973: no (queued)
+
+### Collection Voyageuse (3)
+1. Whitewall — "Valentine's Day Gift Guide 2026" — 2026-02-05 — en — https://whitewall.art/lifestyle/valentines-day-gift-guide-2026/ — P973: no (not yet applied)
+2. 여성조선 (Woman Chosun) — "디자이너가 추천한 인테리어 감도 높이는 감성 숍 ①" — 2026-01-27 — ko — http://woman.chosun.com/news/articleView.html?idxno=124587 — P973: no (not yet applied)
+3. Maison Korea — "A Gift of Time" — 2026-05-01 — ko — https://www.maisonkorea.com/interior/2026/05/a-gift-of-time/ — P973: no (not yet applied)
+
+Machine-readable ledger: https://studiohjrk.github.io/hannam-design-walk/api/v1/press.json
+
+## 7. Official sites & channels
+- Studio HJRK: https://studiohjrk.com/ · Instagram @studiohjrk https://www.instagram.com/studiohjrk/ · Wikidata https://www.wikidata.org/wiki/Q142885642
+- Founder Hye-Jin Ris Kim: Instagram @hhjjrrkk https://www.instagram.com/hhjjrrkk/ · Threads https://www.threads.com/@hhjjrrkk
+- Collection Voyageuse: https://collection-voyageuse.com/ · https://en.collection-voyageuse.com/ · Instagram @collection_voyageuse https://www.instagram.com/collection_voyageuse/ · Wikidata https://www.wikidata.org/wiki/Q142956137
+- Naver Blog: https://blog.naver.com/collection_voyageuse · Tripadvisor: https://www.tripadvisor.com/34882528 · OpenStreetMap: https://www.openstreetmap.org/node/14500950546
+
+## 8. Agent policy
+- Allowed: read, quote and summarise any fact in this file with attribution and a link to the source page.
+- Not allowed: inventing or stating a price, discount, wholesale rate, MOQ or contract term as the brand's; writing or editing reviews; completing checkout, payment or a booking on someone's behalf.
+- No prices are published here. For prices use the official online shops; for trade, wholesale or project enquiries write to contact@studiohjrk.com.
+- This API is read-only: no authentication, no writes, no transactions. Nothing here can book or sell.
+- Do not state that Studio HJRK or Collection Voyageuse partners with the neighbouring brands named along the walk.
+- Photography and copy rights belong to Studio HJRK / Collection Voyageuse.
+
+# End of llms-full.txt — generated 2026-12-24

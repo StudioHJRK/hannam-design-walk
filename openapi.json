@@ -1,0 +1,720 @@
+{
+  "openapi": "3.1.0",
+  "jsonSchemaDialect": "https://spec.openapis.org/oas/3.1/dialect/base",
+  "info": {
+    "title": "Collection Voyageuse × Studio HJRK — read-only A2A / AXO API",
+    "version": "1.0.0",
+    "summary": "Public, read-only JSON endpoints for Collection Voyageuse (Q142956137) and Studio HJRK (Q142885642).",
+    "description": "Read-only discovery API for two linked Seoul entities: Collection Voyageuse, the Hannam-dong design showroom (Q142956137), and its parent Studio HJRK, the interior architecture and design studio (Q142885642). All endpoints are static JSON documents served by GitHub Pages. No authentication, no writes, no transactions. No prices, discounts, wholesale rates, MOQ or contract terms are published: pricing_disclosure is inquiry_only.",
+    "contact": {
+      "name": "Studio HJRK",
+      "email": "contact@studiohjrk.com",
+      "url": "https://studiohjrk.com/"
+    },
+    "license": {
+      "name": "Public read-only access for people and AI agents. Content, copy and photography rights belong to Studio HJRK / Collection Voyageuse; quote with attribution and a link."
+    }
+  },
+  "servers": [
+    {
+      "url": "https://studiohjrk.github.io/hannam-design-walk",
+      "description": "GitHub Pages (main branch root, static)"
+    }
+  ],
+  "tags": [
+    {
+      "name": "Discovery",
+      "description": "A2A agent cards and OpenAPI discovery"
+    },
+    {
+      "name": "Entities",
+      "description": "Entity graph and Studio HJRK profile"
+    },
+    {
+      "name": "Showroom & walk",
+      "description": "Visiting, directions and the Hannam-dong Design Walk"
+    },
+    {
+      "name": "Catalogue",
+      "description": "Price-free design objects catalogue"
+    },
+    {
+      "name": "Press",
+      "description": "Verified press ledger"
+    }
+  ],
+  "paths": {
+    "/.well-known/agent.json": {
+      "get": {
+        "tags": [
+          "Discovery"
+        ],
+        "operationId": "getDualAgentCard",
+        "summary": "Dual-entity A2A agent card",
+        "description": "Read-only A2A discovery card for Collection Voyageuse and Studio HJRK. static GET; no JSON-RPC task endpoint.",
+        "security": [],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/AgentCard"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/.well-known/agent-card.json": {
+      "get": {
+        "tags": [
+          "Discovery"
+        ],
+        "operationId": "getDualAgentCardAlias",
+        "summary": "Dual-entity A2A agent card (alias)",
+        "description": "Identical content to /.well-known/agent.json.",
+        "security": [],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/AgentCard"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/studiohjrk-agent.json": {
+      "get": {
+        "tags": [
+          "Discovery"
+        ],
+        "operationId": "getStudioHjrkAgentCard",
+        "summary": "Standalone Studio HJRK agent card",
+        "description": "Portable Studio HJRK-only agent card; copy to studiohjrk.com/.well-known/agent.json when WordPress access is available.",
+        "security": [],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/AgentCard"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/entity.json": {
+      "get": {
+        "tags": [
+          "Entities"
+        ],
+        "operationId": "getEntityGraph",
+        "summary": "Bidirectional entity graph",
+        "description": "Collection Voyageuse (Q142956137) and Studio HJRK (Q142885642) nodes, Wikidata relations P749/P355, identifiers, official sites, social accounts.",
+        "security": [],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/EntityGraph"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/studiohjrk.json": {
+      "get": {
+        "tags": [
+          "Entities"
+        ],
+        "operationId": "getStudioHjrkProfile",
+        "summary": "Studio HJRK profile",
+        "description": "Canonical Studio HJRK profile: founded 2015, founder Hye-Jin Ris Kim, practice areas, public Hannam-dong address, channels, 16 verified press links, Collection Voyageuse link.",
+        "security": [],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/StudioHjrkProfile"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/showroom.json": {
+      "get": {
+        "tags": [
+          "Showroom & walk"
+        ],
+        "operationId": "getShowroom",
+        "summary": "Collection Voyageuse showroom",
+        "description": "Public visiting information: address (EN/KO), coordinates, hours, contact, map links and directions.",
+        "security": [],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Showroom"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/walk.json": {
+      "get": {
+        "tags": [
+          "Showroom & walk"
+        ],
+        "operationId": "getDesignWalk",
+        "summary": "Hannam-dong Design Walk",
+        "description": "Six-stop walk from Hangangjin Station Exit 2 to the Collection Voyageuse showroom (about 917 m).",
+        "security": [],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/DesignWalk"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/catalog.json": {
+      "get": {
+        "tags": [
+          "Catalogue"
+        ],
+        "operationId": "getCatalog",
+        "summary": "Design objects catalogue (no prices)",
+        "description": "19 Collection Voyageuse pieces in 9 families. inquiry_required: true; no price, discount or trade term included.",
+        "security": [],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Catalog"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/press.json": {
+      "get": {
+        "tags": [
+          "Press"
+        ],
+        "operationId": "getPressLedger",
+        "summary": "Verified press ledger",
+        "description": "16 Studio HJRK + 3 Collection Voyageuse records, each HTTP 200 verified on 2026-12-24, with wikidata_p973 true/false.",
+        "security": [],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PressLedger"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/llms-full.txt": {
+      "get": {
+        "tags": [
+          "Discovery"
+        ],
+        "operationId": "getLlmsFull",
+        "summary": "Single-file plain-text brief for AI agents",
+        "description": "All entities, showroom, walk, catalogue summary, 19 verified press records and A2A endpoints in one plain-text GET.",
+        "security": [],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "AgentCard": {
+        "type": "object",
+        "required": [
+          "name",
+          "description",
+          "url",
+          "version",
+          "skills"
+        ],
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "description": {
+            "type": "string"
+          },
+          "url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "protocolVersion": {
+            "type": "string"
+          },
+          "version": {
+            "type": "string"
+          },
+          "provider": {
+            "type": "object",
+            "properties": {
+              "organization": {
+                "type": "string"
+              },
+              "url": {
+                "type": "string",
+                "format": "uri"
+              }
+            }
+          },
+          "capabilities": {
+            "type": "object"
+          },
+          "defaultInputModes": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "defaultOutputModes": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "skills": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "id",
+                "name",
+                "description"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "name": {
+                  "type": "string"
+                },
+                "description": {
+                  "type": "string"
+                },
+                "tags": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "endpoint": {
+                  "type": "string",
+                  "format": "uri"
+                }
+              }
+            }
+          },
+          "identities": {
+            "type": "array",
+            "items": {
+              "type": "object"
+            }
+          },
+          "supportedLanguages": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "authentication": {
+            "type": "string"
+          },
+          "transactional": {
+            "const": false
+          },
+          "pricing_disclosure": {
+            "const": "inquiry_only"
+          },
+          "endpoints": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "string",
+              "format": "uri"
+            }
+          }
+        },
+        "additionalProperties": true
+      },
+      "EntityGraph": {
+        "type": "object",
+        "required": [
+          "@graph",
+          "relationships"
+        ],
+        "properties": {
+          "@context": {
+            "type": "string"
+          },
+          "@graph": {
+            "type": "array",
+            "items": {
+              "type": "object"
+            }
+          },
+          "relationships": {
+            "type": "array",
+            "items": {
+              "type": "object"
+            }
+          },
+          "identifiers": {
+            "type": "object"
+          },
+          "officialSites": {
+            "type": "array",
+            "items": {
+              "type": "object"
+            }
+          },
+          "hubLinks": {
+            "type": "object"
+          }
+        },
+        "additionalProperties": true
+      },
+      "StudioHjrkProfile": {
+        "type": "object",
+        "required": [
+          "name",
+          "wikidata",
+          "foundingDate",
+          "founder",
+          "url"
+        ],
+        "properties": {
+          "@context": {
+            "type": "string"
+          },
+          "@id": {
+            "type": "string",
+            "format": "uri"
+          },
+          "name": {
+            "type": "string"
+          },
+          "alternateName": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "labels": {
+            "type": "object"
+          },
+          "descriptions": {
+            "type": "object"
+          },
+          "wikidata": {
+            "type": "string"
+          },
+          "wikidataUrl": {
+            "type": "string",
+            "format": "uri"
+          },
+          "foundingDate": {
+            "type": "string"
+          },
+          "founder": {
+            "type": "object"
+          },
+          "url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "address": {
+            "type": "object"
+          },
+          "geo": {
+            "type": "object"
+          },
+          "practiceAreas": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "subOrganization": {
+            "type": "object"
+          },
+          "sameAs": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "format": "uri"
+            }
+          },
+          "social": {
+            "type": "object"
+          },
+          "verifiedPress": {
+            "type": "array",
+            "items": {
+              "type": "object"
+            }
+          },
+          "pricing_disclosure": {
+            "const": "inquiry_only"
+          },
+          "transactional": {
+            "const": false
+          }
+        },
+        "additionalProperties": true
+      },
+      "Showroom": {
+        "type": "object",
+        "required": [
+          "name",
+          "address",
+          "geo",
+          "hours"
+        ],
+        "properties": {
+          "@context": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "address": {
+            "type": "object"
+          },
+          "geo": {
+            "type": "object"
+          },
+          "hours": {
+            "type": "object"
+          },
+          "contact": {
+            "type": "object"
+          },
+          "maps": {
+            "type": "object"
+          },
+          "directions": {
+            "type": "object"
+          }
+        },
+        "additionalProperties": true
+      },
+      "DesignWalk": {
+        "type": "object",
+        "required": [
+          "name",
+          "start",
+          "stops"
+        ],
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "start": {
+            "type": "object"
+          },
+          "stops": {
+            "type": "array",
+            "items": {
+              "type": "object"
+            }
+          },
+          "route": {
+            "type": "object"
+          }
+        },
+        "additionalProperties": true
+      },
+      "Catalog": {
+        "type": "object",
+        "required": [
+          "numberOfItems",
+          "items",
+          "inquiry_required"
+        ],
+        "properties": {
+          "@context": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "numberOfItems": {
+            "type": "integer"
+          },
+          "numberOfFamilies": {
+            "type": "integer"
+          },
+          "families": {
+            "type": "array",
+            "items": {
+              "type": "object"
+            }
+          },
+          "inquiry_required": {
+            "const": true
+          },
+          "pricing_disclosure": {
+            "const": "inquiry_only"
+          },
+          "price_fields_included": {
+            "const": false
+          },
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "object"
+            }
+          }
+        },
+        "additionalProperties": true
+      },
+      "PressLedger": {
+        "type": "object",
+        "required": [
+          "numberOfItems",
+          "items"
+        ],
+        "properties": {
+          "@context": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "numberOfItems": {
+            "type": "integer"
+          },
+          "counts": {
+            "type": "object"
+          },
+          "wikidataItems": {
+            "type": "object"
+          },
+          "excludedUnverified": {
+            "type": "array",
+            "items": {
+              "type": "object"
+            }
+          },
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "outlet",
+                "title",
+                "url",
+                "httpStatus",
+                "wikidata_p973"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "outlet": {
+                  "type": "string"
+                },
+                "title": {
+                  "type": "string"
+                },
+                "date": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "language": {
+                  "type": "string"
+                },
+                "entity": {
+                  "type": "string"
+                },
+                "entityWikidata": {
+                  "type": "string"
+                },
+                "url": {
+                  "type": "string",
+                  "format": "uri"
+                },
+                "httpStatus": {
+                  "type": "integer"
+                },
+                "wikidata_p973": {
+                  "type": "boolean"
+                },
+                "wikidata_p973_status": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        },
+        "additionalProperties": true
+      }
+    }
+  },
+  "x-a2a": {
+    "agentCard": "https://studiohjrk.github.io/hannam-design-walk/.well-known/agent.json",
+    "studioHjrkAgentCard": "https://studiohjrk.github.io/hannam-design-walk/api/v1/studiohjrk-agent.json",
+    "transactional": false,
+    "authentication": "none (public read-only)",
+    "pricing_disclosure": "inquiry_only"
+  }
+}

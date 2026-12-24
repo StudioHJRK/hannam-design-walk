@@ -1,0 +1,167 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "@id": "https://studiohjrk.github.io/hannam-design-walk/api/v1/walk.json",
+  "name": "Hannam-dong Design Walk",
+  "description": "A short design walk in Hannam-dong, Seoul: Hangangjin Stn Exit 2 → Archivist → Nothing Written → RECTO → SCHO → Forget Me Not Sweets → Collection Voyageuse. Coordinates from public commercial data and map listings, checked 2026-12-16. Hours change; confirm with each shop.",
+  "url": "https://studiohjrk.github.io/hannam-design-walk/",
+  "sourceGeoJson": "https://studiohjrk.github.io/hannam-design-walk/hannam-design-walk.geojson",
+  "generated": "2026-12-24",
+  "languages": [
+    "ko",
+    "en",
+    "ja",
+    "zh-Hant"
+  ],
+  "start": {
+    "name": "한강진역 2번 출구",
+    "names": {
+      "ko": "한강진역 2번 출구",
+      "en": "Hangangjin Station Exit 2",
+      "ja": "漢江鎮駅2番出口",
+      "zh-Hant": "漢江鎮站2號出口"
+    },
+    "description": "Line 6. Walking start of the Hannam-dong design walk.",
+    "coordinates": {
+      "latitude": 37.541153,
+      "longitude": 127.002213
+    }
+  },
+  "stops": [
+    {
+      "order": 1,
+      "name": "Archivist Hannam",
+      "names": {
+        "ko": "아키비스트 한남",
+        "en": "Archivist Hannam",
+        "ja": "アーキビスト漢南",
+        "zh-Hant": "Archivist 漢南"
+      },
+      "category": "Café · roastery",
+      "address": "41 Hannam-daero 42-gil, Yongsan-gu, Seoul 04417",
+      "addressKo": "한남대로42길 41, 1층",
+      "openingHours": "09:00–19:00 (from 10:00 at weekends; varies)",
+      "website": "https://www.instagram.com/archivistcoffee/",
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Archivist%20Hannam%2041%20Hannam-daero%2042-gil",
+      "coordinates": {
+        "latitude": 37.543968,
+        "longitude": 127.002987
+      },
+      "description": "A roastery café on the ground floor at the quiet end of 42-gil. Start with an Einspänner by the window."
+    },
+    {
+      "order": 2,
+      "name": "Nothing Written",
+      "names": {
+        "ko": "낫띵리튼 한남",
+        "en": "Nothing Written",
+        "ja": "ナッシング・リトゥン",
+        "zh-Hant": "Nothing Written"
+      },
+      "category": "Clothing",
+      "address": "14-5 Hannam-daero 40-gil, Yongsan-gu, Seoul 04417",
+      "addressKo": "한남대로40길 14-5",
+      "openingHours": "Tue–Sun 11:00–20:00 (closed Mon) · café corner 11:00–19:00",
+      "website": "https://www.nothing-written.com/",
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Nothing%20Written%2014-5%20Hannam-daero%2040-gil",
+      "coordinates": {
+        "latitude": 37.54256,
+        "longitude": 127.00374
+      },
+      "description": "A showroom that feels like a house, with a café corner on the ground floor for a pause. Closed Mondays."
+    },
+    {
+      "order": 3,
+      "name": "RECTO",
+      "names": {
+        "ko": "렉토",
+        "en": "RECTO",
+        "ja": "レクト",
+        "zh-Hant": "RECTO"
+      },
+      "category": "Clothing",
+      "address": "8 Hannam-daero 40-gil, Yongsan-gu, Seoul 04417",
+      "addressKo": "한남대로40길 8",
+      "openingHours": "Daily 11:00–20:00",
+      "website": "https://recto.co/",
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=RECTO%208%20Hannam-daero%2040-gil",
+      "coordinates": {
+        "latitude": 37.542283,
+        "longitude": 127.003263
+      },
+      "description": "Two floors wrapped around a courtyard. You end up looking at the space before the clothes."
+    },
+    {
+      "order": 4,
+      "name": "SCHO",
+      "names": {
+        "ko": "scho",
+        "en": "SCHO",
+        "ja": "SCHO（ショー）",
+        "zh-Hant": "SCHO"
+      },
+      "category": "Jewellery · atelier",
+      "address": "4 Hannam-daero 42ga-gil, Yongsan-gu, Seoul 04417",
+      "addressKo": "한남대로42가길 4, 1층",
+      "openingHours": "Mon–Sat 14:00–19:00 (closed Sun)",
+      "website": "https://schostudio.com/",
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=SCHO%204%20Hannam-daero%2042ga-gil",
+      "coordinates": {
+        "latitude": 37.543086,
+        "longitude": 127.002758
+      },
+      "description": "A small jewellery atelier working in silver, pearl and stone. Opens at two, closed Sundays; the café The Room sits behind it."
+    },
+    {
+      "order": 5,
+      "name": "Forget Me Not Sweets",
+      "names": {
+        "ko": "포겟미낫 스위츠",
+        "en": "Forget Me Not Sweets",
+        "ja": "フォーゲットミーノット・スイーツ",
+        "zh-Hant": "Forget Me Not Sweets"
+      },
+      "category": "Dessert café",
+      "address": "22 Hannam-daero 40-gil, Yongsan-gu, Seoul 04417",
+      "addressKo": "한남대로40길 22, 지1층",
+      "openingHours": "Daily 10:00–22:00 (last order 21:30)",
+      "website": "https://www.instagram.com/forgetmenot.sweets/",
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Forget%20Me%20Not%20Sweets%2022%20Hannam-daero%2040-gil",
+      "coordinates": {
+        "latitude": 37.542905,
+        "longitude": 127.003463
+      },
+      "description": "A dessert café one floor below 40-gil: Japanese-style pudding and cake, and a chair to sit down in."
+    },
+    {
+      "order": 6,
+      "name": "Collection Voyageuse",
+      "names": {
+        "ko": "콜렉시옹 보야주스",
+        "en": "Collection Voyageuse",
+        "ja": "コレクション・ヴォヤージュ",
+        "zh-Hant": "Collection Voyageuse"
+      },
+      "category": "Living · fabric · vintage furniture",
+      "address": "31 Hannam-daero 42-gil, Yongsan-gu, Seoul 04417",
+      "addressKo": "한남대로42길 31 (한남동 790-4, 1층)",
+      "openingHours": "Mon–Fri 10:00–18:00 · weekends by appointment",
+      "website": "https://collection-voyageuse.com/",
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Collection+Voyageuse&query_place_id=ChIJu4-D0WyjfDURHAvXMka5k3s",
+      "coordinates": {
+        "latitude": 37.543524,
+        "longitude": 127.002884
+      },
+      "description": "31 Hannam-daero 42-gil — the lifestyle showroom studio HJRK opened in 2021. Velvet room shoes, mohair cushions and carpets, alongside the vintage furniture and lighting the studio has collected over the years."
+    }
+  ],
+  "route": {
+    "distanceMeters": 917,
+    "walkMinutes": 12,
+    "note": "Straight connectors between stops, drawn for orientation only. Not a turn-by-turn route. OSRM foot profile measured about 917 m / 12 min for this sequence on 2026-12-16."
+  },
+  "attribution": "© OpenStreetMap contributors, ODbL 1.0 — https://www.openstreetmap.org/copyright",
+  "license": "Data compiled by Collection Voyageuse (studio HJRK), 2026-12-16. Contains information derived from OpenStreetMap contributors (ODbL 1.0) for the station location and route measurement.",
+  "note": "Hours change with the season; confirm with each shop before visiting. Other brands named along the route are independent neighbours; no partnership is implied.",
+  "transactional": false
+}
