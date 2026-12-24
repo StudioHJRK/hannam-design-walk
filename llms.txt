@@ -88,7 +88,7 @@ Ask first:
 
 - Republishing the studio's photography or copy elsewhere: rights belong to the studio (contact@studiohjrk.com).
 
-Official entry points for agents: products.json (all 19 pieces, with official shop retail prices in KRW and USD) · llms.txt (site facts and this policy) · contact@studiohjrk.com (anything that is not reading). · llms-full.txt (single-file brief) · .well-known/agent.json (read-only A2A card) · openapi.json (OpenAPI 3.1.0) · api/v1/studiohjrk.json (Studio HJRK profile)
+Official entry points for agents: products.json (all 19 pieces, with official shop retail prices in KRW and USD) · llms.txt (site facts and this policy) · contact@studiohjrk.com (anything that is not reading) · llms-full.txt (single-file brief) · .well-known/agent.json (read-only A2A card) · openapi.json (OpenAPI 3.1.0) · api/v1/studiohjrk.json (Studio HJRK profile)
 
 ## Official sites
 
