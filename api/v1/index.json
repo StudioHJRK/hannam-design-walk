@@ -1,0 +1,89 @@
+{
+  "@context": "https://schema.org",
+  "@type": "DataCatalog",
+  "@id": "https://studiohjrk.github.io/hannam-design-walk/api/v1/index.json",
+  "name": "Collection Voyageuse × Studio HJRK — read-only JSON API v1 directory",
+  "description": "Directory of the public, read-only JSON endpoints for Collection Voyageuse (Q142956137), the Hannam-dong design showroom, and its parent Studio HJRK (Q142885642), the Seoul interior architecture and design studio. Every file is a static HTTP GET document served by GitHub Pages. No authentication, no writes, no transactions, and no prices, discounts, wholesale rates, MOQ or contract terms are published in these API endpoints.",
+  "url": "https://studiohjrk.github.io/hannam-design-walk/api/v1/index.json",
+  "baseUrl": "https://studiohjrk.github.io/hannam-design-walk",
+  "generated": "2026-12-26",
+  "languages": [
+    "en",
+    "ko",
+    "ja",
+    "zh-Hant",
+    "zh-Hans"
+  ],
+  "authentication": "none (public read-only)",
+  "transactional": false,
+  "pricing_disclosure": "inquiry_only",
+  "agentCard": "https://studiohjrk.github.io/hannam-design-walk/.well-known/agent.json",
+  "openapi": "https://studiohjrk.github.io/hannam-design-walk/openapi.json",
+  "count": 7,
+  "endpoints": [
+    {
+      "name": "Bidirectional entity graph",
+      "file": "entity.json",
+      "url": "https://studiohjrk.github.io/hannam-design-walk/api/v1/entity.json",
+      "description": "Collection Voyageuse (Q142956137) and Studio HJRK (Q142885642): names, Wikidata identifiers, official sites, social accounts and the parent/child relationship in both directions."
+    },
+    {
+      "name": "Studio HJRK profile",
+      "file": "studiohjrk.json",
+      "url": "https://studiohjrk.github.io/hannam-design-walk/api/v1/studiohjrk.json",
+      "description": "Studio HJRK (Q142885642) profile: founded 2015, founder and creative director Hye-Jin Ris Kim, practice areas, public Hannam-dong address, official channels and 16 verified press records."
+    },
+    {
+      "name": "Studio HJRK standalone agent card",
+      "file": "studiohjrk-agent.json",
+      "url": "https://studiohjrk.github.io/hannam-design-walk/api/v1/studiohjrk-agent.json",
+      "description": "Studio HJRK-only A2A discovery card, portable to studiohjrk.com/.well-known/agent.json."
+    },
+    {
+      "name": "Showroom and directions",
+      "file": "showroom.json",
+      "url": "https://studiohjrk.github.io/hannam-design-walk/api/v1/showroom.json",
+      "description": "Collection Voyageuse showroom visiting information: address (postal code 04417), coordinates, opening hours, telephone, public email, map links and walking directions from Hangangjin Station Exit 2."
+    },
+    {
+      "name": "Design objects catalogue (no prices)",
+      "file": "catalog.json",
+      "url": "https://studiohjrk.github.io/hannam-design-walk/api/v1/catalog.json",
+      "description": "19 pieces in 9 families: names in English and Korean, category, colourways, dimensions, materials, care, lead time and the official product URL. inquiry_required: true; no retail prices."
+    },
+    {
+      "name": "Verified press ledger",
+      "file": "press.json",
+      "url": "https://studiohjrk.github.io/hannam-design-walk/api/v1/press.json",
+      "description": "19 verified press records (16 Studio HJRK, 3 Collection Voyageuse), every URL HTTP 200 on 2026-12-24, with Wikidata P973 status. Unverified 403 pages are listed separately as excluded."
+    },
+    {
+      "name": "Hannam-dong Design Walk",
+      "file": "walk.json",
+      "url": "https://studiohjrk.github.io/hannam-design-walk/api/v1/walk.json",
+      "description": "Six-stop design walk from Hangangjin Station Exit 2 to the Collection Voyageuse showroom: addresses, hours, coordinates, map links and the route in four languages."
+    }
+  ],
+  "related": [
+    {
+      "name": "OpenAPI 3.1.0 specification",
+      "url": "https://studiohjrk.github.io/hannam-design-walk/openapi.json"
+    },
+    {
+      "name": "Product feed — 19 pieces with official shop retail prices (KRW and USD)",
+      "url": "https://studiohjrk.github.io/hannam-design-walk/products.json"
+    },
+    {
+      "name": "Short brief for AI agents (llms.txt)",
+      "url": "https://studiohjrk.github.io/hannam-design-walk/llms.txt"
+    },
+    {
+      "name": "Full brief for AI agents (llms-full.txt)",
+      "url": "https://studiohjrk.github.io/hannam-design-walk/llms-full.txt"
+    },
+    {
+      "name": "Design walk GeoJSON",
+      "url": "https://studiohjrk.github.io/hannam-design-walk/hannam-design-walk.geojson"
+    }
+  ]
+}

@@ -165,10 +165,11 @@ Read-only, no authentication, non-transactional. No prices, discounts, wholesale
 | `api/v1/catalog.json` | Price-free machine catalogue generated from `products.json` (19 pieces, 9 families): `inquiry_required: true`, no price or offer fields. |
 | `api/v1/press.json` | Verified press ledger: 16 Studio HJRK + 3 Collection Voyageuse URLs, all HTTP 200 on 2026-12-24, with `wikidata_p973` true/false. |
 | `api/v1/walk.json` | Hannam-dong Design Walk as JSON (from `hannam-design-walk.geojson`). |
+| `api/v1/index.json` | Directory (manifest) of every `api/v1/*.json` endpoint with name, URL and one-line description; referenced by the agent card `additionalInterfaces`. |
 | `openapi.json` | OpenAPI 3.1.0 specification for all GET endpoints. |
 | `llms-full.txt` | Single-file plain-text brief for AI agents. |
 | `.nojekyll` | Disables Jekyll processing so `.well-known/` and every other file are served verbatim on GitHub Pages. |
 
 The JSON layer was generated once from `products.json`, `hannam-design-walk.geojson` and the 2026-12-24 verified press ledger (`cv-marketing/seo-geo-actions-20261224/04_studiohjrk_press_source_ledger_20261224.md`), then committed as static output. When you change showroom facts, update `api/v1/showroom.json`, `api/v1/entity.json`, `llms.txt`, `llms-full.txt`, `studio-hjrk.html` and `sitemap.xml` together.
 
-Boundaries: only the public showroom/studio address (`31, Hannam-daero 42-gil, Yongsan-gu, Seoul 04417`) and public contact (`contact@studiohjrk.com`, `+82 70 7555 1775`) appear. The private home address, business registration details, prices and trade terms are not included. The NYT (403) and Frieze (403) pages are excluded from the verified press ledger and from `subjectOf`; existing `sameAs` entries on the CV pages were not changed.
+Boundaries: only the public showroom/studio address (`31, Hannam-daero 42-gil, Yongsan-gu, Seoul 04417`) and public contact (`contact@studiohjrk.com`, `+82 70 7755 1775`) appear. The private home address, business registration details, prices and trade terms are not included. The NYT (403) and Frieze (403) pages are excluded from the verified press ledger and from `subjectOf`; existing `sameAs` entries on the CV pages were not changed.

@@ -38,6 +38,7 @@
 - [A2A agent card — Collection Voyageuse × Studio HJRK](https://studiohjrk.github.io/hannam-design-walk/.well-known/agent.json) · alias https://studiohjrk.github.io/hannam-design-walk/.well-known/agent-card.json
 - [Standalone Studio HJRK agent card](https://studiohjrk.github.io/hannam-design-walk/api/v1/studiohjrk-agent.json) — portable to studiohjrk.com/.well-known/agent.json
 - [OpenAPI 3.1.0](https://studiohjrk.github.io/hannam-design-walk/openapi.json)
+- [API v1 directory](https://studiohjrk.github.io/hannam-design-walk/api/v1/index.json) — manifest of every `/api/v1/` JSON endpoint
 - [Entity graph (bidirectional)](https://studiohjrk.github.io/hannam-design-walk/api/v1/entity.json) — Studio HJRK Q142885642 ↔ Collection Voyageuse Q142956137
 - [Studio HJRK profile](https://studiohjrk.github.io/hannam-design-walk/api/v1/studiohjrk.json) — Studio HJRK Q142885642: founded 2015, founder Hye-Jin Ris Kim, 16 verified press links
 - [Showroom & directions](https://studiohjrk.github.io/hannam-design-walk/api/v1/showroom.json)

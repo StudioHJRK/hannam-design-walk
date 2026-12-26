@@ -14,7 +14,7 @@
   "preferredTransport": "HTTP+JSON",
   "additionalInterfaces": [
     {
-      "url": "https://studiohjrk.github.io/hannam-design-walk/api/v1/",
+      "url": "https://studiohjrk.github.io/hannam-design-walk/api/v1/index.json",
       "transport": "HTTP+JSON"
     }
   ],
@@ -239,7 +239,7 @@
   "payment": "not supported by this card; retail orders are placed only at the official online shops",
   "data_provenance": {
     "base_url": "https://studiohjrk.github.io/hannam-design-walk",
-    "generated": "2026-12-24",
+    "generated": "2026-12-26",
     "press_http_verified": "2026-12-24",
     "sources": [
       "studiohjrk.com (official studio site)",
@@ -253,6 +253,7 @@
     "agentCardAlias": "https://studiohjrk.github.io/hannam-design-walk/.well-known/agent-card.json",
     "studioHjrkAgentCard": "https://studiohjrk.github.io/hannam-design-walk/api/v1/studiohjrk-agent.json",
     "openapi": "https://studiohjrk.github.io/hannam-design-walk/openapi.json",
+    "apiIndex": "https://studiohjrk.github.io/hannam-design-walk/api/v1/index.json",
     "entityGraph": "https://studiohjrk.github.io/hannam-design-walk/api/v1/entity.json",
     "studioHjrkProfile": "https://studiohjrk.github.io/hannam-design-walk/api/v1/studiohjrk.json",
     "showroom": "https://studiohjrk.github.io/hannam-design-walk/api/v1/showroom.json",
@@ -268,5 +269,5 @@
     "email": "contact@studiohjrk.com",
     "note": "For commissions, collaborations, press and trade enquiries."
   },
-  "lastUpdated": "2026-12-24"
+  "lastUpdated": "2026-12-26"
 }

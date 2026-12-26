@@ -10,6 +10,7 @@
 - Dual-entity agent card alias (same content): https://studiohjrk.github.io/hannam-design-walk/.well-known/agent-card.json
 - Standalone Studio HJRK agent card (portable to studiohjrk.com/.well-known/agent.json): https://studiohjrk.github.io/hannam-design-walk/api/v1/studiohjrk-agent.json
 - OpenAPI 3.1.0: https://studiohjrk.github.io/hannam-design-walk/openapi.json
+- API v1 directory (manifest of every JSON endpoint below): https://studiohjrk.github.io/hannam-design-walk/api/v1/index.json
 - Entity graph (bidirectional): https://studiohjrk.github.io/hannam-design-walk/api/v1/entity.json
 - Studio HJRK profile: https://studiohjrk.github.io/hannam-design-walk/api/v1/studiohjrk.json
 - Showroom & directions: https://studiohjrk.github.io/hannam-design-walk/api/v1/showroom.json
@@ -33,8 +34,8 @@
 - Showroom: 31, Hannam-daero 42-gil, Yongsan-gu, Seoul 04417, Republic of Korea
 - Showroom (Korean): 서울특별시 용산구 한남대로42길 31
 - Coordinates: 37.543524, 127.002884
-- Hours: Monday–Friday 10:00–18:00; Saturday–Sunday by appointment (Instagram DM @collection_voyageuse or +82 70 7555 1775)
-- Telephone: +82 70 7555 1775 · Email: contact@studiohjrk.com
+- Hours: Monday–Friday 10:00–18:00; Saturday–Sunday by appointment (Instagram DM @collection_voyageuse or +82 70 7755 1775)
+- Telephone: +82 70 7755 1775 · Email: contact@studiohjrk.com
 - Instagram: @collection_voyageuse — https://www.instagram.com/collection_voyageuse/ (bio: Mon–Fri 10–18 · Weekends by appointment)
 - Naver Blog: https://blog.naver.com/collection_voyageuse · first post: https://blog.naver.com/collection_voyageuse/224522578827
 - Tripadvisor: 34882528 — https://www.tripadvisor.com/34882528 (official listing; automated requests get HTTP 403 bot protection)
@@ -68,8 +69,8 @@
 - Venue: Collection Voyageuse showroom, Hannam-dong, Yongsan-gu, Seoul
 - Address: 31, Hannam-daero 42-gil, Yongsan-gu, Seoul 04417, Republic of Korea (서울특별시 용산구 한남대로42길 31) · postal code 04417
 - Coordinates: 37.543524, 127.002884
-- Hours: Monday–Friday 10:00–18:00 · Saturday–Sunday by appointment (Instagram DM @collection_voyageuse or +82 70 7555 1775)
-- Contact: contact@studiohjrk.com · +82 70 7555 1775 · Instagram @collection_voyageuse
+- Hours: Monday–Friday 10:00–18:00 · Saturday–Sunday by appointment (Instagram DM @collection_voyageuse or +82 70 7755 1775)
+- Contact: contact@studiohjrk.com · +82 70 7755 1775 · Instagram @collection_voyageuse
 - Google Maps: https://www.google.com/maps/search/?api=1&query=Collection+Voyageuse&query_place_id=ChIJu4-D0WyjfDURHAvXMka5k3s
 - Naver Map: https://map.naver.com/p/entry/place/1188598171 · OpenStreetMap: https://www.openstreetmap.org/node/14500950546
 - Directions: Hangangjin Station (Seoul Subway Line 6), Exit 2 → about 917 m, 12–15 minutes on foot (20–45 minutes with stops)

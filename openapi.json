@@ -90,6 +90,29 @@
         }
       }
     },
+    "/api/v1/index.json": {
+      "get": {
+        "tags": [
+          "Discovery"
+        ],
+        "operationId": "getApiIndex",
+        "summary": "API v1 directory",
+        "description": "Manifest of the public, read-only JSON endpoints in /api/v1/: name, URL and one-line description for each file, plus related discovery documents. No prices in these endpoints.",
+        "security": [],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiIndex"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
     "/api/v1/studiohjrk-agent.json": {
       "get": {
         "tags": [
@@ -700,6 +723,82 @@
                   "type": "boolean"
                 },
                 "wikidata_p973_status": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        },
+        "additionalProperties": true
+      },
+      "ApiIndex": {
+        "type": "object",
+        "required": [
+          "name",
+          "endpoints",
+          "count"
+        ],
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "description": {
+            "type": "string"
+          },
+          "url": {
+            "type": "string"
+          },
+          "generated": {
+            "type": "string"
+          },
+          "pricing_disclosure": {
+            "type": "string"
+          },
+          "transactional": {
+            "type": "boolean"
+          },
+          "openapi": {
+            "type": "string"
+          },
+          "agentCard": {
+            "type": "string"
+          },
+          "count": {
+            "type": "integer"
+          },
+          "endpoints": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "name": {
+                  "type": "string"
+                },
+                "file": {
+                  "type": "string"
+                },
+                "url": {
+                  "type": "string"
+                },
+                "description": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "name",
+                "url"
+              ]
+            }
+          },
+          "related": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "name": {
+                  "type": "string"
+                },
+                "url": {
                   "type": "string"
                 }
               }
